@@ -3,11 +3,13 @@ using System.ComponentModel;
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Drawing.Imaging;
+using System.Runtime.CompilerServices;
 using System.Windows.Forms;
 using cYo.Common.ComponentModel;
 using cYo.Common.Drawing;
 using cYo.Common.Mathematics;
 using cYo.Common.Presentation;
+using cYo.Common.Presentation.Direct2D;
 using cYo.Common.Presentation.Tao;
 using cYo.Common.Runtime;
 using cYo.Common.Threading;
@@ -444,76 +446,76 @@ namespace cYo.Projects.ComicRack.Engine.Display.Forms
 				SizeF result = new SizeF(zoom, zoom);
 				switch (pageDisplayMode)
 				{
-				default:
-					return result;
-				case ImageFitMode.FitWidth:
-					if (onlyFitOversized && clientSize.Width > bitmapSize.Width)
-					{
+					default:
 						return result;
-					}
-					if (num4.CompareTo(num3, num3 * anamorphicTolerance))
-					{
-						return new SizeF(num3, num4);
-					}
-					return CreateScale(num3);
-				case ImageFitMode.FitWidthAdaptive:
-					if (onlyFitOversized && clientSize.Width > bitmapSize.Width)
-					{
-						return result;
-					}
-					if (flag)
-					{
-						num3 *= 2f;
-					}
-					if (num4.CompareTo(num3, num3 * anamorphicTolerance))
-					{
-						return new SizeF(num3, num4);
-					}
-					return CreateScale(num3);
-				case ImageFitMode.FitHeight:
-					if (onlyFitOversized && clientSize.Height > bitmapSize.Height)
-					{
-						return result;
-					}
-					if (num3.CompareTo(num4, num4 * anamorphicTolerance))
-					{
-						return new SizeF(num3, num4);
-					}
-					return CreateScale(num4);
-				case ImageFitMode.Fit:
-				{
-					if (onlyFitOversized && clientSize.Height > bitmapSize.Height && clientSize.Width > bitmapSize.Width)
-					{
-						return result;
-					}
-					float num5 = Math.Min(num3, num4);
-					if (!num4.CompareTo(num5, num5 * anamorphicTolerance))
-					{
-						num4 = num5;
-					}
-					if (!num3.CompareTo(num5, num5 * anamorphicTolerance))
-					{
-						num3 = num5;
-					}
-					return new SizeF(num3, num4);
-				}
-				case ImageFitMode.BestFit:
-				{
-					if (onlyFitOversized && (clientSize.Height > bitmapSize.Height || clientSize.Width > bitmapSize.Width))
-					{
-						return result;
-					}
-					float num5 = Math.Max(num3, num4);
-					if (!num4.CompareTo(num5, num5 * anamorphicTolerance))
-					{
-						num4 = num5;
-					}
-					if (!num3.CompareTo(num5, num5 * anamorphicTolerance))
-					{
-						num3 = num5;
-					}
-					return new SizeF(num3, num4);
-				}
+					case ImageFitMode.FitWidth:
+						if (onlyFitOversized && clientSize.Width > bitmapSize.Width)
+						{
+							return result;
+						}
+						if (num4.CompareTo(num3, num3 * anamorphicTolerance))
+						{
+							return new SizeF(num3, num4);
+						}
+						return CreateScale(num3);
+					case ImageFitMode.FitWidthAdaptive:
+						if (onlyFitOversized && clientSize.Width > bitmapSize.Width)
+						{
+							return result;
+						}
+						if (flag)
+						{
+							num3 *= 2f;
+						}
+						if (num4.CompareTo(num3, num3 * anamorphicTolerance))
+						{
+							return new SizeF(num3, num4);
+						}
+						return CreateScale(num3);
+					case ImageFitMode.FitHeight:
+						if (onlyFitOversized && clientSize.Height > bitmapSize.Height)
+						{
+							return result;
+						}
+						if (num3.CompareTo(num4, num4 * anamorphicTolerance))
+						{
+							return new SizeF(num3, num4);
+						}
+						return CreateScale(num4);
+					case ImageFitMode.Fit:
+						{
+							if (onlyFitOversized && clientSize.Height > bitmapSize.Height && clientSize.Width > bitmapSize.Width)
+							{
+								return result;
+							}
+							float num5 = Math.Min(num3, num4);
+							if (!num4.CompareTo(num5, num5 * anamorphicTolerance))
+							{
+								num4 = num5;
+							}
+							if (!num3.CompareTo(num5, num5 * anamorphicTolerance))
+							{
+								num3 = num5;
+							}
+							return new SizeF(num3, num4);
+						}
+					case ImageFitMode.BestFit:
+						{
+							if (onlyFitOversized && (clientSize.Height > bitmapSize.Height || clientSize.Width > bitmapSize.Width))
+							{
+								return result;
+							}
+							float num5 = Math.Max(num3, num4);
+							if (!num4.CompareTo(num5, num5 * anamorphicTolerance))
+							{
+								num4 = num5;
+							}
+							if (!num3.CompareTo(num5, num5 * anamorphicTolerance))
+							{
+								num3 = num5;
+							}
+							return new SizeF(num3, num4);
+						}
 				}
 			}
 
@@ -751,6 +753,12 @@ namespace cYo.Projects.ComicRack.Engine.Display.Forms
 			Disabled,
 			Enabled,
 			Forced
+		}
+
+		public enum HardwareBackendType
+		{
+			Direct2D,
+			OpenGL
 		}
 
 		private static class Native
@@ -1473,6 +1481,12 @@ namespace cYo.Projects.ComicRack.Engine.Display.Forms
 
 		public static TextureManagerSettings HardwareSettings => hardwareSettings;
 
+		/// <summary>
+		/// Which hardware renderer to try first. Direct2D is the default; OpenGL is kept as a
+		/// fallback and can be forced with the -hwgl command line switch.
+		/// </summary>
+		public static HardwareBackendType HardwareBackend { get; set; } = HardwareBackendType.Direct2D;
+
 		public Point PanLocation => panLocation;
 
 		public event EventHandler PageDisplayModeChanged;
@@ -1739,36 +1753,36 @@ namespace cYo.Projects.ComicRack.Engine.Display.Forms
 			ImagePartInfo ipi;
 			switch (ptd)
 			{
-			default:
-				if (Display.IsStartPart(imagePartInfo))
-				{
-					return false;
-				}
-				ipi = new ImagePartInfo(0, 0, 0);
-				break;
-			case PartPageToDisplay.Previous:
-				if (Display.IsStartPart(imagePartInfo))
-				{
-					return false;
-				}
-				ipi = Display.GetBestPartFit(imagePartInfo);
-				ipi = new ImagePartInfo(ipi.Part - 1, 0, ipi.Offset.Y);
-				break;
-			case PartPageToDisplay.Next:
-				if (Display.IsEndPart(imagePartInfo))
-				{
-					return false;
-				}
-				ipi = Display.GetBestPartFit(imagePartInfo);
-				ipi = new ImagePartInfo(ipi.Part + 1, 0, ipi.Offset.Y);
-				break;
-			case PartPageToDisplay.Last:
-				if (Display.IsEndPart(imagePartInfo))
-				{
-					return false;
-				}
-				ipi = new ImagePartInfo(Display.PartCount - 1, 0, 0);
-				break;
+				default:
+					if (Display.IsStartPart(imagePartInfo))
+					{
+						return false;
+					}
+					ipi = new ImagePartInfo(0, 0, 0);
+					break;
+				case PartPageToDisplay.Previous:
+					if (Display.IsStartPart(imagePartInfo))
+					{
+						return false;
+					}
+					ipi = Display.GetBestPartFit(imagePartInfo);
+					ipi = new ImagePartInfo(ipi.Part - 1, 0, ipi.Offset.Y);
+					break;
+				case PartPageToDisplay.Next:
+					if (Display.IsEndPart(imagePartInfo))
+					{
+						return false;
+					}
+					ipi = Display.GetBestPartFit(imagePartInfo);
+					ipi = new ImagePartInfo(ipi.Part + 1, 0, ipi.Offset.Y);
+					break;
+				case PartPageToDisplay.Last:
+					if (Display.IsEndPart(imagePartInfo))
+					{
+						return false;
+					}
+					ipi = new ImagePartInfo(Display.PartCount - 1, 0, 0);
+					break;
 			}
 			if (SmoothScrolling)
 			{
@@ -1842,6 +1856,15 @@ namespace cYo.Projects.ComicRack.Engine.Display.Forms
 						IDisposable disposable = renderer as IDisposable;
 						renderer = null;
 						disposable.Dispose();
+					}
+					if (HardwareBackend == HardwareBackendType.Direct2D)
+					{
+						IControlRenderer direct2DRenderer = TryCreateDirect2DRenderer();
+						if (direct2DRenderer != null)
+						{
+							renderer = direct2DRenderer;
+							return true;
+						}
 					}
 					ControlOpenGlRenderer controlOpenGlRenderer = null;
 					bool flag;
@@ -1960,9 +1983,34 @@ namespace cYo.Projects.ComicRack.Engine.Display.Forms
 			}
 		}
 
+		private IControlRenderer TryCreateDirect2DRenderer()
+		{
+			try
+			{
+				return CreateDirect2DRenderer();
+			}
+			catch
+			{
+				//Direct2D missing or unusable (including the SharpDX assemblies failing to load).
+				//The caller falls back to OpenGL and then to GDI+.
+				return null;
+			}
+		}
+
+		//Kept in its own method so the SharpDX assemblies are only loaded when it is JIT compiled,
+		//inside the try block above, rather than when SetRenderer itself is compiled.
+		[MethodImpl(MethodImplOptions.NoInlining)]
+		private IControlRenderer CreateDirect2DRenderer()
+		{
+			return new ControlDirect2DRenderer(this, registerPaint: false, (TextureManagerSettings)HardwareSettings.Clone())
+			{
+				EnableFilter = hardwareFiltering
+			};
+		}
+
 		protected bool HandleRendererError(Exception e)
 		{
-			if (e != null && e.ToString().Contains("Tao."))
+			if (e != null && (e is Direct2DRendererException || e.ToString().Contains("Tao.") || e.ToString().Contains("SharpDX.")))
 			{
 				SetRenderer(hardware: false);
 				return true;
