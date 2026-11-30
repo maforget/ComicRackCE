@@ -414,16 +414,16 @@ namespace cYo.Projects.ComicRack.Engine
                         return new Regex(regexPattern, RegexOptions.IgnoreCase);
                     }).ToList();
 
-                    foreach (string item in from f in new DirectoryInfo(text).EnumerateFiles().Select(x => x.Name)
-											where !keepPatterns.Any(regex => regex.IsMatch(f))
-                                            select f)
+                    foreach (string item in from f in new DirectoryInfo(text).EnumerateFiles()
+											where !keepPatterns.Any(regex => regex.IsMatch(f.Name))
+                                            select f.FullName)
 					{
 						FileUtility.SafeDelete(item);
 					}
 
-                    foreach (string item2 in from f in new DirectoryInfo(text).EnumerateDirectories().Select(x => x.Name)
-                                             where !keepPatterns.Any(regex => regex.IsMatch(f))
-                                            select f)
+                    foreach (string item2 in from f in new DirectoryInfo(text).EnumerateDirectories()
+                                             where !keepPatterns.Any(regex => regex.IsMatch(f.Name))
+                                            select f.FullName)
                     {
 						FileUtility.SafeDirectoryDelete(item2);
 					}
