@@ -1,0 +1,19 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="ComicBookDialog" CultureName="uk">
+  <Texts>
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="ShowList" Text="Показати список" Comment="Show Public"/>
+    <Text Key="RefreshList" Text="Оновити" Comment="Refresh"/>
+    <Text Key="OpenRemoteDialog" Text="Відкрити віддалену бібліотеку" Comment="Open Remote Library"/>
+    <Text Key="labelServerAddress" Text="Адреса бібліотеки:" Comment="Library Address:"/>
+    <Text Key="colName" Text="Назва" Comment="Name"/>
+    <Text Key="colDescription" Text="Опис" Comment="Description"/>
+    <Text Key="colEdit" Text="Редагування" Comment="Edit"/>
+    <Text Key="colExport" Text="Експорт" Comment="Export"/>
+    <Text Key="labelListPassword" Text="Пароль приватного списку:" Comment="Private List Password:"/>
+    <Text Key="labelFailedServerList" Text="Не вдалося отримати список серверів!" Comment="Failed to get Server List!"/>
+    <Text Key="groupLocal" Text="Локальні спільні бібліотеки" Comment="Local Shares"/>
+    <Text Key="groupInternet" Text="Спільні бібліотеки в інтернеті" Comment="Internet Shares"/>
+  </Texts>
+</TR>

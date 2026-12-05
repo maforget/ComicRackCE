@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="TextBoxContextMenu" CultureName="uk">
+  <Texts>
+    <Text Key="miUndo" Text="Скасувати дію" Comment="Undo"/>
+    <Text Key="miRedo" Text="Повторити дію" Comment="Redo"/>
+    <Text Key="miCut" Text="Вирізати" Comment="Cut"/>
+    <Text Key="miCopy" Text="Копіювати" Comment="Copy"/>
+    <Text Key="miPaste" Text="Вставити" Comment="Paste"/>
+    <Text Key="miDelete" Text="Видалити" Comment="Delete"/>
+    <Text Key="miSelectAll" Text="Виділити все" Comment="Select All"/>
+  </Texts>
+</TR>

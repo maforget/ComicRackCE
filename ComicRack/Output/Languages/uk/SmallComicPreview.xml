@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="SmallComicPreview" CultureName="uk">
+  <Texts>
+    <Text Key="tsbOpen" Text="Відкрити" Comment="Open"/>
+    <Text Key="tbClose" Text="Закрити" Comment="Close" />
+    <Text Key="tsbFirst" Text="Перша сторінка" Comment="First" />
+    <Text Key="tsbFirst.Tooltip" Text="Показати першу сторінку" Comment="Go to first page" />
+    <Text Key="tsbLast" Text="Остання сторінка" Comment="Last" />
+    <Text Key="tsbLast.Tooltip" Text="Показати останню сторінку" Comment="Go to last page" />
+    <Text Key="tsbNext" Text="Наступна сторінка" Comment="Next" />
+    <Text Key="tsbNext.Tooltip" Text="Показати наступну сторінку" Comment="Go to next page" />
+    <Text Key="tsbPrev" Text="Попередня сторінка" Comment="Previous" />
+    <Text Key="tsbPrev.Tooltip" Text="Показати попередню сторінку" Comment="Go to previous page" />
+    <Text Key="tsbRefresh" Text="Оновити" Comment="Refresh" />
+    <Text Key="tsbTwoPages" Text="Дві сторінки" Comment="Two Pages" />
+    <Text Key="tsbTwoPages.Tooltip" Text="Показати одну або дві сторінки" Comment="Show one or two pages" />
+    <Text Key="pageViewer" Text="Нічого не вибрано" Comment="Nothing Selected" />
+    <Text Key="PreviewOnlyForComics" Text="Попередній перегляд доступний лише для коміксів" Comment="Preview is only available for Books"/>
+  </Texts>
+</TR>

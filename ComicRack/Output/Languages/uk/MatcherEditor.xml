@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="MatcherEditor" CultureName="uk">
+  <Texts>
+    <Text Key="miNewRule" Text="Нове правило" Comment="New Rule"/>
+    <Text Key="miNewGroup" Text="Нова група" Comment="New Group"/>
+    <Text Key="miDelete" Text="Видалити" Comment="Delete"/>
+    <Text Key="miCut" Text="Вирізати" Comment="Cut"/>
+    <Text Key="miCopy" Text="Копіювати" Comment="Copy"/>
+    <Text Key="miPaste" Text="Вставити" Comment="Paste"/>
+    <Text Key="miMoveUp" Text="Перемістити вгору" Comment="Move Up"/>
+    <Text Key="miMoveDown" Text="Перемістити вниз" Comment="Move Down"/>
+  </Texts>
+</TR>

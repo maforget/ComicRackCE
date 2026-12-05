@@ -1,0 +1,11 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="DeviceSelectDialog" CultureName="uk">
+  <Texts>
+    <Text Key="DeviceSelectDialog" Text="Вибір пристрою" Comment="Select Device" />
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="colName" Text="Назва" Comment="Name"/>
+    <Text Key="colModel" Text="Модель" Comment="Model"/>
+    <Text Key="colSerial" Text="Серійний номер" Comment="Serial"/>
+  </Texts>
+</TR>

@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="Script.CommitProposed" CultureName="uk">
+  <Texts>
+    <Text Key="AskCommit" Text="Справді зберегти запропоновані значення?\nЗапропоновані значення сформовано з назви файлу й позначено сірим кольором." Comment="Do you really want to make the proposed values permanent?\nProposed values are generated from the filename and are displayed in gray" />
+    <Text Key="Name" Text="Зберегти запропоновані значення..." Comment="Commit Proposed Values..." />
+    <Text Key="Overwrite" Text="&amp;Перезаписати наявні значення" Comment="&amp;Also overwrite existing values" />
+    <Text Key="Write" Text="Записати" Comment="Write" />
+    <Text Key="Description" Text="Сценарій для збереження запропонованих значень коміксу" Comment="A script to makes the proposed values for the Book permanent"/>
+  </Texts>
+</TR>

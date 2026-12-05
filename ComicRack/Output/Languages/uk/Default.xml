@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="Default" CultureName="uk">
+  <Texts>
+    <Text Key="Clear" Text="Очистити" Comment="Clear" />
+    <Text Key="ClearAll" Text="Очистити все" Comment="Clear all" />
+    <Text Key="Copy" Text="Копіювати" Comment="Copy" />
+    <Text Key="Invert" Text="Інвертувати" Comment="Invert" />
+    <Text Key="Layout" Text="Макет" Comment="Layout" />
+    <Text Key="None" Text="Немає" Comment="None" />
+    <Text Key="NotAvailable" Text="-" Comment="NA" />
+    <Text Key="Paste" Text="Вставити" Comment="Paste" />
+    <Text Key="SetAll" Text="Позначити все" Comment="Set all" />
+    <Text Key="Unknown" Text="Невідомо" Comment="Unknown" />
+    <Text Key="Unspecified" Text="Не вказано" Comment="Unspecified" />
+    <Text Key="Workspace" Text="Робочий простір" Comment="Workspace" />
+    <Text Key="Workspaces" Text="Робочі простори" Comment="Workspaces" />
+    <Text Key="System" Text="Система" Comment="System" />
+    <Text Key="Books" Text="комікси" Comment="books" />
+    <Text Key="Book" Text="комікс" Comment="book" />
+    <Text Key="Page" Text="сторінка" Comment="page" />
+    <Text Key="Yes" Text="Так" Comment="Yes" />
+    <Text Key="No" Text="Ні" Comment="No" />
+    <Text Key="Not" Text="Не" Comment="Not" />
+    <Text Key="Cancel" Text="Скасувати" Comment="Cancel"/>
+    <Text Key="Bookmark" Text="Закладка" Comment ="Bookmark"/>
+    <Text Key="Restart" Text="Перезапустити" Comment="Restart"/>
+    <Text Key="All" Text="Усі" Comment="All"/>
+    <Text Key="Import" Text="Імпортувати" Comment="Import"/>
+    <Text Key="New" Text="Новий" Comment="New"/>
+    <Text Key="Recent" Text="Нещодавні" Comment="Recent"/>
+    <Text Key="Waiting" Text="Очікування" Comment="Waiting"/>
+    <Text Key="Running" Text="Виконується" Comment="Running"/>
+    <Text Key="Completed" Text="Завершено" Comment="Completed"/>
+    <Text Key="Disable" Text="Вимкнути" Comment="Disable"/>
+    <Text Key="Server" Text="Сервер" Comment="Server"/>
+    <Text Key="Keep" Text="Залишити" Comment="Keep"/>
+    <Text Key="Save" Text="Зберегти" Comment="Save"/>
+    <Text Key="Search" Text="Пошук" Comment="Search"/>
+    <Text Key="LogicNot" Text="Заперечення" Comment="Negation"/>
+    <Text Key="Default" Text="За замовчуванням" Comment="Default"/>
+    <Text Key="Connect" Text="Підключитися" Comment="Connect"/>
+    <Text Key="Windows" Text="Вікна" Comment="Windows"/>
+    <Text Key="Lists" Text="Списки" Comment="Lists"/>
+    <Text Key="Layout" Text="Макет" Comment="Layout"/>
+    <Text Key="Display" Text="Відображення" Comment="Display"/>
+    <Text Key="Start" Text="Початок" Comment="Start"/>
+    <Text Key="End" Text="Кінець" Comment="End"/>
+    <Text Key="Configure" Text="Налаштувати" Comment="Configure"/>
+    <Text Key="Unlimited" Text="Без обмежень" Comment="Unlimited"/>
+  </Texts>
+</TR>

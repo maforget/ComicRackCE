@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="DonationDialog" CultureName="uk">
+  <Texts>
+    <Text Key="btCancel" Text="Пізніше" Comment="Skip for now" />
+    <Text Key="btOK" Text="Гаразд" Comment="OK" />
+    <Text Key="DonationDialog" Text="Підтримайте ComicRack..." Comment="Support ComicRack..."/>
+    <Text Key="labelDonationText"
+          Text="У розробку ComicRack вкладено сотні годин праці. Це не продукт великої компанії з розробки програм. Якщо ви користуєтеся ComicRack і він вам подобається, підтримайте його пожертвою.\n\nСприймайте пожертву як частування кількома кухлями пива на знак подяки за всю цю працю. Після переказу пожертви ви зможете активувати ComicRack, указавши електронну адресу, використану для переказу, і більше не бачитимете цього повідомлення.\n\nУсі можливості ComicRack доступні й без пожертви."
+          Comment="ComicRack is the product of hundreds of hours of work and there's no big Software Company behind it. Please consider giving something back if you're using ComicRack and having fun with it.\n\nYou can think of this as paying me a few beers for all the work. After the donation is completed you can activate this copy with your donation email address and never see this message again.\n\nComicRack is fully functional even if you decide to not make a donation."/>
+    <Text Key="labelThankYou" Text="Дякуємо за підтримку ComicRack!" Comment="Thank you for supporting ComicRack!"/>
+    <Text Key="groupDonate" Text="Пожертва" Comment="Donate"/>
+    <Text Key="labelStepOne" Text="Крок 1:\nВідвідайте сайт ComicRack, щоб зробити пожертву." Comment="Step One:\nVisit ComicRack on the web to donate"/>
+    <Text Key="labelStepTwo"
+          Text="Крок 2:\nУведіть електронну адресу, яку використали для пожертви, і перевірте її.\nРеєстрація пожертви може тривати кілька хвилин, тож цей крок можна виконати трохи пізніше."
+          Comment="Step Two:\nEnter your donation email and validate it.\nIt may take a few minutes for your donation to be registered so you can do this step a little later."/>
+    <Text Key="btDonate" Text="Зробити пожертву" Comment="Donation Page"/>
+    <Text Key="btValidate" Text="Перевірити" Comment="Validate"/>
+    <Text Key="labelEmail" Text="Електронна адреса:" Comment="Email Address:"/>
+    <Text Key="TriggerRun" Text="Кількість запусків ComicRack: {0}!" Comment="You have started ComicRack {0} times!"/>
+    <Text Key="TriggerBooks" Text="Коміксів у вашій бібліотеці ComicRack: {0}!" Comment="You are managing {0} books with ComicRack!"/>
+    <Text Key="ServerError" Text="Не вдалося зв’язатися із сервером ComicRack для перевірки електронної адреси. Перевірте підключення до інтернету!" Comment="Could not contact the ComicRack server to validate the Email address. Please check your internet connection!"/>
+  </Texts>
+</TR>

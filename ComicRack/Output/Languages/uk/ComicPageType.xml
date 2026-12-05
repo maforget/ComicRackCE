@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="ComicPageType" CultureName="uk">
+  <Texts>
+    <Text Key="Advertisement" Text="Реклама" Comment="Advertisement" />
+    <Text Key="BackCover" Text="Задня обкладинка" Comment="Back Cover" />
+    <Text Key="Deleted" Text="Видалена" Comment="Deleted" />
+    <Text Key="Editorial" Text="Від редакції" Comment="Editorial" />
+    <Text Key="FrontCover" Text="Передня обкладинка" Comment="Front Cover" />
+    <Text Key="InnerCover" Text="Внутрішній бік обкладинки" Comment="Inner Cover" />
+    <Text Key="Letters" Text="Листи читачів" Comment="Letters" />
+    <Text Key="Other" Text="Інше" Comment="Other" />
+    <Text Key="Preview" Text="Анонс" Comment="Preview" />
+    <Text Key="Roundup" Text="Короткий зміст" Comment="Roundup" />
+    <Text Key="Story" Text="Історія" Comment="Story" />
+  </Texts>
+</TR>

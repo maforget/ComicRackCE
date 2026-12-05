@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="ComicDataPasteDialog" CultureName="uk">
+  <Texts>
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="btMarkAll" Text="&amp;Усі" Comment="&amp;All" />
+    <Text Key="btMarkDefined" Text="Лише &amp;заповнені" Comment="Only &amp;Set" />
+    <Text Key="btMarkNone" Text="Зняти &amp;всі" Comment="&amp;Clear" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="chkAlternateCount" Text="Альт. кількість" Comment="Alt. Total Number" />
+    <Text Key="chkAlternateNumber" Text="Альт. номер" Comment="Alt. Number" />
+    <Text Key="chkAlternateSeries" Text="Альт. серія" Comment="Alt. Series" />
+    <Text Key="chkColor" Text="Корекція кольорів" Comment="Color Adjustment" />
+    <Text Key="chkColorist" Text="Колорист" Comment="Colorist" />
+    <Text Key="chkCount" Text="Кількість" Comment="Total Number" />
+    <Text Key="chkCover" Text="Художник обкладинки" Comment="Cover Artist" />
+    <Text Key="chkEditor" Text="Редактор" Comment="Editor" />
+    <Text Key="chkGenre" Text="Жанр" Comment="Genre" />
+    <Text Key="chkImprint" Text="Імпринт" Comment="Imprint" />
+    <Text Key="chkInker" Text="Контурист" Comment="Inker" />
+    <Text Key="chkLanguage" Text="Мова" Comment="Language" />
+    <Text Key="chkLetterer" Text="Літерувальник" Comment="Letterer" />
+    <Text Key="chkMonth" Text="Місяць" Comment="Month" />
+    <Text Key="chkNotes" Text="Нотатки" Comment="Notes" />
+    <Text Key="chkNumber" Text="Номер" Comment="Number" />
+    <Text Key="chkPenciller" Text="Художник" Comment="Penciller" />
+    <Text Key="chkPublisher" Text="Видавництво" Comment="Publisher" />
+    <Text Key="chkRating" Text="Моя оцінка" Comment="My Rating" />
+    <Text Key="chkCommunityRating" Text="Оцінка спільноти" Comment="Community Rating" />
+    <Text Key="chkSeries" Text="Серія" Comment="Series" />
+    <Text Key="chkSummary" Text="Короткий зміст" Comment="Summary" />
+    <Text Key="chkTags" Text="Мітки" Comment="Tags" />
+    <Text Key="chkTitle" Text="Назва" Comment="Title" />
+    <Text Key="chkVolume" Text="Том" Comment="Volume" />
+    <Text Key="chkWriter" Text="Сценарист" Comment="Writer" />
+    <Text Key="chkYear" Text="Рік" Comment="Year" />
+    <Text Key="chkManga" Text="Манґа" Comment="Manga" />
+    <Text Key="chkFormat" Text="Формат" Comment="Format" />
+    <Text Key="chkBlackAndWhite" Text="Чорно-білий" Comment="Black and White" />
+    <Text Key="ComicDataPasteDialog" Text="Вставлення даних (коміксів: {0})" Comment="Paste Data into {0} Books" />
+    <Text Key="chkAgeRating" Text="Віковий рейтинг" Comment="Age Rating"/>
+    <Text Key="chkCharacters" Text="Персонажі" Comment="Characters"/>
+    <Text Key="chkWeb" Text="Вебпосилання" Comment="Web"/>
+    <Text Key="chkLocations" Text="Місця подій" Comment="Locations"/>
+    <Text Key="chkTeams" Text="Команди" Comment="Teams"/>
+    <Text Key="chkBookPrice" Text="Ціна" Comment="Price"/>
+    <Text Key="chkBookAge" Text="Вік" Comment="Age"/>
+    <Text Key="chkBookCondition" Text="Стан примірника" Comment="Condition"/>
+    <Text Key="chkBookStore" Text="Магазин" Comment="Store"/>
+    <Text Key="chkBookOwner" Text="Власник" Comment="Owner"/>
+    <Text Key="chkBookLocation" Text="Місце зберігання" Comment="Location"/>
+    <Text Key="chkBookCollectionStatus" Text="Статус у колекції" Comment="Collection Status"/>
+    <Text Key="chkBookNotes" Text="Нотатки" Comment="Notes"/>
+    <Text Key="chkISBN" Text="ISBN" Comment="ISBN"/>
+    <Text Key="grpMain" Text="Основні відомості" Comment="Main" />
+    <Text Key="grpPlotNotes" Text="Сюжет і нотатки" Comment="Plot &amp; Notes" />
+    <Text Key="grpArtists" Text="Автори й учасники" Comment="Artists / People Involved" />
+    <Text Key="grpCatalog" Text="Колекція" Comment="Catalog" />
+    <Text Key="chkPageCount" Text="Сторінки" Comment="Pages"/>
+    <Text Key="chkOpenTime" Text="Відкрито / прочитано" Comment="Opened/Read"/>
+    <Text Key="chkReleasedTime" Text="Випущено" Comment="Released"/>
+    <Text Key="chkAddedTime" Text="Додано / придбано" Comment="Added/Purchased"/>
+    <Text Key="chkSeriesComplete" Text="Повна серія" Comment="Series complete"/>
+    <Text Key="chkStoryArc" Text="Сюжетна арка" Comment="Story Arc"/>
+    <Text Key="chkSeriesGroup" Text="Група серій" Comment="Series Group"/>
+    <Text Key="chkMainCharacterOrTeam" Text="Головний персонаж / команда" Comment="Main Character"/>
+    <Text Key="chkReview" Text="Рецензія" Comment="Review"/>
+    <Text Key="grpCustom" Text="Власні поля" Comment="Custom"/>
+  </Texts>
+</TR>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="EditListDialog" CultureName="uk">
+  <Texts>
+    <Text Key="EditListDialog" Text="Редагування списку" Comment="Edit List" />
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="labelName" Text="Назва:" Comment="Name:" />
+    <Text Key="labelBooks" Text="Комікси:" Comment="Books:" />
+    <Text Key="labelNotes" Text="Нотатки:" Comment="Notes:" />
+    <Text Key="CombineMode" Text="Усі комікси з усіх списків|Лише комікси, що є в кожному списку|Порожній список" Comment="All Books from every list|Only Books existing in every list|Empty list"/>
+    <Text Key="chkQuickOpen" Text="Швидке відкриття" Comment="Quick Open"/>
+  </Texts>
+</TR>

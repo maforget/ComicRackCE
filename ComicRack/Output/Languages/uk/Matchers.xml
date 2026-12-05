@@ -1,0 +1,109 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="Matchers" CultureName="uk">
+  <Texts>
+    <Text Key="YesNoOperators" Text="Так|Ні|Невідомо" Comment="is Yes|is No|is Unknown" />
+    <Text Key="MangaYesNoOperators" Text="Так|Так (справа наліво)|Ні|Невідомо" Comment="is Yes|is Yes (Right to Left)|is No|is Unknown" />
+    <Text Key="OnOffOperators" Text="Увімкнено|Вимкнено" Comment="On|Off"/>
+    <Text Key="TrueFalseOperators" Text="Істина|Хиба" Comment="is True|is False"/>
+    <Text Key="ComicBookAddedMatcher" Text="Додано" Comment="Added" />
+    <Text Key="ComicBookReleasedMatcher" Text="Випущено" Comment="Released" />
+    <Text Key="ComicBookAllPropertiesMatcher" Text="Усі поля" Comment="All" />
+    <Text Key="ComicBookCountMatcher" Text="Кількість" Comment="Count" />
+    <Text Key="ComicBookAlternateCountMatcher" Text="Альтернативна кількість" Comment="Alternate Count" />
+    <Text Key="ComicBookAlternateNumberMatcher" Text="Альтернативний номер" Comment="Alternate Number" />
+    <Text Key="ComicBookAlternateSeriesMatcher" Text="Альтернативна серія" Comment="Alternate Series" />
+    <Text Key="ComicBookColoristMatcher" Text="Колорист" Comment="Colorist" />
+    <Text Key="ComicBookFileMatcher" Text="Файл" Comment="File" />
+    <Text Key="ComicBookFullPathMatcher" Text="Шлях до файлу" Comment="File Path" />
+    <Text Key="ComicBookGenreMatcher" Text="Жанр" Comment="Genre" />
+    <Text Key="ComicBookImprintMatcher" Text="Імпринт" Comment="Imprint" />
+    <Text Key="ComicBookInkerMatcher" Text="Контурист" Comment="Inker" />
+    <Text Key="ComicBookLanguageMatcher" Text="Мова" Comment="Language" />
+    <Text Key="ComicBookMangaMatcher" Text="Манґа" Comment="Manga" />
+    <Text Key="ComicBookSeriesCompleteMatcher" Text="Повна серія" Comment="Series complete" />
+    <Text Key="ComicBookBlackAndWhiteMatcher" Text="Чорно-білий" Comment="Black and White" />
+    <Text Key="ComicBookMonthMatcher" Text="Місяць" Comment="Month" />
+    <Text Key="ComicBookDayMatcher" Text="День" Comment="Day" />
+    <Text Key="ComicBookWeekMatcher" Text="Тиждень" Comment="Week" />
+    <Text Key="ComicBookNumberMatcher" Text="Номер" Comment="Number" />
+    <Text Key="ComicBookOpenedMatcher" Text="Відкрито" Comment="Opened" />
+    <Text Key="ComicBookPageCountMatcher" Text="Кількість сторінок" Comment="Page Count" />
+    <Text Key="ComicBookPencillerMatcher" Text="Художник" Comment="Penciller" />
+    <Text Key="ComicBookPublisherMatcher" Text="Видавництво" Comment="Publisher" />
+    <Text Key="ComicBookCoverArtistMatcher" Text="Художник обкладинки" Comment="Cover Artist"/>
+    <Text Key="ComicBookRatingMatcher" Text="Моя оцінка" Comment="My Rating" />
+    <Text Key="ComicBookCommunityRatingMatcher" Text="Оцінка спільноти" Comment="Community Rating" />
+    <Text Key="ComicBookReadPercentageMatcher" Text="Відсоток прочитаного" Comment="Read Percentage" />
+    <Text Key="ComicBookSeriesMatcher" Text="Серія" Comment="Series" />
+    <Text Key="ComicBookSummaryMatcher" Text="Короткий зміст" Comment="Summary" />
+    <Text Key="ComicBookNotesMatcher" Text="Нотатки" Comment="Notes" />
+    <Text Key="ComicBookTagsMatcher" Text="Мітки" Comment="Tags" />
+    <Text Key="ComicBookTitleMatcher" Text="Назва" Comment="Title" />
+    <Text Key="ComicBookVolumeMatcher" Text="Том" Comment="Volume" />
+    <Text Key="ComicBookWriterMatcher" Text="Сценарист" Comment="Writer" />
+    <Text Key="ComicBookYearMatcher" Text="Рік" Comment="Year" />
+    <Text Key="ComicBookFileFormatMatcher" Text="Формат файлу" Comment="File Format" />
+    <Text Key="DateOperators" Text="дорівнює|пізніше за|раніше за|за останній період|у діапазоні" Comment="is|is after|is before|is in the last|is in the range" />
+    <Text Key="Days" Text="дн." Comment="Days" />
+    <Text Key="Name" Text="Назва" Comment="Name" />
+    <Text Key="NumericOperators" Text="дорівнює|більше за|менше за|у діапазоні" Comment="is|is greater|is smaller|is in the range" />
+    <Text Key="StringOperators" Text="дорівнює|містить|містить будь-яке з|містить усі з|починається з|закінчується на|список містить|регулярний вираз" Comment="is|contains|contains any of|contains all of|starts with|ends with|list contains|regular expression" />
+    <Text Key="ComicBookAgeRatingMatcher" Text="Віковий рейтинг" Comment="Age Rating"/>
+    <Text Key="ComicBookCharactersMatcher" Text="Персонажі" Comment="Characters"/>
+    <Text Key="ComicBookTeamsMatcher" Text="Команди" Comment="Teams"/>
+    <Text Key="ComicBookLocationsMatcher" Text="Місця подій" Comment="Locations"/>
+    <Text Key="ComicBookEditorMatcher" Text="Редактор" Comment="Editor"/>
+    <Text Key="ComicBookPublishedMatcher" Text="Опубліковано" Comment="Published"/>
+    <Text Key="ComicBookDirectoryMatcher" Text="Тека файлу" Comment="File Directory"/>
+    <Text Key="ComicBookPluginMatcher" Text="Власні сценарії" Comment="User Scripts"/>
+    <Text Key="ComicBookExpressionMatcher" Text="Вираз" Comment="Expression"/>
+    <Text Key="ComicBookModifiedMatcher" Text="Файл змінено" Comment="File Modified"/>
+    <Text Key="ComicBookCreationMatcher" Text="Файл створено" Comment="File Created"/>
+    <Text Key="ComicBookModifiedInfoMatcher" Text="Відомості змінено" Comment="Modified Info" />
+    <Text Key="ComicBookIsLinkedMatcher" Text="Пов’язано з файлом" Comment="Linked to File" />
+    <Text Key="ComicBookCheckedMatcher" Text="Позначено" Comment="Is Checked" />
+    <Text Key="ComicBookBookmarkCountMatcher" Text="Кількість закладок" Comment="Bookmark Count"/>
+    <Text Key="ComicBookDuplicateMatcher" Text="Лише дублікати" Comment="Only Duplicates"/>
+    <Text Key="ComicBookHasCustomValuesMatcher" Text="Є власні значення" Comment="Has Custom Values"/>
+    <Text Key="ComicBookCustomValuesMatcher" Text="Власне значення" Comment="Custom Value"/>
+    <Text Key="ComicBookNewPagesMatcher" Text="Нові сторінки" Comment="New Pages"/>
+    <Text Key="ComicBookFileSizeMatcher" Text="Розмір файлу" Comment="File Size"/>
+    <Text Key="ComicBookBookPriceMatcher" Text="Ціна" Comment="Book Price"/>
+    <Text Key="ComicBookBookStoreMatcher" Text="Магазин" Comment="Book Store"/>
+    <Text Key="ComicBookBookOwnerMatcher" Text="Власник" Comment="Book Owner"/>
+    <Text Key="ComicBookBookAgeMatcher" Text="Вік коміксу" Comment ="Book Age"/>
+    <Text Key="ComicBookBookConditionMatcher" Text="Стан примірника" Comment="Book Condition"/>
+    <Text Key="ComicBookBookCollectionStatusMatcher" Text="Статус у колекції" Comment="Book Collection Status"/>
+    <Text Key="ComicBookBookLocationMatcher" Text="Місце зберігання" Comment="Book Location"/>
+    <Text Key="ComicBookBookNotesMatcher" Text="Нотатки про примірник" Comment="Book Notes"/>
+    <Text Key="MB" Text="МБ" Comment="MB"/>
+    <Text Key="SmartListSeriesCountMatcher" Text="Серія: комікси" Comment="Series: Books"/>
+    <Text Key="SmartListSeriesLastNumberMatcher" Text="Серія: останній номер" Comment="Series: Last Number"/>
+    <Text Key="SmartListSeriesFirstNumberMatcher" Text="Серія: перший номер" Comment="Series: First Number"/>
+    <Text Key="SmartListSeriesMinYearMatcher" Text="Серія: перший рік" Comment="Series: First Year"/>
+    <Text Key="SmartListSeriesMaxYearMatcher" Text="Серія: останній рік" Comment="Series: Last Year"/>
+    <Text Key="SmartListSeriesPageCountMatcher" Text="Серія: сторінки" Comment="Series: Pages"/>
+    <Text Key="SmartListSeriesPagesReadMatcher" Text="Серія: прочитані сторінки" Comment="Series: Pages Read"/>
+    <Text Key="SmartListSeriesPercentReadMatcher" Text="Серія: відсоток прочитаного" Comment="Series: Percent Read"/>
+    <Text Key="SmartListSeriesAverageRatingMatcher" Text="Серія: моя середня оцінка" Comment="Series: My Average Rating"/>
+    <Text Key="SmartListSeriesAverageCommunityRatingMatcher" Text="Серія: середня оцінка спільноти" Comment="Series: Community Average Rating"/>
+    <Text Key="SmartListSeriesRunningTimeYearsMatcher" Text="Серія: тривалість видання, років" Comment="Series: Running Time Years"/>
+    <Text Key="SmartListSeriesGapsMatcher" Text="Серія: пропуски" Comment="Series: Gaps"/>
+    <Text Key="SmartListSeriesMaxGapSizeMatcher" Text="Серія: найбільший пропуск" Comment="Series: Biggest Gap"/>
+    <Text Key="SmartListSeriesEndOfGapMatcher" Text="Серія: кінець пропуску" Comment="Series: Start of Gap"/>
+    <Text Key="SmartListSeriesStartOfGapMatcher" Text="Серія: початок пропуску" Comment="Series: End of Gap"/>
+    <Text Key="ComicBookISBNMatcher" Text="ISBN" Comment="ISBN"/>
+    <Text Key="SmartListSeriesLastAddedTimeMatcher" Text="Серія: комікс додано" Comment="Series: Book added"/>
+    <Text Key="SmartListSeriesLastReleasedTimeMatcher" Text="Серія: комікс випущено" Comment="Series: Book released"/>
+    <Text Key="SmartListSeriesLastOpenedTimeMatcher" Text="Серія: відкрито" Comment="Series: Opened"/>
+    <Text Key="SmartListSeriesLastPublishedTimeMatcher" Text="Серія: опубліковано" Comment="Series: Published"/>
+    <Text Key="SmartListSeriesMaxCountMatcher" Text="Серія: найбільша кількість" Comment="Series: Highest Count"/>
+    <Text Key="SmartListSeriesMinCountMatcher" Text="Серія: найменша кількість" Comment="Series: Lowest Count"/>
+    <Text Key="SmartListSeriesAllCompleteMatcher" Text="Серія: усі повні" Comment="Series: All compelte"/>
+    <Text Key="ComicBookScanInformationMatcher" Text="Відомості про сканування" Comment="Scanning Information"/>
+    <Text Key="ComicBookStoryArcMatcher" Text="Сюжетна арка" Comment="Story Arc"/>
+    <Text Key="ComicBookSeriesGroupMatcher" Text="Група серій" Comment="Series Group"/>
+    <Text Key="ComicBookMainCharacterOrTeamMatcher" Text="Головний персонаж / команда" Comment="Main Character/Team"/>
+    <Text Key="ComicBookReviewMatcher" Text="Рецензія" Comment="Review"/>
+  </Texts>
+</TR>

@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="SmartListDialog" CultureName="uk">
+  <Texts>
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="btApply" Text="&amp;Застосувати" Comment="&amp;Apply" />
+    <Text Key="btPrev" Text="&amp;Попередній" Comment="&amp;Previous"/>
+    <Text Key="btNext" Text="&amp;Наступний" Comment="&amp;Next"/>
+    <Text Key="labelMatch" Text="Відповідність" Comment="Match" />
+    <Text Key="labelRules" Text="із наведених правил. Джерело:" Comment="of the following rules on" />
+    <Text Key="SmartListDialog" Text="Редагування розумного списку" Comment="Edit Smart List" />
+    <Text Key="SmartListQueryDialog" Text="Редагування розумного списку" Comment="Edit Smart List" />
+    <Text Key="MatchMode" Text="усім|хоча б одному" Comment="All|Any" />
+    <Text Key="chkLimit" Text="Обмеження:" Comment="Limit to"/>
+    <Text Key="chkQuickOpen" Text="Швидке відкриття" Comment="Quick Open"/>
+    <Text Key="cbLimitType.Item0" Text="Комікси" Comment="Books"/>
+    <Text Key="cbLimitType.Item1" Text="МБ" Comment="MB"/>
+    <Text Key="cbLimitType.Item2" Text="ГБ" Comment="GB"/>
+    <Text Key="FullLibrary" Text="Уся бібліотека" Comment="Full Library"/>
+    <Text Key="labelSubRules" Text="із наведених правил:" Comment ="of the following rules:"/>
+    <Text Key="labelName" Text="Назва:" Comment="Name:" />
+    <Text Key="labelNotes" Text="Нотатки:" Comment="Notes:" />
+    <Text Key="labelFilterReset" Text="Деякі комікси вручну вилучено з цього списку" Comment="Some Books have been manually remove from the list"/>
+    <Text Key="btFilterReset" Text="Скинути" Comment="Reset"/>
+    <Text Key="miInsertMatch" Text="Вставити умову" Comment="Insert Match"/>
+    <Text Key="miInsertValue" Text="Вставити значення" Comment="Insert Value"/>
+    <Text Key="btQuery" Text="Запит" Comment="Query"/>
+    <Text Key="btDesigner" Text="Конструктор" Comment="Designer"/>
+  </Texts>
+</TR>

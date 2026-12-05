@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="ItemView" CultureName="uk">
+  <Texts>
+    <Text Key="AutoFitAllColumns" Text="Розтягнути всі стовпці на всю ширину" Comment="Auto Fit All Columns" />
+    <Text Key="AutoSizeAllColumns" Text="Підібрати ширину всіх стовпців" Comment="Auto Size All Columns" />
+    <Text Key="AutoSizeColumn" Text="Підібрати ширину стовпця" Comment="Auto Size Column" />
+    <Text Key="miArrange" Text="Сортувати за" Comment="Arrange by" />
+    <Text Key="miGroup" Text="Групувати за" Comment="Group by" />
+    <Text Key="miStack" Text="Об’єднувати у стоси за" Comment="Stack by" />
+    <Text Key="miViewDetails" Text="Подробиці" Comment="Details" />
+    <Text Key="miViewMode" Text="Вигляд" Comment="View" />
+    <Text Key="miViewThumbs" Text="Мініатюри" Comment="Thumbnails" />
+    <Text Key="miViewTiles" Text="Плитки" Comment="Tiles" />
+    <Text Key="NotGrouped" Text="Без групування" Comment="Not Grouped" />
+    <Text Key="NotSorted" Text="Без сортування" Comment="Not Sorted" />
+    <Text Key="NotStacked" Text="Без об’єднання у стоси" Comment="Not Stacked" />
+    <Text Key="Layout" Text="Макет" Comment="Layout" />
+  </Texts>
+</TR>

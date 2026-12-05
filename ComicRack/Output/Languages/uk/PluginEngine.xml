@@ -1,0 +1,16 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="PluginEngine" CultureName="uk">
+  <Texts>
+    <Text Key="EditUpdateBooksCommands" Text="Команди редагування й оновлення коміксів" Comment="Edit/Update Books Commands"/>
+    <Text Key="CreateNewBooksCommands" Text="Команди створення нових коміксів" Comment="Create New Books Commands"/>
+    <Text Key="BookPathParsers" Text="Аналізатори шляхів до файлів коміксів" Comment="Book Path Parsers"/>
+    <Text Key="ActionswhenComicRackstarts" Text="Дії під час запуску ComicRack" Comment="Actions when ComicRack starts"/>
+    <Text Key="ActionswhenComicRackshutsdown" Text="Дії під час завершення роботи ComicRack" Comment="Actions when ComicRack shuts down"/>
+    <Text Key="ActionswhenBooksareopened" Text="Дії під час відкриття коміксів" Comment="Actions when Books are opened"/>
+    <Text Key="ActionswhenReaderisresized" Text="Дії під час зміни розміру області читання" Comment="Actions when Reader is resized"/>
+    <Text Key="AdditionalSearchProviders" Text="Додаткові пошукові служби" Comment="Additional Search Providers"/>
+    <Text Key="BookInformationPanels" Text="Панелі відомостей про комікси" Comment="Book Information Panels"/>
+    <Text Key="QuickOpenPanels" Text="Панелі швидкого відкриття" Comment="Quick Open Panels"/>
+    <Text Key="CustomBookThumbnailOverlays" Text="Додаткові накладки на мініатюри коміксів" Comment="Custom Book Thumbnail Overlays"/>
+  </Texts>
+</TR>

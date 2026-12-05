@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="QuickOpenView" CultureName="uk">
+  <Texts>
+    <Text Key="btOpen" Text="Відкрити" Comment="Open" />
+    <Text Key="btBrowser" Text="Оглядач" Comment="Browser" />
+    <Text Key="btOpenFile" Text="Відкрити файл..." Comment="Open File..."/>
+    <Text Key="panelQuickopen" Text="Комікси 743" Comment="Comics"/>
+  </Texts>
+</TR>

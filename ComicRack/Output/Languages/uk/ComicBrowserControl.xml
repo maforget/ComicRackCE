@@ -1,0 +1,113 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="ComicBrowserControl" CultureName="uk">
+  <Texts>
+    <Text Key="ArrangedBy" Text="Сортування: {0}" Comment="Arranged by {0}" />
+    <Text Key="ComicFiltered" Text="{0} відфільтровано" Comment="{0} filtered" />
+    <Text Key="ComicMulti" Text="Коміксів: {0}" Comment="{0} Books" />
+    <Text Key="ComicSelected" Text="{0} виділено" Comment="{0} selected" />
+    <Text Key="ComicSingle" Text="Коміксів: {0}" Comment="{0} Book" />
+    <Text Key="GroupedBy" Text="Групування: {0}" Comment="Grouped by {0}" />
+    <Text Key="miAddLibrary" Text="&amp;Додати до бібліотеки..." Comment="&amp;Add to Library" />
+    <Text Key="miAutomation" Text="Автоматизація" Comment="Automation" />
+    <Text Key="miCopyData" Text="Копіювати дані" Comment="&amp;Copy Data" />
+    <Text Key="miInvertSelection" Text="Інвертувати виділення" Comment="&amp;Invert Selection" />
+    <Text Key="miMarkAs" Text="По&amp;значити як" Comment="&amp;Mark as" />
+    <Text Key="miMarkRead" Text="&amp;Прочитано" Comment="&amp;Read" />
+    <Text Key="miMarkUnread" Text="&amp;Не прочитано" Comment="&amp;Unread" />
+    <Text Key="miMarkChecked" Text="Позначено" Comment="Checked" />
+    <Text Key="miMarkUnchecked" Text="Не позначено" Comment="Unchecked" />
+    <Text Key="miPasteData" Text="Вст&amp;авити дані..." Comment="&amp;Paste Data..." />
+    <Text Key="miProperties" Text="В&amp;ідомості..." Comment="&amp;Get Info..." />
+    <Text Key="miShowWeb" Text="Вебсторінка..." Comment="Web..."/>
+    <Text Key="miEdit" Text="Редагувати" Comment="Edit"/>
+    <Text Key="miRateMenu" Text="Моя &amp;оцінка" Comment="My &amp;Rating" />
+    <Text Key="miRating0" Text="Без оцінки" Comment="None" />
+    <Text Key="miRating1" Text="* (1 зірка)" Comment="* (1 Star)" />
+    <Text Key="miRating2" Text="** (2 зірки)" Comment="** (2 Stars)" />
+    <Text Key="miRating3" Text="*** (3 зірки)" Comment="*** (3 Stars)" />
+    <Text Key="miRating4" Text="**** (4 зірки)" Comment="**** (4 Stars)" />
+    <Text Key="miRating5" Text="***** (5 зірок)" Comment="***** (5 Stars)" />
+    <Text Key="miQuickRating" Text="Швидка оцінка й рецензія..." Comment="Quickly Rate and Review..." />
+    <Text Key="miRead" Text="&amp;Відкрити" Comment="&amp;Open" />
+    <Text Key="miReadTab" Text="Відкрити в новій вкладці" Comment="Open in new Tab" />
+    <Text Key="miRefreshInformation" Text="Оновити" Comment="Refresh" />
+    <Text Key="miRemove" Text="Вилучити..." Comment="Re&amp;move..." />
+    <Text Key="miRevealBrowser" Text="Показати в Провіднику" Comment="Reveal Book in &amp;Explorer" />
+    <Text Key="miSearchAll" Text="Усе" Comment="All" />
+    <Text Key="miSearchAll.Tooltip" Text="Швидкий пошук за всіма доступними даними" Comment="Quick Search is checking all available data" />
+    <Text Key="miSearchArtists" Text="Художники" Comment="Artists" />
+    <Text Key="miSearchArtists.Tooltip" Text="Швидкий пошук лише за художниками" Comment="Quick Search is checking all Artists" />
+    <Text Key="miSearchDescriptive" Text="Описи й нотатки" Comment="Descriptive" />
+    <Text Key="miSearchDescriptive.Tooltip" Text="Швидкий пошук лише в нотатках і короткому змісті" Comment="Quick Search is checking all notes and summaries" />
+    <Text Key="miSearchFile" Text="Назва файлу" Comment="Filename" />
+    <Text Key="miSearchFile.Tooltip" Text="Швидкий пошук лише за назвою файлу" Comment="Quick Search is only checking the Filename" />
+    <Text Key="miSearchCatalog" Text="Колекція" Comment="Catalog" />
+    <Text Key="miSearchCatalog.Tooltip" Text="Швидкий пошук лише в записах колекції" Comment="Quick Search is only checking Catalog entries" />
+    <Text Key="miSearchSeries" Text="Назва серії" Comment="Series" />
+    <Text Key="miSearchSeries.Tooltip" Text="Швидкий пошук лише за назвою серії" Comment="Quick Search is only checking the Series name" />
+    <Text Key="miSearchWriter" Text="Сценарист" Comment="Writer" />
+    <Text Key="miSearchWriter.Tooltip" Text="Швидкий пошук лише за сценаристом" Comment="Quick Search is only checking the Writer" />
+    <Text Key="miSelectAll" Text="Виділити все" Comment="Select &amp;All" />
+    <Text Key="miSetTopOfStack" Text="Зробити верхнім у стосі" Comment="Set as Top of Stack" />
+    <Text Key="miSetStackThumbnail" Text="Змінити мініатюру стосу..." Comment="Set custom Stack Thumbnail..."/>
+    <Text Key="miRemoveStackThumbnail" Text="Скинути мініатюру стосу" Comment="Remove custom Stack Thumbnail..."/>
+    <Text Key="miShowOnly" Text="Показувати комікси" Comment="&amp;Browse Comics" />
+    <Text Key="miShowOnlyAllComics" Text="Показувати всі" Comment="Show All" />
+    <Text Key="miShowOnlyReadComics" Text="Показувати прочитані" Comment="Show Read" />
+    <Text Key="miShowOnlyReadingComics" Text="Показувати ті, що читаю" Comment="Show Reading" />
+    <Text Key="miShowOnlyUnreadComics" Text="Показувати непрочитані" Comment="Show not Read" />
+    <Text Key="miShowOnlyDuplicates" Text="Показувати дублікати" Comment="Show Duplicates" />
+    <Text Key="miShowOnlyComics" Text="Показувати лише комікси" Comment="Show only Books"/>
+    <Text Key="miShowOnlyFileless" Text="Показувати лише записи без файлів" Comment="Show only fileless Entries"/>
+    <Text Key="miViewDetails" Text="&amp;Подробиці" Comment="&amp;Details" />
+    <Text Key="miViewThumbnails" Text="&amp;Мініатюри" Comment="T&amp;humbnails" />
+    <Text Key="miViewTiles" Text="П&amp;литки" Comment="&amp;Tiles" />
+    <Text Key="None" Text="Немає" Comment="None" />
+    <Text Key="NotArranged" Text="Без сортування" Comment="Not sorted" />
+    <Text Key="NotGrouped" Text="Без групування" Comment="Not grouped" />
+    <Text Key="NotStacked" Text="Без об’єднання у стоси" Comment="Not stacked" />
+    <Text Key="StackedBy" Text="Стоси: {0}" Comment="Stacked by {0}" />
+    <Text Key="tbbGroup" Text="Групувати" Comment="Group" />
+    <Text Key="tbbGroup.Tooltip" Text="Групувати комікси за різними критеріями" Comment="Group Books by different criteria" />
+    <Text Key="tbbGroupFilter.Tooltip" Text="Закрити цей стос" Comment="Close this Stack" />
+    <Text Key="tbbSort" Text="Сортувати" Comment="Arrange" />
+    <Text Key="tbbSort.Tooltip" Text="Змінити порядок сортування коміксів" Comment="Change the sort order of the Books" />
+    <Text Key="tbbStack" Text="Стоси" Comment="Stack" />
+    <Text Key="tbbView" Text="Вигляд" Comment="Views" />
+    <Text Key="tbbView.Tooltip" Text="Змінити спосіб відображення та вибрати, які комікси показувати" Comment="Change how and what Books are displayed" />
+    <Text Key="tsEditLayouts" Text="Редагувати макети..." Comment="&amp;Edit Layouts..." />
+    <Text Key="tsEditListLayout" Text="Реда&amp;гувати макет списку..." Comment="&amp;Edit List Layout..." />
+    <Text Key="tsSaveListLayout" Text="&amp;Зберегти макет списку..." Comment="&amp;Save List Layout..." />
+    <Text Key="tsListLayouts" Text="Макети списків" Comment="List Layouts" />
+    <Text Key="tsListLayouts.Tooltip" Text="Керувати макетами списків" Comment="Manage List Layouts" />
+    <Text Key="miExportComics" Text="Експортувати комікси" Comment="Export Books"/>
+    <Text Key="miExportComicsAs" Text="Експортувати комікси..." Comment="Export Books..."/>
+    <Text Key="miExportComicsWithPrevious" Text="Експортувати з попередніми налаштуваннями" Comment="Export with Previous"/>
+    <Text Key="miSetListBackground" Text="Встановити як тло списку" Comment="Set as List Background"/>
+    <Text Key="miResetListBackground" Text="Скинути тло списку" Comment="Reset List Background"/>
+    <Text Key="lblDisplayOptionText" Text="Через активні параметри в меню «Вигляд» показано не всі комікси." Comment="Because of active options in 'Views', not all Books are displayed"/>
+    <Text Key="btDisplayAll" Text="Показати &amp;всі" Comment="Display &amp;All"/>
+    <Text Key="miUpdateComicFiles" Text="Оновити файли коміксів" Comment="Update Book Files"/>
+    <Text Key="btCloseStack" Text="Закрити &amp;стос" Comment="&amp;Close Stack" />
+    <Text Key="miAddList" Text="Додати до списку" Comment="Add to List"/>
+    <Text Key="miShowInList" Text="Показати у списку" Comment ="Show in List"/>
+    <Text Key="tbbDuplicateList" Text="Дублювати список" Comment="Duplicate List"/>
+    <Text Key="tbbDuplicateList.Tooltip" Text="Створити копію поточного списку" Comment="Duplicate current List"/>
+    <Text Key="SearchingLists" Text="Пошук списків..." Comment="Searching Lists..."/>
+    <Text Key="tbUndo" Text="Скасувати дію" Comment="Undo"/>
+    <Text Key="tbRedo" Text="Повторити дію" Comment="Redo"/>
+    <Text Key="btPrevStack" Text="&amp;Попередній" Comment="&amp;Previous"/>
+    <Text Key="btNextStack" Text="&amp;Наступний" Comment="&amp;Next"/>
+    <Text Key="btBrowseNext" Text="Уперед" Comment="Next"/>
+    <Text Key="btBrowsePrev" Text="Назад" Comment="Back"/>
+    <Text Key="tbSidebar" Text="Бічна панель" Comment="Sidebar"/>
+    <Text Key="miExpandAllGroups" Text="Згорнути / розгорнути всі групи" Comment="Collapse/Expand all Groups"/>
+    <Text Key="miShowGroupHeaders" Text="Показувати заголовки груп" Comment="Show Group Headers"/>
+    <Text Key="miEditList" Text="Редагувати список" Comment="Edit List"/>
+    <Text Key="miEditListMoveToTop" Text="Перемістити на початок" Comment="Move to Top"/>
+    <Text Key="miEditListMoveToBottom" Text="Перемістити в кінець" Comment="Move to Bottom"/>
+    <Text Key="miEditListApplyOrder" Text="Застосувати поточний порядок" Comment="Apply current Order"/>
+    <Text Key="miClearData" Text="Очистити дані" Comment="Clear Data"/>
+    <Text Key="CustomFieldDescription" Text="Показує значення власного поля «{0}»" Comment="Shows the value of the custom field '{0}'"/>
+  </Texts>
+</TR>

@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="TasksDialog" CultureName="uk">
+  <Texts>
+    <Text Key="btClose" Text="Закрити" Comment="Close" />
+    <Text Key="tabTasks" Text="Фонові завдання" Comment="Background Tasks"/>
+    <Text Key="tabNetwork" Text="Статистика сервера" Comment="Server Statistics"/>
+    <Text Key="colTask" Text="Завдання" Comment="Task" />
+    <Text Key="colState" Text="Стан" Comment="State"/>
+    <Text Key="lblItemCount" Text="Незавершених завдань: {0}" Comment="{0} Tasks are pending" />
+    <Text Key="TasksDialog" Text="Завдання" Comment="Tasks" />
+    <Text Key="btAbort" Text="Скасувати всі завдання користувача" Comment="Abort all User Tasks"/>
+    <Text Key="Clients" Text="Клієнтів: {0}" Comment="Clients: {0}"/>
+    <Text Key="Info" Text="Інформаційних запитів: {0}" Comment="Info Requests: {0}"/>
+    <Text Key="Library" Text="Запитів до бібліотеки: {0}/{1}" Comment="Library Requests: {0}/{1}"/>
+    <Text Key="Page" Text="Запитів сторінок: {0}/{1}" Comment="Page Requests: {0}/{1}"/>
+    <Text Key="Thumbnail" Text="Запитів мініатюр: {0}/{1}" Comment="Thumbnail Requests: {0}/{1}"/>
+    <Text Key="FailedAuth" Text="Невдалих автентифікацій: {0}" Comment="Failed Authentications: {0}"/>
+    <Text Key="AllShares" Text ="Усі спільні бібліотеки" Comment="All Shares"/>
+    <Text Key="LastMinute" Text="За останню хвилину" Comment="Last Minute"/>
+    <Text Key="Last5Minutes" Text="За останні 5 хвилин" Comment="Last 5 Minutes"/>
+    <Text Key="LastHour" Text="За останню годину" Comment="Last Hour"/>
+    <Text Key="Session" Text="За сеанс" Comment="Session"/>
+  </Texts>
+</TR>

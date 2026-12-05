@@ -1,0 +1,10 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="QuickRatingDialog" CultureName="uk">
+  <Texts>
+    <Text Key="QuickRatingDialog" Text="Швидка оцінка" Comment="Quick Rating" />
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="chkShow" Text="Показувати після прочитання коміксу" Comment="Show when book read" />
+    <Text Key="chkTweet" Text="Опублікувати у Twitter" Comment="Tweet" />
+  </Texts>
+</TR>

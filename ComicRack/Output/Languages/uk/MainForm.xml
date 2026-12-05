@@ -1,0 +1,276 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="MainForm" CultureName="uk">
+  <Texts>
+    <Text Key="browseMenu" Text="&amp;Навігація" Comment="&amp;Browse" />
+    <Text Key="cmCopyPage" Text="&amp;Копіювати сторінку" Comment="&amp;Copy Page" />
+    <Text Key="cmExportPage" Text="&amp;Експортувати сторінку..." Comment="&amp;Export Page..." />
+    <Text Key="miCopyPage" Text="&amp;Копіювати сторінку" Comment="&amp;Copy Page" />
+    <Text Key="miExportPage" Text="&amp;Експортувати сторінку..." Comment="&amp;Export Page..." />
+    <Text Key="cmFitAll" Text="Вписати повністю" Comment="Fit All" />
+    <Text Key="cmFitBest" Text="Оптимально вписати" Comment="Fit Best" />
+    <Text Key="cmFitHeight" Text="Вписати за висотою" Comment="Fit Height" />
+    <Text Key="cmFitWidth" Text="Вписати за шириною" Comment="Fit Width" />
+    <Text Key="cmMagnify" Text="&amp;Лупа" Comment="&amp;Magnifier" />
+    <Text Key="cmNextFromList" Text="Н&amp;аступний комікс" Comment="Ne&amp;xt Book" />
+    <Text Key="cmRandomFromList" Text="Випадковий комікс" Comment="Random Book" />
+    <Text Key="cmNotifyExit" Text="Ви&amp;йти" Comment="&amp;Exit" />
+    <Text Key="cmNotifyRestore" Text="&amp;Відновити" Comment="&amp;Restore" />
+    <Text Key="cmPrevFromList" Text="&amp;Попередній комікс" Comment="Pre&amp;vious Book" />
+    <Text Key="cmRate0" Text="Без оцінки" Comment="None" />
+    <Text Key="cmRate1" Text="* (1 зірка)" Comment="* (1 Star)" />
+    <Text Key="cmRate2" Text="** (2 зірки)" Comment="** (2 Stars)" />
+    <Text Key="cmRate3" Text="*** (3 зірки)" Comment="*** (3 Stars)" />
+    <Text Key="cmRate4" Text="**** (4 зірки)" Comment="**** (4 Stars)" />
+    <Text Key="cmRate5" Text="***** (5 зірок)" Comment="***** (5 Stars)" />
+    <Text Key="cmQuickRating" Text="Швидка оцінка й рецензія..." Comment="Quickly Rate and Review..." />
+    <Text Key="cmRating" Text="Моя &amp;оцінка" Comment="My R&amp;ating" />
+    <Text Key="cmRefreshPage" Text="О&amp;новити" Comment="&amp;Refresh" />
+    <Text Key="cmShowInfo" Text="В&amp;ідомості..." Comment="&amp;Info..." />
+    <Text Key="cmSyncBrowser" Text="Показати в оглядачі" Comment="Show in &amp;Browser" />
+    <Text Key="ExportingComics" Text="Експорт коміксів: у черзі — {0}" Comment="Exporting Books: {0} queued" />
+    <Text Key="ExportingErrors" Text="Помилок: {0}. Клацніть, щоб переглянути подробиці." Comment="{0} errors. Click for details" />
+    <Text Key="DeviceSyncing" Text="Синхронізація пристроїв: у черзі — {0}" Comment="Syncing Devices: {0} queued" />
+    <Text Key="DeviceSyncingErrors" Text="Помилок: {0}. Клацніть, щоб переглянути подробиці." Comment="{0} errors. Click for details" />
+    <Text Key="displayMenu" Text="&amp;Відображення" Comment="&amp;Display" />
+    <Text Key="editMenu" Text="&amp;Редагування" Comment="&amp;Edit" />
+    <Text Key="fileMenu" Text="&amp;Файл" Comment="&amp;File" />
+    <Text Key="helpMenu" Text="&amp;Довідка" Comment="&amp;Help" />
+    <Text Key="MainForm" Text="ComicRack" Comment="ComicRack" />
+    <Text Key="miAbout" Text="&amp;Про програму..." Comment="&amp;About..." />
+    <Text Key="tbAbout" Text="&amp;Про програму..." Comment="&amp;About..." />
+    <Text Key="miAddFolderToLibrary" Text="&amp;Додати теку до бібліотеки..." Comment="&amp;Add Folder to Library..." />
+    <Text Key="miAddTab" Text="Нова в&amp;кладка" Comment="New &amp;Tab" />
+    <Text Key="miBestFit" Text="Оптимально вписати" Comment="Fit &amp;Best" />
+    <Text Key="miCloseAllComics" Text="Закрити всі" Comment="Close A&amp;ll" />
+    <Text Key="miCloseComic" Text="Закрити" Comment="&amp;Close" />
+    <Text Key="miEditLayouts" Text="Редагувати макети..." Comment="&amp;Edit Layouts..." />
+    <Text Key="miEditWorkspaces" Text="&amp;Редагувати робочі простори..." Comment="&amp;Edit Workspaces..." />
+    <Text Key="miEditListLayout" Text="Реда&amp;гувати макет списку..." Comment="&amp;Edit List Layout..." />
+    <Text Key="miExit" Text="Ви&amp;йти" Comment="&amp;Exit" />
+    <Text Key="tbExit" Text="Ви&amp;йти" Comment="&amp;Exit" />
+    <Text Key="miFileAutomation" Text="&amp;Автоматизація" Comment="A&amp;utomation" />
+    <Text Key="miFirstPage" Text="&amp;Перша сторінка" Comment="&amp;First Page" />
+    <Text Key="tbFirstPage" Text="&amp;Перша сторінка" Comment="&amp;First Page" />
+    <Text Key="miFitAll" Text="Вписати повністю" Comment="Fit &amp;All" />
+    <Text Key="miFitHeight" Text="Вписати за висотою" Comment="Fit &amp;Height" />
+    <Text Key="miFitWidth" Text="Вписати за шириною" Comment="Fit &amp;Width" />
+    <Text Key="miFullScreen" Text="&amp;Повноекранний режим" Comment="&amp;Full Screen" />
+    <Text Key="miLastPage" Text="&amp;Остання сторінка" Comment="&amp;Last Page" />
+    <Text Key="tbLastPage" Text="&amp;Остання сторінка" Comment="&amp;Last Page" />
+    <Text Key="miLastPageRead" Text="Остання прочитана сторінка" Comment="L&amp;ast Page Read" />
+    <Text Key="miListLayouts" Text="Макет списку" Comment="List Layout" />
+    <Text Key="miNews" Text="&amp;Новини..." Comment="&amp;News..." />
+    <Text Key="miNextFromList" Text="Наступний комікс" Comment="Ne&amp;xt Book" />
+    <Text Key="miRandomFromList" Text="Випадковий комікс" Comment="Random Book" />
+    <Text Key="miNextPage" Text="Наступна сторінка" Comment="Next Page" />
+    <Text Key="tbNextPage" Text="Наступна сторінка" Comment="Next Page" />
+    <Text Key="miNextTab" Text="Наступна &amp;вкладка" Comment="Next &amp;Tab" />
+    <Text Key="miMagnify" Text="Лупа" Comment="Magnifier" />
+    <Text Key="miOpenComic" Text="&amp;Відкрити файл..." Comment="&amp;Open File..." />
+    <Text Key="cmOpenComic" Text="&amp;Відкрити файл..." Comment="&amp;Open File..." />
+    <Text Key="tbOpenComic" Text="&amp;Відкрити файл..." Comment="&amp;Open File..." />
+    <Text Key="miOpenNow" Text="Відкриті комікси" Comment="Open Books" />
+    <Text Key="miOpenRecent" Text="&amp;Нещодавні комікси" Comment="&amp;Recent Books" />
+    <Text Key="miPageType" Text="&amp;Тип сторінки" Comment="&amp;Page Type" />
+    <Text Key="cmPageType" Text="&amp;Тип сторінки" Comment="&amp;Page Type" />
+    <Text Key="miDevices" Text="Пристрої..." Comment="Devices..."/>
+    <Text Key="miPreferences" Text="&amp;Налаштування..." Comment="&amp;Preferences..." />
+    <Text Key="tbPreferences" Text="&amp;Налаштування..." Comment="&amp;Preferences..." />
+    <Text Key="tbTools" Text="Інструменти" Comment="Tools"/>
+    <Text Key="tbTools.Tooltip" Text="Швидкий доступ до основних команд" Comment="Access to important commands"/>
+    <Text Key="tbShowMainMenu" Text="Показати головне меню" Comment="Show Main Menu"/>
+    <Text Key="miPrevFromList" Text="Попередній комікс" Comment="Pre&amp;vious Book" />
+    <Text Key="miPrevPage" Text="Попередня сторінка" Comment="&amp;Previous Page" />
+    <Text Key="tbPrevPage" Text="Попередня сторінка" Comment="&amp;Previous Page" />
+    <Text Key="miPrevTab" Text="Попередня вкладка" Comment="&amp;Previous Tab" />
+    <Text Key="miRate0" Text="Без оцінки" Comment="None" />
+    <Text Key="miRate1" Text="* (1 зірка)" Comment="* (1 Star)" />
+    <Text Key="miRate2" Text="** (2 зірки)" Comment="** (2 Stars)" />
+    <Text Key="miRate3" Text="*** (3 зірки)" Comment="*** (3 Stars)" />
+    <Text Key="miRate4" Text="**** (4 зірки)" Comment="**** (4 Stars)" />
+    <Text Key="miRate5" Text="***** (5 зірок)" Comment="***** (5 Stars)" />
+    <Text Key="miQuickRating" Text="Швидка оцінка й рецензія..." Comment="Quickly Rate and Review..." />
+    <Text Key="miRating" Text="Моя оцінка" Comment="My R&amp;ating" />
+    <Text Key="miRestart" Text="Перезапустити" Comment="Rest&amp;art" />
+    <Text Key="miRotate0" Text="0°" Comment="0°" />
+    <Text Key="miRotate180" Text="180°" Comment="180°" />
+    <Text Key="miRotate270" Text="270°" Comment="270°" />
+    <Text Key="miRotate90" Text="90°" Comment="90°" />
+    <Text Key="cmRotate0" Text="&amp;Без повороту" Comment="&amp;No Rotation" />
+    <Text Key="cmRotate180" Text="180°" Comment="180°" />
+    <Text Key="cmRotate270" Text="270°" Comment="270°" />
+    <Text Key="cmRotate90" Text="90°" Comment="90°" />
+    <Text Key="miRotation" Text="По&amp;ворот" Comment="&amp;Rotation" />
+    <Text Key="miSaveListLayout" Text="&amp;Зберегти макет списку..." Comment="&amp;Save List Layout..." />
+    <Text Key="miSaveWorkspace" Text="&amp;Зберегти робочий простір..." Comment="&amp;Save Workspace..." />
+    <Text Key="miScan" Text="Сканувати &amp;теки коміксів" Comment="Scan Book &amp;Folders" />
+    <Text Key="tbScan" Text="Сканувати &amp;теки коміксів" Comment="Scan Book &amp;Folders" />
+    <Text Key="miAutoScroll" Text="Автоматичне прокручування" Comment="Auto Scrolling" />
+    <Text Key="miSearchBrowser" Text="Панель пошуку" Comment="S&amp;earch Browser" />
+    <Text Key="miSetAllListsSame" Text="Застосувати поточний макет до всіх списків" Comment="Set all Lists to current Layout" />
+    <Text Key="miShowInfo" Text="В&amp;ідомості..." Comment="&amp;Info..." />
+    <Text Key="tbShowInfo" Text="В&amp;ідомості..." Comment="&amp;Info..." />
+    <Text Key="miSidebar" Text="&amp;Бічна панель" Comment="&amp;Sidebar" />
+    <Text Key="miSmallPreview" Text="Малий попередній пере&amp;гляд" Comment="S&amp;mall Preview" />
+    <Text Key="miSupport" Text="Підтримайте ComicRack..." Comment="Support ComicRack..." />
+    <Text Key="tbSupport" Text="Підтримайте ComicRack..." Comment="Support ComicRack..." />
+    <Text Key="miSyncBrowser" Text="Показати в огляда&amp;чі" Comment="Show in &amp;Browser" />
+    <Text Key="miToggleBrowser" Text="&amp;Оглядач коміксів" Comment="&amp;Browser" />
+    <Text Key="miTwoPages" Text="Дві сторінки" Comment="Two Pages" />
+    <Text Key="cmTwoPages" Text="Дві сторінки" Comment="Two Pages" />
+    <Text Key="tbTwoPages" Text="Дві сторінки" Comment="Two Pages" />
+    <Text Key="miTwoPagesAdaptive" Text="Дві сторінки (адаптивно)" Comment="Two Pages (adaptive)" />
+    <Text Key="cmTwoPagesAdaptive" Text="Дві сторінки (адаптивно)" Comment="Two Pages (adaptive)" />
+    <Text Key="tbTwoPagesAdaptive" Text="Дві сторінки (адаптивно)" Comment="Two Pages (adaptive)" />
+    <Text Key="miSinglePage" Text="Одна сторінка" Comment="Single Page" />
+    <Text Key="cmSinglePage" Text="Одна сторінка" Comment="Single Page" />
+    <Text Key="tbSinglePage" Text="Одна сторінка" Comment="Single Page" />
+    <Text Key="miView100" Text="100 %" Comment="100 %" />
+    <Text Key="miView150" Text="150 %" Comment="150 %" />
+    <Text Key="miView200" Text="200 %" Comment="200 %" />
+    <Text Key="miView300" Text="300 %" Comment="300 %" />
+    <Text Key="miView400" Text="400 %" Comment="400 %" />
+    <Text Key="miViewFolders" Text="&amp;Теки" Comment="&amp;Folders" />
+    <Text Key="miViewLibrary" Text="Бібліотека" Comment="Li&amp;brary" />
+    <Text Key="miViewPages" Text="&amp;Сторінки" Comment="&amp;Pages" />
+    <Text Key="miViewRefresh" Text="О&amp;новити" Comment="&amp;Refresh" />
+    <Text Key="miWebHome" Text="Сайт ComicRack..." Comment="ComicRack Homepage..." />
+    <Text Key="miWebUserForum" Text="Форум користувачів ComicRack..." Comment="ComicRack User Forum..." />
+    <Text Key="miWorkspaces" Text="&amp;Робочі простори" Comment="&amp;Workspaces" />
+    <Text Key="miZoom" Text="Масштаб" Comment="Zoom" />
+    <Text Key="miToggleZoom" Text="Перемкнути масштабування" Comment="Toggle Zoom"/>
+    <Text Key="readMenu" Text="&amp;Читання" Comment="&amp;Read" />
+    <Text Key="SetLayoutMenu" Text="Застосувати макет «{0}»" Comment="Set '{0}' Layout" />
+    <Text Key="tbBestFit" Text="Оптимально вписати" Comment="Fit Best" />
+    <Text Key="tbDisplayLabel" Text="Відображення" Comment="Display" />
+    <Text Key="tbFit" Text="Вписування" Comment="Fit" />
+    <Text Key="tbFit.Tooltip" Text="Перемкнути режим вписування" Comment="Toggle Fit Mode" />
+    <Text Key="tbFitAll" Text="Вписати повністю" Comment="Fit All" />
+    <Text Key="tbFitHeight" Text="Вписати за висотою" Comment="Fit Height" />
+    <Text Key="tbFitWidth" Text="Вписати за шириною" Comment="Fit Width" />
+    <Text Key="tbFullScreen" Text="Повноекранний режим" Comment="Full Screen" />
+    <Text Key="tbMagnify" Text="Лупа" Comment="Magnifier" />
+    <Text Key="tbNextFromList" Text="Наступний комікс зі списку" Comment="Next Book from List" />
+    <Text Key="tbRandomFromList" Text="Випадковий комікс" Comment="Random Book" />
+    <Text Key="tbNextTab" Text="Наступна &amp;вкладка" Comment="Next &amp;Tab" />
+    <Text Key="tbNextTab.Tooltip" Text="Наступна вкладка" Comment="Next Tab" />
+    <Text Key="tbPrevFromList" Text="Попередній комікс зі списку" Comment="Previous Book from List" />
+    <Text Key="tbPrevTab" Text="Поп&amp;ередня вкладка" Comment="&amp;Previous Tab" />
+    <Text Key="tbPrevTab.Tooltip" Text="Попередня вкладка" Comment="Vorheriger Tab" />
+    <Text Key="tbReadLabel" Text="Читання" Comment="Read" />
+    <Text Key="tbAutoScroll" Text="Автоматичне прокручування" Comment="Auto Scrolling" />
+    <Text Key="tsBook" Text="Комікс" Comment="Book" />
+    <Text Key="tsBook.Tooltip" Text="Назва відкритого коміксу" Comment="Name of the opened Book" />
+    <Text Key="tsExportActivity" Text="Експорт" Comment="Exporting" />
+    <Text Key="tsCurrentPage" Text="Сторінка" Comment="Page" />
+    <Text Key="tsCurrentPage.Tooltip" Text="Поточна сторінка відкритого коміксу" Comment="Current Page of the open Book" />
+    <Text Key="tsEditWorkspaces" Text="&amp;Редагувати робочі простори..." Comment="&amp;Edit Workspaces..." />
+    <Text Key="tsPageActivity.Tooltip" Text="Завантаження сторінок і мініатюр..." Comment="Getting Pages and Thumbnails..." />
+    <Text Key="tsPageCount" Text="0 сторінок" Comment="0 Pages" />
+    <Text Key="tsPageCount.Tooltip" Text="Кількість сторінок відкритого коміксу" Comment="Page count of the open Book" />
+    <Text Key="tsSaveWorkspace" Text="&amp;Зберегти робочий простір..." Comment="&amp;Save Workspace..." />
+    <Text Key="tsScanActivity.Tooltip" Text="Триває сканування..." Comment="A scan is running..." />
+    <Text Key="tsText" Text="Готово" Comment="Ready" />
+    <Text Key="tsWriteInfoActivity.Tooltip" Text="Запис відомостей у файли..." Comment="Writing info data to files..." />
+    <Text Key="tsReadInfoActivity.Tooltip" Text="Читання відомостей із файлів..." Comment="Reading info data from files..." />
+    <Text Key="tsWorkspaces" Text="Робочі простори" Comment="Workspaces" />
+    <Text Key="miReaderUndocked" Text="Читання в окремому вікні" Comment="Reader in own Window" />
+    <Text Key="tbReaderUndocked" Text="Читання в окремому вікні" Comment="Reader in own Window" />
+    <Text Key="miPageLayout" Text="Макет сторінок" Comment ="Page Layout"/>
+    <Text Key="cmPageLayout" Text="Макет сторінок" Comment ="Page Layout"/>
+    <Text Key="tbPageLayout" Text="Макет сторінок" Comment ="Page Layout"/>
+    <Text Key="cmComics" Text="Комікси" Comment ="Books"/>
+    <Text Key="miAdaptiveTwoPageFitting" Text="Адаптувати до розворотів" Comment="Adapt to double page spreads"/>
+    <Text Key="cmAdaptiveTwoPageFitting" Text="Адаптувати до розворотів" Comment="Adapt to double page spreads"/>
+    <Text Key="tbAdaptiveTwoPageFitting" Text="Адаптувати до розворотів" Comment="Adapt to double page spreads"/>
+    <Text Key="miOriginal" Text="Вихідний розмір" Comment="Original Size"/>
+    <Text Key="tbOriginal" Text="Вихідний розмір" Comment="Original Size"/>
+    <Text Key="cmOriginal" Text="Вихідний розмір" Comment="Original Size"/>
+    <Text Key="NotifyIconText" Text="Двічі клацніть, щоб відновити вікно" Comment="Double Click to restore"/>
+    <Text Key="cmOnlyFitOversized" Text="Вписувати лише завеликі сторінки" Comment="Only Fit if oversized"/>
+    <Text Key="miOnlyFitOversized" Text="Вписувати лише завеликі сторінки" Comment="Only Fit if oversized"/>
+    <Text Key="tbOnlyFitOversized" Text="Вписувати лише завеликі сторінки" Comment="Only Fit if oversized"/>
+    <Text Key="ChangeItemSize" Text="Змінити розмір елементів списку" Comment="Change size of the list items" />
+    <Text Key="miDoublePageAutoScroll" Text="Автоматичне прокручування розворотів" Comment="Double Page Auto Scrolling"/>
+    <Text Key="cmFitWidthAdaptive" Text="Вписати за шириною (адаптивно)" Comment="Fit Width (adaptive)"/>
+    <Text Key="miFitWidthAdaptive" Text="Вписати за шириною (адаптивно)" Comment="Fit Width (adaptive)"/>
+    <Text Key="tbFitWidthAdaptive" Text="Вписати за шириною (адаптивно)" Comment="Fit Width (adaptive)"/>
+    <Text Key="cmRightToLeft" Text="Справа наліво" Comment="Right to Left"/>
+    <Text Key="tbRightToLeft" Text="Справа наліво" Comment="Right to Left"/>
+    <Text Key="miRightToLeft" Text="Справа наліво" Comment="Right to Left"/>
+    <Text Key="miMinimalGui" Text="Спрощений інтерфейс" Comment="Minimal User Interface" />
+    <Text Key="tbMinimalGui" Text="Спрощений інтерфейс" Comment="Minimal User Interface" />
+    <Text Key="cmMinimalGui" Text="Спрощений інтерфейс" Comment="Minimal User Interface" />
+    <Text Key="miWebHelp" Text="Документація ComicRack..." Comment="ComicRack Documentation..." />
+    <Text Key="miBookmarks" Text="Закладки" Comment="Bookmarks"/>
+    <Text Key="miSetBookmark" Text="Додати закладку..." Comment="Set Bookmark..."/>
+    <Text Key="miRemoveBookmark" Text="Вилучити закладку..." Comment="Remove Bookmark"/>
+    <Text Key="tbBookmarks" Text="Закладки" Comment="Bookmarks"/>
+    <Text Key="tbSetBookmark" Text="Додати закладку..." Comment="Set Bookmark..."/>
+    <Text Key="tbRemoveBookmark" Text="Вилучити закладку..." Comment="Remove Bookmark"/>
+    <Text Key="tbLastPageRead" Text="Остання прочитана сторінка" Comment="Last Page Read" />
+    <Text Key="cmBookmarks" Text="Закладки" Comment="Bookmarks"/>
+    <Text Key="cmSetBookmark" Text="Додати закладку..." Comment="Set Bookmark..."/>
+    <Text Key="cmRemoveBookmark" Text="Вилучити закладку..." Comment="Remove Bookmark"/>
+    <Text Key="cmLastPageRead" Text="Остання прочитана сторінка" Comment="Last Page Read" />
+    <Text Key="miPrevBookmark" Text="Попередня закладка" Comment="Previous Bookmark" />
+    <Text Key="miNextBookmark" Text="Наступна закладка" Comment="Next Bookmark" />
+    <Text Key="tbPrevBookmark" Text="Попередня закладка" Comment="Previous Bookmark" />
+    <Text Key="tbNextBookmark" Text="Наступна закладка" Comment="Next Bookmark" />
+    <Text Key="cmPrevBookmark" Text="Попередня закладка" Comment="Previous Bookmark" />
+    <Text Key="cmNextBookmark" Text="Наступна закладка" Comment="Next Bookmark" />
+    <Text Key="miZoomIn" Text="Збільшити" Comment="Zoom In"/>
+    <Text Key="tbZoomIn" Text="Збільшити" Comment="Zoom In"/>
+    <Text Key="miZoomOut" Text="Зменшити" Comment="Zoom Out"/>
+    <Text Key="tbZoomOut" Text="Зменшити" Comment="Zoom Out"/>
+    <Text Key="miZoomCustom" Text="Інший масштаб..." Comment="Custom..."/>
+    <Text Key="tbZoomCustom" Text="Інший масштаб..." Comment="Custom..."/>
+    <Text Key="tbZoom.Tooltip" Text="Змінити масштаб сторінки" Comment="Change the page zoom"/>
+    <Text Key="tbRotate.Tooltip" Text="Змінити поворот сторінки" Comment="Change the page rotation"/>
+    <Text Key="miRotateLeft" Text="Повернути ліворуч" Comment="Rotate Left" />
+    <Text Key="miRotateRight" Text="Повернути праворуч" Comment="Rotate Right" />
+    <Text Key="miRotate0" Text="0°" Comment="0°" />
+    <Text Key="miRotate180" Text="180°" Comment="180°" />
+    <Text Key="miRotate270" Text="270°" Comment="270°" />
+    <Text Key="miRotate90" Text="90°" Comment="90°" />
+    <Text Key="tbRotateLeft" Text="Повернути ліворуч" Comment="Rotate Left" />
+    <Text Key="tbRotateRight" Text="Повернути праворуч" Comment="Rotate Right" />
+    <Text Key="tbRotate0" Text="0°" Comment="0°" />
+    <Text Key="tbRotate180" Text="180°" Comment="180°" />
+    <Text Key="tbRotate270" Text="270°" Comment="270°" />
+    <Text Key="tbRotate90" Text="90°" Comment="90°" />
+    <Text Key="tbAutoRotate" Text="Автоматично повертати розвороти" Comment="Autorotate Double Pages"/>
+    <Text Key="miAutoRotate" Text="Автоматично повертати розвороти" Comment="Autorotate Double Pages"/>
+    <Text Key="cmCloseAllButThis" Text="Закрити всі вкладки, крім цієї" Comment="Close All But This"/>
+    <Text Key="cmCloseAllToTheRight" Text="Закрити всі вкладки праворуч" Comment="Close All to the Right"/>
+    <Text Key="cmCopyPath" Text="Копіювати повний шлях до файлу" Comment="Copy Full Path"/>
+    <Text Key="cmRevealInExplorer" Text="Показати в Провіднику" Comment="Reveal in Explorer"/>
+    <Text Key="cmClose" Text="Закрити" Comment="Close"/>
+    <Text Key="cmCloseComic" Text="Закрити" Comment="Close"/>
+    <Text Key="miTasks" Text="Завдання..." Comment="Tasks..."/>
+    <Text Key="SavePageTitle" Text="Зберегти сторінку як..." Comment="Save Page as..."/>
+    <Text Key="cmPageRotate" Text="Поворот сторінки" Comment="Page Rotation"/>
+    <Text Key="miPageRotate" Text="Поворот сторінки" Comment="Page Rotation"/>
+    <Text Key="miOpenRemoteLibrary" Text="Відкрити віддалену бібліотеку..." Comment="Open Remote Library..."/>
+    <Text Key="tbOpenRemoteLibrary" Text="Відкрити віддалену бібліотеку..." Comment="Open Remote Library..."/>
+    <Text Key="miUpdateAllComicFiles" Text="Оновити всі файли коміксів" Comment="Update all Book Files"/>
+    <Text Key="tbUpdateAllComicFiles" Text="Оновити всі файли коміксів" Comment="Update all Book Files"/>
+    <Text Key="miUndo" Text="Скасувати дію" Comment="Undo"/>
+    <Text Key="miRedo" Text="Повторити дію" Comment="Redo"/>
+    <Text Key="miComicDisplaySettings" Text="Налаштування відображення коміксу..." Comment="Book Display Settings..."/>
+    <Text Key="tbComicDisplaySettings" Text="Налаштування відображення коміксу..." Comment="Book Display Settings..."/>
+    <Text Key="miPreviousList" Text="Попередній список" Comment="Previous List"/>
+    <Text Key="miNextList" Text="Наступний список" Comment="Next List"/>
+    <Text Key="miUpdateWebComics" Text="Оновити вебкомікси" Comment="Update Web Comics"/>
+    <Text Key="tbUpdateWebComics" Text="Оновити вебкомікси" Comment="Update Web Comics"/>
+    <Text Key="miSynchronizeDevices" Text="Синхронізувати пристрої" Comment="Synchronize Devices"/>
+    <Text Key="tsSynchronizeDevices" Text="Синхронізувати пристрої" Comment="Synchronize Devices"/>
+    <Text Key="miNewComic" Text="Новий запис коміксу без файлу..." Comment="New fileless Book Entry..."/>
+    <Text Key="quickOpenView" Text="Швидке відкриття" Comment="Quick Open"/>
+    <Text Key="miHelp" Text="Довідка" Comment="Help"/>
+    <Text Key="miChooseHelpSystem" Text="Вибрати систему довідки" Comment="Choose Help System"/>
+    <Text Key="miHelpPlugins" Text="Плагіни" Comment="Plugins"/>
+    <Text Key="miHelpQuickIntro" Text="Короткий вступ" Comment="Quick Introduction"/>
+    <Text Key="miTrackCurrentPage" Text="Відстежувати поточну сторінку" Comment="Track current Page"/>
+  </Texts>
+</TR>

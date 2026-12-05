@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="ComicBook" CultureName="uk">
+  <Texts>
+    <Text Key="Added" Text="Додано:\t{0}" Comment="Added:\t{0}" />
+    <Text Key="Released" Text="Випущено:\t{0}" Comment="Released:\t{0}" />
+    <Text Key="Format" Text="Формат:\t{0}" Comment="Format:\t{0}" />
+    <Text Key="LastPageReadIs" Text="Остання прочитана сторінка: {0}" Comment="Last page read is {0}" />
+    <Text Key="LastTimeOpenedAt" Text="Востаннє відкрито: {0}" Comment="Last time opened at {0}" />
+    <Text Key="Library" Text="Бібліотека" Comment="Library" />
+    <Text Key="MyFavoritesList" Text="Моє обране" Comment="My Favorites" />
+    <Text Key="Never" Text="ніколи" Comment="never" />
+    <Text Key="NeverReadList" Text="Непрочитані" Comment="Never Read" />
+    <Text Key="NoInformation" Text="Немає відомостей" Comment="No information available" />
+    <Text Key="None" Text="Немає" Comment="None" />
+    <Text Key="Of" Text="з" Comment="of" />
+    <Text Key="Opened" Text="Відкрито:\t{0}" Comment="Opened:\t{0}" />
+    <Text Key="Pages" Text="{0} стор." Comment="{0} Page(s)" />
+    <Text Key="PageSize" Text="Розмір:\t{0}" Comment="Size:\t{0}" />
+    <Text Key="PageText" Text="Сторінка № {0}" Comment="Page #{0}" />
+    <Text Key="FileName" Text="Файл:\t{0}" Comment="File:\t{0}" />
+    <Text Key="ReadingAtPage" Text="Поточна сторінка: {0}" Comment="Reading at page {0}" />
+    <Text Key="ReadingList" Text="Читаю" Comment="Reading" />
+    <Text Key="ReadList" Text="Прочитані" Comment="Read" />
+    <Text Key="RecentlyAddedList" Text="Нещодавно додані" Comment="Recently Added" />
+    <Text Key="RecentlyReadList" Text="Нещодавно прочитані" Comment="Recently Read" />
+    <Text Key="Resolution" Text="Роздільність:\t{0} x {1}" Comment="Resolution:\t{0} x {1}" />
+    <Text Key="Size" Text="Розмір:\t{0}/{1}" Comment="Size:\t{0}/{1}" />
+    <Text Key="SmartLists" Text="Розумні списки" Comment="Smart Lists" />
+    <Text Key="UnknownSize" Text="Невідомий розмір" Comment="Unknown Size" />
+    <Text Key="Unknown" Text="Невідомо" Comment="Unknown" />
+    <Text Key="Volume" Text="Том {0}" Comment="V{0}" />
+    <Text Key="Bookmark" Text="Закладка:\t{0}" Comment="Bookmark:\t{0}"/>
+    <Text Key="Rotation" Text="Поворот:\t{0}" Comment="Rotation:\t{0}"/>
+    <Text Key="FilesUpdateList" Text="Файли для оновлення" Comment="Files to update"/>
+    <Text Key="TempLists" Text="Тимчасові списки" Comment="Temporary Lists"/>
+    <Text Key="BookCount" Text="Коміксів:\t{0}" Comment="Books:\t{0}"/>
+  </Texts>
+</TR>

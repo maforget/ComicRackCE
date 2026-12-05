@@ -1,0 +1,152 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="Messages" CultureName="uk">
+  <Texts>
+    <Text Key="AlsoRemoveFromLibrary" Text="Також &amp;вилучити комікси з бібліотеки (усі відомості, не збережені у файлах, буде втрачено)" Comment="&amp;Additionally remove the books from the Library (all information not stored in the files will be lost)" />
+    <Text Key="AskExport" Text="Ви вибрали видалення або заміну наявних файлів під час експорту. Ви впевнені, що хочете продовжити?\nВидалені файли буде переміщено до Кошика. Переконайтеся, що на диску достатньо вільного місця й комікси не розміщено на мережевому диску!" Comment="You have chosen to delete or replace existing files during export. Are you sure you want to continue?\nThe deleted files will be moved to the Recycle Bin during export. Please make sure there is enough disk space available and the eComics are not located on a network drive!" />
+    <Text Key="AskMoveBin" Text="Ви впевнені, що хочете перемістити ці файли до Кошика?" Comment="Are you sure you want to move these files to the Recycle Bin?" />
+    <Text Key="AskRemoveComics" Text="Ви впевнені, що хочете вилучити ці комікси зі списку?" Comment="Are you sure you want to remove these books from the list?" />
+    <Text Key="AskRemoveFavorite" Text="Справді вилучити це посилання на теку з обраного?" Comment="Do you really want to remove this Favorite Folder link?" />
+    <Text Key="AskRemoveFromLibrary" Text="Ви впевнені, що хочете вилучити ці комікси з бібліотеки?\nУсі відомості, не збережені у файлах (наприклад, поточна сторінка, час останнього відкриття тощо), буде втрачено!" Comment="Are you sure you want to remove these books from the library?\nAll information not stored in the files will be lost (like Open Count, Last Read etc.)!" />
+    <Text Key="AskRemoveItem" Text="Справді вилучити цей запис?" Comment="Do you really want to remove this item?" />
+    <Text Key="Attention" Text="Увага" Comment="Attention" />
+    <Text Key="BackgroundConvert" Text="Файли ще оновлюються, синхронізуються або перетворюються у фоновому режимі. Якщо зараз закрити ComicRack, частину даних не буде записано!" Comment="Files are still being updated/converted/synchronized in the background. If you close now, some information will not be written!" />
+    <Text Key="CloseComicRack" Text="Закрити ComicRack" Comment="Close ComicRack" />
+    <Text Key="ClosingComicRack" Text="Завершення роботи ComicRack" Comment="Closing ComicRack" />
+    <Text Key="Export" Text="Експортувати" Comment="Export" />
+    <Text Key="CouldNotSaveComic" Text="Не вдалося зберегти комікс!\nПричина: {0}" Comment="Could not save Book!\nReason: {0}" />
+    <Text Key="CouldNotExportKeyboardLayout" Text="Не вдалося експортувати розкладку клавіатури!\nПричина: {0}" Comment="Could not export Keyboard Layout!\nReason: {0}"/>
+    <Text Key="CouldNotImportKeyboardLayout" Text="Не вдалося імпортувати розкладку клавіатури!\nПричина: {0}" Comment="Could not import Keyboard Layout!\nReason: {0}"/>
+    <Text Key="CouldNotLoadThumbnail" Text="Не вдалося відкрити мініатюру!\nПричина: {0}" Comment="Could not open Thumbnail!\nReason: {0}"/>
+    <Text Key="CouldNotSaveImage" Text="Не вдалося зберегти зображення сторінки!\nПричина: {0}" Comment="Could not save the page image!\nReason: {0}" />
+    <Text Key="CreateMainWindow" Text="Створення головного вікна" Comment="Creating Main Window" />
+    <Text Key="DatabaseNewEmpty" Text="Під час відкриття бази даних виникла проблема. Створено нову порожню базу даних!" Comment="There was a problem opening the Database. A new empty Database has been created." />
+    <Text Key="DatabaseRestored" Text="Виникла проблема з базою даних. Відновлено останню справну версію. Деякі нові записи могли бути втрачені." Comment="There was a problem with the Database. The last version to be known good has been restored. You may have lost some entires." />
+    <Text Key="Error" Text="Помилка" Comment="Error" />
+    <Text Key="ErrorShutDown" Text="Не вдалося коректно завершити роботу ComicRack:\n{0}" Comment="There was an error shutting down the application:\n{0}" />
+    <Text Key="FailedDeleteBooks" Text="Не вдалося видалити деякі файли. Можливо, вони зараз використовуються!" Comment="Some files could not be deleted (maybe they are in use)!" />
+    <Text Key="FailedRetrieveDatabase" Text="Не вдалося завантажити спільну базу даних із сервера!" Comment="Failed to retrieve the Database from the Server!" />
+    <Text Key="FailedToInitialize" Text="Не вдалося ініціалізувати ComicRack. Причина: {0}" Comment="Failed to initialize ComicRack: {0}" />
+    <Text Key="GetServerLibraryText" Text="Отримання спільної бібліотеки із сервера" Comment="Retrieving the shared Library from the Server" />
+    <Text Key="ConnectToServer" Text="Підключення до сервера" Comment="Connecting to Server" />
+    <Text Key="GetShareInfoText" Text="Отримання відомостей про спільну бібліотеку" Comment="Getting information about the shared Library" />
+    <Text Key="GettingList" Text="Отримання списку коміксів" Comment="Getting List of Books" />
+    <Text Key="GettingListText" Text="Отримання всіх коміксів із вибраної теки" Comment="Retrieving all Books from the selected folder" />
+    <Text Key="InitCache" Text="Ініціалізація дискових кешів" Comment="Initialize Disk Caches" />
+    <Text Key="InitGUI" Text="Ініціалізація інтерфейсу користувача" Comment="Initalizing User Interface" />
+    <Text Key="InitScripts" Text="Ініціалізація сценаріїв" Comment="Initalizing Scripts" />
+    <Text Key="ListLayout" Text="Макет списку" Comment="List Layout" />
+    <Text Key="ListLayouts" Text="Макети списків" Comment="List Layouts" />
+    <Text Key="LoadComic" Text="Відкриття коміксів" Comment="Opening Files" />
+    <Text Key="LoadCustomSettings" Text="Завантаження власних налаштувань" Comment="Loading custom settings" />
+    <Text Key="LoadingThumbnail" Text="Завантаження мініатюри..." Comment="Loading Thumbnail..." />
+    <Text Key="LoadingPage" Text="Завантаження сторінки {0}..." Comment="Loading Page {0}..." />
+    <Text Key="MoveBin" Text="Також перемістити файли до &amp;Кошика" Comment="&amp;Also move the files to the Recycle Bin" />
+    <Text Key="NotAskAgain" Text="&amp;Більше не запитувати" Comment="&amp;Do not ask me again" />
+    <Text Key="OpenDatabase" Text="Відкриття бази даних" Comment="Opening Database" />
+    <Text Key="PasswordNeeded" Text="Для доступу до віддаленої бібліотеки «{0}» потрібен пароль:" Comment="A password is needed for the remote Library '{0}':" />
+    <Text Key="ReadNewsFeed" Text="Читання стрічки новин" Comment="Reading News Feed" />
+    <Text Key="RefreshInfo" Text="Оновлення відомостей" Comment="Refreshing Information" />
+    <Text Key="RefreshInfoText" Text="Оновлення відомостей про вибрані комікси" Comment="Refreshing information for selected Books" />
+    <Text Key="RefreshServer" Text="Оновлення спільної бібліотеки" Comment="Refreshing Server Library" />
+    <Text Key="Remove" Text="Вилучити" Comment="Remove" />
+    <Text Key="RetrieveNews" Text="Отримання новин" Comment="Retrieving News" />
+    <Text Key="RetrieveNewsText" Text="Оновлення передплачених каналів новин" Comment="Refreshing subscribed News Channels" />
+    <Text Key="SaveAllData" Text="Збереження всіх даних на диск..." Comment="Saving all Data to Disk..." />
+    <Text Key="SaveListLayout" Text="Зберегти макет списку" Comment="Save List Layout" />
+    <Text Key="SavingNewComic" Text="Збереження нового коміксу..." Comment="Saving new Book..." />
+    <Text Key="ScriptFailed" Text="Не вдалося виконати сценарій!" Comment="Execution of the script failed!" />
+    <Text Key="WriteData" Text="Вставлення даних" Comment="Pasting Data" />
+    <Text Key="WriteDataText" Text="Вставлення даних у вибрані комікси" Comment="Pasting Data into selected Books" />
+    <Text Key="WrongPassword" Text="Неправильний пароль для бібліотеки «{0}». Спробуйте ще раз:" Comment="The specified password for the Library'{0}' is not correct. Please try again:" />
+    <Text Key="AddFolderLibrary" Text="Комікси з цієї теки й усіх її підтек буде додано до бібліотеки." Comment="Books in this Folder and all sub Folders will be added to the library." />
+    <Text Key="Set" Text="Застосувати" Comment="Set" />
+    <Text Key="AskSetAllLists" Text="Ви впевнені, що хочете застосувати поточний макет до всіх списків?" Comment="Are you sure you want to set all Lists to the current layout?" />
+    <Text Key="OpenError" Text="Не вдалося відкрити комікс «{0}»!" Comment="Could not open the book '{0}'!"/>
+    <Text Key="PageFailedToLoad" Text="Не вдалося завантажити сторінку.\nСпробуйте оновити її..." Comment="Page failed to load.\nTry refresh to load again..."/>
+    <Text Key="ExportQueueMessage" Text="Експорт коміксу «{0}»" Comment="Export Book '{0}'"/>
+    <Text Key="RefreshInfoQueueMessage" Text="Оновлення відомостей про комікс «{0}»" Comment="Refresh information for Book '{0}'"/>
+    <Text Key="WriteInfoQueueMessage" Text="Запис відомостей у файл коміксу «{0}»" Comment="Write information to Book file '{0}'"/>
+    <Text Key="FastThumbanilQueueMessage" Text="Завантаження мініатюри сторінки {0} з кешу для файлу «{1}»" Comment="Retrieve cached thumbnail for page {0} in file '{1}'"/>
+    <Text Key="SlowThumbnailQueueMessage" Text="Створення мініатюри сторінки {0} файлу «{1}»" Comment="Create thumbnail for page {0} in file '{1}'"/>
+    <Text Key="GetImageQueueMessage" Text="Завантаження сторінки {0} з файлу «{1}»" Comment="Get page {0} in file '{1}'"/>
+    <Text Key="OpeningComic" Text="Відкриття коміксу «{0}»..." Comment="Opening the book '{0}'..."/>
+    <Text Key="NoComicOpen" Text="Жодного коміксу не відкрито" Comment="No book is open"/>
+    <Text Key="CloseExternalReader" Text="Ця дія закриє лише вікно читання; комікси залишаться відкритими!" Comment="This will only close the reader Window and not the open Book(s)!"/>
+    <Text Key="DontShowAgain" Text="Більше не показувати це повідомлення" Comment="Do not show this again"/>
+    <Text Key="RestartQuestion" Text="Щоб завершити операцію, ComicRack потрібно перезапустити! Перезапустити зараз?" Comment="ComicRack needs to restart to complete the operation! Do you want to restart now?"/>
+    <Text Key="DatabaseBackupError" Text="Під час збереження резервної копії бази даних сталася помилка!" Comment="There was an error saving the Database backup"/>
+    <Text Key="DatabaseBackupRestored" Text="Попередню резервну копію бази даних успішно відновлено!" Comment="A previous database backup has been successfully restored!"/>
+    <Text Key="ScanComicQueueMessage" Text="Сканування «{0}»" Comment="Scanning '{0}'"/>
+    <Text Key="DeviceSyncQueueMessage" Text="Синхронізація пристрою «{0}»" Comment="Syncing Device '{0}'"/>
+    <Text Key="UpdateComicDynamicMessage" Text="Оновлення вебкоміксу «{0}»" Comment="Updating Web Comic '{0}'"/>
+    <Text Key="ErrorWritingReadingList" Text="Під час експорту списку читання «{0}» сталася помилка!" Comment="There was an error exporting the Reading List '{0}'"/>
+    <Text Key="ErrorOpeningReadingList" Text="Під час імпорту списку читання «{0}» сталася помилка!" Comment="There was an error importing the Reading List '{0}'"/>
+    <Text Key="UnsolvedBookItems" Text="У бібліотеці не знайдено таких коміксів:\n{0}\nУсе одно імпортувати список читання?" Comment="The following Books were not found in the Library:\n{0}\nDo you still want to import the Reading List?"/>
+    <Text Key="OutputFileExists" Text="Файл «{0}» уже існує!" Comment ="Output File '{0}' already exists!"/>
+    <Text Key="ConvertToCBZ" Text="Перетворити на CBZ" Comment="Convert to CBZ"/>
+    <Text Key="ConvertToCB7" Text="Перетворити на CB7" Comment="Convert to CB7"/>
+    <Text Key="ExportForPSP" Text="Експортувати для PSP" Comment="Export for PSP"/>
+    <Text Key="AbortScan" Text="Скасувати сканування" Comment="Abort Scanning"/>
+    <Text Key="AbortDeviceSync" Text="Скасувати синхронізацію пристроїв" Comment="Abort syncinc Devices"/>
+    <Text Key="AbortExport" Text="Скасувати експорт" Comment="Abort Export"/>
+    <Text Key="FailedToReadImage" Text="Не вдалося прочитати зображення {0}!" Comment="Failed to read Image {0}!"/>
+    <Text Key="InvalidExportSettings" Text="Некоректні налаштування експорту (наприклад, додавання до бібліотеки файлу в непідтримуваному форматі)." Comment="The export settings are not valid (e.g. adding a not supported format to the library)"/>
+    <Text Key="SourceComicNotValid" Text="Некоректне джерело коміксу" Comment="Source of Book is not valid"/>
+    <Text Key="ExportComicTitle" Text="Експортувати комікс до" Comment="Export Book to"/>
+    <Text Key="ComicRackMinimizedTitle" Text="ComicRack продовжує працювати" Comment="ComicRack is still running"/>
+    <Text Key="ComicRackMinimized" Text="Щоб завершити роботу ComicRack, виберіть «Файл → Вийти». Цю поведінку можна змінити у вікні налаштувань. Клацніть тут, щоб більше не показувати це повідомлення." Comment="You either close ComicRack with File/Exit or you can change this behavior in the Preferences Dialog.\nClick here to not show this message again"/>
+    <Text Key="ConnectRemoteError" Text="Не вдалося підключитися до сервера «{0}»" Comment="Could not connect to Remote Server '{0}'"/>
+    <Text Key="CheckingDatabase" Text="Перевірка бази даних" Comment="Checking Database"/>
+    <Text Key="CheckingDatabaseText" Text="Перевірка цілісності й заповнення відсутніх даних" Comment="Checking integrity and updating any missing Data"/>
+    <Text Key="AskDirtyItems" Text="Зберегти зміни для коміксів, яких немає в базі даних?\nУсі незбережені зміни буде втрачено!" Comment="Save changed information for Books that are not in the database?\nAll changes not saved now will be lost!"/>
+    <Text Key="AlwaysSaveDirty" Text="Завжди зберігати зміни" Comment="Always save changes"/>
+    <Text Key="SaveInfo" Text="Збереження відомостей про комікси" Comment="Saving Book Information"/>
+    <Text Key="SaveInfoText" Text="Зачекайте, доки буде збережено всі зміни!" Comment="Please wait while all unsaved information is stored!"/>
+    <Text Key="UndoEditMultipleComics" Text="Редагування кількох коміксів" Comment="Edit multiple Books"/>
+    <Text Key="UndoShowInfo" Text="Відомості про комікс" Comment="Book Info"/>
+    <Text Key="UndoScript" Text="Автоматизація «{0}»" Comment="Automation '{0}'"/>
+    <Text Key="UndoEditColumn" Text="Редагування стовпця «{0}»" Comment="Edit Column '{0}'"/>
+    <Text Key="UndoRating" Text="Зміна оцінки" Comment="Change Rating"/>
+    <Text Key="ScriptPackageExists" Text="Пакет сценаріїв із такою назвою вже встановлено! Перезаписати наявний пакет?" Comment="A Script Package with the same name already exists! Do you want to overwrite this Package?"/>
+    <Text Key="SelectLocalFolder" Text="Виберіть локальну теку для збереження завантажених коміксів" Comment="Select a local folder to store the remote Books"/>
+    <Text Key="ServerActivity" Text="Активних серверів: {0}" Comment="{0} Server(s) running"/>
+    <Text Key="ConnectServerText" Text="Встановлення з’єднання з віддаленим сервером" Comment="Opening connection to the remote Server"/>
+    <Text Key="ErrorFileUsed" Text="Цей файл уже використовується в бібліотеці" Comment="This file is already used in the Library"/>
+    <Text Key="CreateMissingBooks" Text="Додати відсутні комікси до бібліотеки" Comment="Add missing Books to Library"/>
+    <Text Key="ImportReadingList" Text="Імпортувати список читання" Comment="Import Reading List"/>
+    <Text Key="MatchBooksWithLibrary" Text="Зіставлення списку з бібліотекою" Comment="Matching list with Library"/>
+    <Text Key="ListMore" Text="Ще {0}..." Comment="{0} more..."/>
+    <Text Key="TaskGroupLoadThumbnails" Text="Завантаження мініатюр" Comment="Load Thumbnails"/>
+    <Text Key="TaskGroupCreateThumbnails" Text="Створення мініатюр" Comment="Create Thumbnails"/>
+    <Text Key="TaskGroupLoadPages" Text="Завантаження сторінок" Comment="Load Pages"/>
+    <Text Key="TaskGroupCreatePages" Text="Створення сторінок" Comment="Create Pages"/>
+    <Text Key="TaskGroupReadInfo" Text="Читання відомостей" Comment="Read Info"/>
+    <Text Key="TaskGroupWriteInfo" Text="Запис відомостей" Comment="Write Info"/>
+    <Text Key="TaskGroupUpdateDynamic" Text="Оновлення вебкоміксів" Comment="Update Web Comics"/>
+    <Text Key="TaskGroupExport" Text="Експорт коміксів" Comment="Export Books"/>
+    <Text Key="TaskGroupScanning" Text="Сканування" Comment="Scanning"/>
+    <Text Key="TaskGroupDeviceSync" Text="Синхронізація пристроїв" Comment="Syncing Devices"/>
+    <Text Key="DatabaseBackup" Text="Резервне копіювання бази даних" Comment="Database Backup"/>
+    <Text Key="DatabaseBackupText" Text="Створення та збереження файлу резервної копії" Comment="Creating and saving the Backup File"/>
+    <Text Key="DatabaseRestore" Text="Відновлення бази даних" Comment="Database Restore"/>
+    <Text Key="DatabaseRestoreText" Text="Відновлення бази даних із резервної копії" Comment="Restoring Database from Backup File"/>
+    <Text Key="DatabaseRestoreError" Text="Під час відновлення бази даних із резервної копії сталася помилка." Comment="There was an error restoring the Database Backup"/>
+    <Text Key="ClearComicData" Text="Очистити дані коміксів" Comment="Clear Books"/>
+    <Text Key="ClearComicDataText" Text="Видалення всіх введених даних коміксів" Comment="Removing all entered data from the Books"/>
+    <Text Key="AskClearComicData" Text="Видалити всі введені дані вибраних коміксів (цю дію можна скасувати командою «Скасувати дію»)?" Comment="Do you want to remove all entered data from the selected Books (can be reverted with Undo)?"/>
+    <Text Key="DiscoveringDevicesCaption" Text="Пошук пристроїв" Comment="Discovering devices"/>
+    <Text Key="DiscoveringDevicesDescription" Text="Пошук під’єднаних пристроїв" Comment="Searching for connected devices"/>
+    <Text Key="DeviceOutOfSpace" Text="На пристрої «{0}» недостатньо вільного місця" Comment="Device '{0}' does not have enough free space"/>
+    <Text Key="RenameDevice" Text="Перейменувати пристрій" Comment="Rename Device"/>
+    <Text Key="ErrorPasteQuery" Text="Не вдалося вставити список через таку помилку:" Comment="Could not paste List because of following error:"/>
+    <Text Key="SyncGetStatus" Text="Отримання поточного стану пристрою" Comment="Retrieving current status from device"/>
+    <Text Key="SyncUpdateLibrary" Text="Оновлення бібліотеки даними з «{0}»" Comment="Updating library from '{0}'"/>
+    <Text Key="SyncRemoveBook" Text="Вилучення «{0}» із пристрою" Comment="Removing '{0}' from device"/>
+    <Text Key="SyncCopyBook" Text="Копіювання «{0}» на пристрій" Comment="Copying '{0}' to device"/>
+    <Text Key="DataSourceProblem" Text="Під час відкриття джерела даних виникла проблема («{0}»). Натомість використовується тимчасова база даних!" Comment="There was a problem ({0}) opening the data source. ComicRack is using the local database instead."/>
+    <Text Key="DataSourceConnected" Text="Підключено до бази даних" Comment="Connected to data source"/>
+    <Text Key="DataSourceDisconnected" Text="З’єднання з базою даних перервано!" Comment="Disconnected from data source!"/>
+    <Text Key="TwitterAuth" Text="Відкриється вікно браузера, щоб дозволити ComicRack публікувати дописи у Twitter." Comment="A Browser window will open to authorize ComicRack to post on Twitter."/>
+    <Text Key="QuickRating" Text="Швидка оцінка" Comment="Quick Rating"/>
+  </Texts>
+</TR>
