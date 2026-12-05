@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="PagesView" CultureName="uk">
+  <Texts>
+    <Text Key="miCopy" Text="&amp;Копіювати сторінку" Comment="&amp;Copy Page" />
+    <Text Key="miInvertSelection" Text="&amp;Інвертувати виділення" Comment="&amp;Invert Selection" />
+    <Text Key="miMarkDeleted" Text="Позначити як &amp;видалені" Comment="Mark as &amp;Deleted" />
+    <Text Key="miPageType" Text="Тип сторінки" Comment="Page Type" />
+    <Text Key="miRefreshThumbnail" Text="О&amp;новити" Comment="&amp;Refresh" />
+    <Text Key="miSelectAll" Text="Виділити в&amp;се" Comment="Select &amp;All" />
+    <Text Key="miSetBookmark" Text="Додати закладку..." Comment="Set Bookmark" />
+    <Text Key="miRemoveBookmark" Text="Вилучити закладку" Comment="Remove Bookmark" />
+    <Text Key="miMoveToTop" Text="Перемістити на початок" Comment="Move to Top"/>
+    <Text Key="miMoveToBottom" Text="Перемістити в кінець" Comment="Move to Bottom"/>
+    <Text Key="miResetOriginalOrder" Text="Відновити початковий порядок" Comment="Reset original Order"/>
+    <Text Key="cmPageRotate" Text="Поворот сторінки" Comment="Page Rotation"/>
+    <Text Key="miPagePosition" Text="Розташування сторінки" Comment="Page Position"/>
+    <Text Key="miPagePositionDefault" Text="За замовчуванням" Comment="Default"/>
+    <Text Key="miPagePositionNear" Text="Ближня сторона" Comment="Near"/>
+    <Text Key="miPagePositionFar" Text="Дальня сторона" Comment="Far"/>
+  </Texts>
+</TR>

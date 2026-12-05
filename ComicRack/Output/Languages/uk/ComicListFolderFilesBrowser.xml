@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="ComicListFolderFilesBrowser" CultureName="uk">
+  <Texts>
+    <Text Key="miAddFolderLibrary" Text="&amp;Додати теку до бібліотеки" Comment="&amp;Add Folder to Library" />
+    <Text Key="miAddToFavorites" Text="Додати теку до &amp;обраного" Comment="&amp;Add Folder to Favorites" />
+    <Text Key="miFavRefresh" Text="О&amp;новити" Comment="&amp;Refresh" />
+    <Text Key="miOpenWindow" Text="Відкрити в новому &amp;вікні" Comment="&amp;Open in New Window" />
+    <Text Key="miOpenTab" Text="Відкрити в новій в&amp;кладці" Comment="&amp;Open in New Tab" />
+    <Text Key="miRefresh" Text="О&amp;новити" Comment="&amp;Refresh" />
+    <Text Key="miRemove" Text="Ви&amp;лучити..." Comment="&amp;Remove..." />
+    <Text Key="tbFavorites" Text="Показувати обране" Comment="Show Favorites" />
+    <Text Key="tbFavorites.Tooltip" Text="Обране" Comment="Favorites" />
+    <Text Key="tbIncludeSubFolders" Text="Включати всі підтеки" Comment="Include all Subfolders" />
+    <Text Key="tbOpenWindow" Text="Нове вікно" Comment="New Window" />
+    <Text Key="tbOpenWindow.Tooltip" Text="Відкрити поточний список у новому вікні" Comment="Open current list in new Window" />
+    <Text Key="tbOpenTab" Text="Нова вкладка" Comment="New Tab" />
+    <Text Key="tbOpenTab.Tooltip" Text="Відкрити поточний список у новій вкладці" Comment="Open current list in new Tab" />
+    <Text Key="tbRefresh" Text="Оновити" Comment="Refresh" />
+  </Texts>
+</TR>

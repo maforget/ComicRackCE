@@ -1,0 +1,13 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="Script.SearchAndReplace" CultureName="uk">
+  <Texts>
+    <Text Key="Cancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="OK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="Description" Text="Сценарій для пошуку й заміни значень у полях коміксів" Comment="A script to to search and replace values in Books"/>
+    <Text Key="Caption" Text="Пошук і заміна..." Comment="Search and Replace..." />
+    <Text Key="Name" Text="Пошук і заміна..." Comment="Search and Replace..." />
+    <Text Key="labelField" Text="Поля:" Comment="Fields:"/>
+    <Text Key="labelSearch" Text="Знайти:" Comment="Search:"/>
+    <Text Key="labelReplace" Text="Замінити на:" Comment="Replace"/>
+  </Texts>
+</TR>

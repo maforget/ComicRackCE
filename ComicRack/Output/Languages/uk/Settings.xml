@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="Settings" CultureName="uk">
+  <Texts>
+    <Text Key="Application" Text="Програма" Comment="Application" />
+    <Text Key="AutoHideMagnifier" Text="Автоматично приховувати лупу, коли курсор біля краю сторінки" Comment="Autohide Magnifier when Cursor is near border" />
+    <Text Key="AutoNavigateComics" Text="Відкривати наступний комікс у разі переходу за початок або кінець поточного" Comment="Reading beyond the start or end opens the next Book" />
+    <Text Key="Browser" Text="Оглядач" Comment="Browser" />
+    <Text Key="CloseBrowserOnOpen" Text="Закривати оглядач під час відкриття нового коміксу" Comment="Close the Browser when a new Book is opened" />
+    <Text Key="CloseMinimizesToTray" Text="Згортати ComicRack в область сповіщень кнопкою [x]" Comment="Close moves ComicRack into the Notification Area" />
+    <Text Key="FadeInThumbnails" Text="Плавно показувати щойно завантажені мініатюри" Comment="New loaded Thumbnails slowly fade in" />
+    <Text Key="HideCursorFullScreen" Text="Приховувати курсор миші під час читання в повноекранному режимі" Comment="Hide the mouse cursor when reading in Full Screen Mode" />
+    <Text Key="HighQualityThumbnails" Text="Показувати мініатюри з найвищою якістю (повільніше)" Comment="Display Thumbnails in best quality (slower)" />
+    <Text Key="CatalogOnlyForFileless" Text="Показувати поля розділу «Колекція» лише для коміксів без файлів" Comment="Show Catalog fields only for fileless Books"/>
+    <Text Key="ShowCustomBookFields" Text="Показувати власні поля коміксів" Comment="Show custom Book fields"/>
+    <Text Key="MinimizeToTray" Text="Згортати ComicRack в область сповіщень" Comment="Minimize moves ComicRack into the Notification Area" />
+    <Text Key="NewsStartup" Text="Перевіряти наявність новин ComicRack" Comment="Check for latest news on ComicRack" />
+    <Text Key="Opening a Book" Text="Відкриття коміксу" Comment="Opening a Book" />
+    <Text Key="OpenLastFile" Text="Відкривати комікси з попереднього сеансу" Comment="Reopen Books from last session" />
+    <Text Key="OpenInNewTab" Text="Відкривати в новій вкладці" Comment="Open in new Tab"/>
+    <Text Key="OpenLastPage" Text="Відкривати комікс на останній прочитаній сторінці" Comment="Open the Book at the page where it was closed" />
+    <Text Key="PageChangeDelay" Text="Робити паузу під час зміни сторінки коліщатком миші або клавішами зі стрілками" Comment="Mouse Wheel and Cursor Keys delay on page transitions" />
+    <Text Key="Reading" Text="Читання" Comment="Reading" />
+    <Text Key="ScanStartup" Text="Сканувати теки в пошуках нових коміксів" Comment="Rescan the Book Folders for new Books" />
+    <Text Key="UpdateWebComicsStartup" Text="Оновлювати вебкомікси" Comment="Update Web Comics" />
+    <Text Key="ShowSplash" Text="Показувати заставку під час запуску" Comment="Show Splash Screen" />
+    <Text Key="ShowToolTips" Text="Показувати підказки для коміксів в оглядачі" Comment="Show Tooltips for Books in the Browser" />
+    <Text Key="Starting ComicRack" Text="Запуск ComicRack" Comment="Starting ComicRack" />
+    <Text Key="AddToLibraryOnOpen" Text="Додавати відкриті файли до бібліотеки" Comment="Opened Files are added to the Library"/>
+    <Text Key="Manga" Text="Манґа" Comment="Manga"/>
+    <Text Key="TrueRightToLeftReading" Text="Повноцінний режим читання справа наліво" Comment="True right to left reading"/>
+    <Text Key="LeftRightMovementReversed" Text="Також змінювати напрямки навігації ліворуч/праворуч на протилежні" Comment="Left/right movement is also reversed"/>
+    <Text Key="Right to Left" Text="Справа наліво" Comment="Right to Left"/>
+    <Text Key="AutoMinimalGui" Text="Вмикати спрощений інтерфейс у повноекранному режимі" Comment="Fullscreen also toggles Minimal User Interface"/>
+    <Text Key="AnimatePanels" Text="Анімувати розгортання та згортання панелей" Comment="Animate expanding and collapsing Panels"/>
+    <Text Key="ResetZoomOnPageChange" Text="Скидати масштаб до 100% під час зміни сторінки" Comment="Zoom is reset to 100% on page change"/>
+    <Text Key="ZoomInOutOnPageChange" Text="Короткочасно зменшувати масштаб під час зміни сторінки" Comment="During page change a zoom out is done"/>
+    <Text Key="AlwaysDisplayBrowserDockingGrip" Text="Завжди показувати смугу перетягування оглядача" Comment="Always display Browser Docking Grip"/>
+    <Text Key="ShowMainMenuNoComicOpen" Text="Показувати головне меню, якщо жоден комікс не відкрито" Comment="Show Main Menu if no Book is open"/>
+    <Text Key="InformationCover3D" Text="Показувати обкладинки в 3D у вікні відомостей про комікс" Comment="3D display of covers in Book Info Dialog"/>
+    <Text Key="NewBooksChecked" Text="Позначати прапорцем щойно додані комікси" Comment="Newly added books are checked"/>
+    <Text Key="DogEarThumbnails" Text="Показувати загнутий кутик на вибраних мініатюрах" Comment="Selected Thumbnails have dog-ear"/>
+    <Text Key="NumericRatingThumbnails" Text="Показувати числові оцінки на мініатюрах" Comment="Thumbnails display numeric ratings"/>
+    <Text Key="BlendWhilePaging" Text="Відтворювати анімацію переходів також під час швидкого гортання" Comment="Blend animation also while fast paging"/>
+    <Text Key="LocalQuickSearch" Text="Використовувати окремі налаштування швидкого пошуку для кожного списку" Comment="Each List has own Quick Search settings"/>
+    <Text Key="ScrollingDoesBrowse" Text="Переходити на іншу сторінку під час прокручування до краю поточної" Comment="Scrolling to page margin browses to new pages"/>
+    <Text Key="Import &amp; Export" Text="Імпорт та експорт" Comment="Import &amp; Export"/>
+    <Text Key="ExportedListsContainFilenames" Text="Додавати назви файлів до експортованих списків коміксів" Comment="Exported Book Lists contain filenames"/>
+    <Text Key="ShowSearchLinks" Text="Показувати посилання для пошуку" Comment="Show Search Links"/>
+    <Text Key="ShowQuickOpen" Text="Показувати список швидкого відкриття, якщо жоден комікс не відкрито" Comment="Show Quick Open if no book is opened"/>
+    <Text Key="CoverThumbnailsSameSize" Text="Показувати всі мініатюри обкладинок однакового розміру" Comment="All Cover Thumbnails have the same Size"/>
+    <Text Key="CommonListStackLayout" Text="Використовувати однаковий макет для всіх стосів у списку" Comment="All Stacks in a List have the same Layout"/>
+    <Text Key="AutoShowQuickReview" Text="Показувати вікно швидкої оцінки після прочитання коміксу" Comment="Show Quick Rating Dialog when Book completed"/>
+  </Texts>
+</TR>

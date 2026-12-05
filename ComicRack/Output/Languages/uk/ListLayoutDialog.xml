@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="ListLayoutDialog" CultureName="uk">
+  <Texts>
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="btApply" Text="&amp;Застосувати" Comment="&amp;Apply" />
+    <Text Key="btHideAll" Text="П&amp;риховати все" Comment="&amp;Hide All" />
+    <Text Key="btMoveDown" Text="Униз" Comment="Move &amp;Down" />
+    <Text Key="btMoveUp" Text="Угору" Comment="Move &amp;Up" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="btShowAll" Text="&amp;Показати все" Comment="&amp;Show All" />
+    <Text Key="chkHideCaption" Text="Не показувати текст" Comment="Do not show any Text" />
+    <Text Key="labelSelectColumn" Text="Виберіть стовпці для відображення:" Comment="Please select the columns you want to show:" />
+    <Text Key="labelHint" Text="Підказка: видимі стовпці також можна змінити, клацнувши правою кнопкою миші заголовок стовпця." Comment="Hint: You can also change the displayed columns by right clicking on a column header." />
+    <Text Key="labelFirstLine" Text="Перший рядок:" Comment="First Line:" />
+    <Text Key="labelSecondLine" Text="Другий рядок:" Comment="Second Line:" />
+    <Text Key="labelThirdLine" Text="Третій рядок:" Comment="Third Line:" />
+    <Text Key="labelSelectThumbnailText" Text="Виберіть текст, який потрібно показувати під мініатюрами:" Comment="Please select the text you want to display below the thumbnails:" />
+    <Text Key="ListLayoutDialog" Text="Налаштування списку" Comment="List Options" />
+    <Text Key="tabDetails" Text="Подробиці" Comment="Details" />
+    <Text Key="tabThumbnails" Text="Мініатюри" Comment="Thumbnails" />
+    <Text Key="tabTiles" Text="Плитки" Comment="Tiles" />
+    <Text Key="colName" Text="Назва" Comment="Name"/>
+    <Text Key="colDescription" Text="Опис" Comment="Description"/>
+    <Text Key="btTilesDefault" Text="За замовчуванням" Comment="Default"/>
+  </Texts>
+</TR>

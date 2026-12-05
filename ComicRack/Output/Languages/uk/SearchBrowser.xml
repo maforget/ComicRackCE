@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="SearchBrowser" CultureName="uk">
+  <Texts>
+    <Text Key="AlternateSeries" Text="Альтернативні серії" Comment="Alternate Series" />
+    <Text Key="Colorist" Text="Колористи" Comment="Colorists" />
+    <Text Key="Genre" Text="Жанри" Comment="Genres" />
+    <Text Key="Imprint" Text="Імпринти" Comment="Imprints" />
+    <Text Key="Inker" Text="Контуристи" Comment="Inkers" />
+    <Text Key="LanguageAsText" Text="Мови" Comment="Languages" />
+    <Text Key="MonthAsText" Text="Місяці" Comment="Months" />
+    <Text Key="Penciller" Text="Художники" Comment="Pencillers" />
+    <Text Key="Publisher" Text="Видавництва" Comment="Publishers" />
+    <Text Key="ShadowSeries" Text="Серії" Comment="Series" />
+    <Text Key="ShadowYearAsText" Text="Роки" Comment="Years" />
+    <Text Key="ShadowTitle" Text="Назви" Comment="Titles" />
+    <Text Key="ShadowFormat" Text="Формати" Comment="Formats"/>
+    <Text Key="Writer" Text="Сценаристи" Comment="Writers" />
+    <Text Key="Editor" Text="Редактори" Comment="Editors" />
+    <Text Key="Letterer" Text="Літерувальники" Comment="Letterer"/>
+    <Text Key="Characters" Text="Персонажі" Comment="Characters" />
+    <Text Key="Teams" Text="Команди" Comment="Teams" />
+    <Text Key="Locations" Text="Місця подій" Comment="Locations" />
+    <Text Key="CoverArtist" Text="Художники обкладинок" Comment="Cover Artists" />
+    <Text Key="AgeRating" Text="Вікові рейтинги" Comment="Age Ratings" />
+    <Text Key="RatingAsText" Text="Мої оцінки" Comment="My Ratings"/>
+    <Text Key="CommunityRatingAsText" Text="Оцінки спільноти" Comment="Community Ratings"/>
+    <Text Key="Tags" Text="Мітки" Comment="Tags" />
+    <Text Key="ShadowVolumeAsText" Text="Томи" Comment="Volumes"/>
+    <Text Key="Unspecified" Text="Не вказано" Comment="Unspecified" />
+    <Text Key="Web" Text="Вебпосилання" Comment="Web"/>
+    <Text Key="Locations" Text="Місця подій" Comment="Locations"/>
+    <Text Key="BookPriceAsText" Text="Ціни коміксів" Comment="Book Prices"/>
+    <Text Key="BookAge" Text="Вік коміксів" Comment="Book Ages"/>
+    <Text Key="BookStore" Text="Магазини" Comment="Book Stores"/>
+    <Text Key="BookOwner" Text="Власники" Comment="Book Owners"/>
+    <Text Key="BookCondition" Text="Стани примірників" Comment="Book Conditions"/>
+    <Text Key="BookCollectionStatus" Text="Статуси в колекції" Comment="Book Collection Status"/>
+    <Text Key="BookLocation" Text="Місця зберігання" Comment="Book Locations"/>
+    <Text Key="MainCharacterOrTeam" Text="Головні персонажі / команди" Comment="Main Characters/Teams"/>
+    <Text Key="SeriesGroup" Text="Групи серій" Comment="Series Groups"/>
+    <Text Key="StoryArc" Text="Сюжетні арки" Comment="Story Arcs"/>
+    <Text Key="AllItems" Text="Усі ({0} {1})" Comment="All ({0} {1})" />
+  </Texts>
+</TR>

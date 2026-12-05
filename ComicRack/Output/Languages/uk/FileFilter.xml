@@ -1,0 +1,17 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="FileFilter" CultureName="uk">
+  <Texts>
+    <Text Key="ReadingListSaveFilter" Text="Список читання ComicRack|*.cbl|Список читання ComicRack (окремі записи)|*.cbl" Comment="ComicRack Reading List|*.cbl|ComicRack Reading List (Single Entries)|*.cbl"/>
+    <Text Key="ReadingListLoad" Text="Список читання ComicRack|*.cbl|Файл XML|*.xml|Усі файли|*.*" Comment="ComicRack Reading List|*.cbl|Xml File|*.xml|All Files|*.*"/>
+    <Text Key="PageImageSave" Text="Зображення JPEG|*.jpg|Растрове зображення Windows|*.bmp|Зображення PNG|*.png|Зображення GIF|*.gif|Зображення TIFF|*.tif" Comment="JPEG Image|*.jpg|Windows Bitmap Image|*.bmp|PNG Image|*.png|GIF Image|*.gif|TIFF Image|*.tif"/>
+    <Text Key="LoadThumbnail" Text="Зображення JPEG|*.jpg|Растрове зображення Windows|*.bmp|Зображення PNG|*.png|Зображення GIF|*.gif|Зображення TIFF|*.tif|Піктограма|*.ico" Comment="JPEG Image|*.jpg|Windows Bitmap Image|*.bmp|PNG Image|*.png|GIF Image|*.gif|TIFF Image|*.tif|Icon Image|*.ico"/>
+    <Text Key="ComicRackDatabase" Text="База даних ComicRack|*.xml" Comment="ComicRack Database|*.xml"/>
+    <Text Key="ComicRackBackup" Text="Резервна копія ComicRack|*.zip" Comment="ComicRack Backup|*.zip"/>
+    <Text Key="AllFiles" Text="Усі файли" Comment="All Files"/>
+    <Text Key="AllSupportedFiles" Text="Усі підтримувані файли" Comment="All supported Files"/>
+    <Text Key="FormatReadingList" Text="Список читання ComicRack" Comment="ComicRack Reading List"/>
+    <Text Key="ScriptPackageOpen" Text="Плагін ComicRack|*.crplugin|Архів сценаріїв|*.zip" Comment="ComicRack Plugin|*.crplugin|Script Archive|*.zip"/>
+    <Text Key="KeyboardLayout" Text="Розкладка клавіатури" Comment="Keyboard Layout"/>
+    <Text Key="KeyboardLayoutFilter" Text="Розкладка клавіатури|*.xml" Comment="Keyboard Layout|*.xml"/>
+  </Texts>
+</TR>

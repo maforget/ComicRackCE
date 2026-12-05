@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="ComicPagesView" CultureName="uk">
+  <Texts>
+    <Text Key="ArrangedBy" Text="Сортування: {0}" Comment="Arranged by {0}" />
+    <Text Key="ChangeItemSize" Text="Змінити розмір мініатюр" Comment="Change size of thumbnails" />
+    <Text Key="GroupedBy" Text="Групування: {0}" Comment="Grouped by {0}" />
+    <Text Key="miViewDetails" Text="&amp;Подробиці" Comment="&amp;Details" />
+    <Text Key="miViewThumbnails" Text="&amp;Мініатюри" Comment="T&amp;humbnails" />
+    <Text Key="miViewTiles" Text="П&amp;литки" Comment="&amp;Tiles" />
+    <Text Key="None" Text="Немає" Comment="None" />
+    <Text Key="NotArranged" Text="Без сортування" Comment="Not sorted" />
+    <Text Key="NotGrouped" Text="Без групування" Comment="Not grouped" />
+    <Text Key="tbbGroup" Text="Групувати" Comment="Group" />
+    <Text Key="tbbGroup.Tooltip" Text="Групувати сторінки за різними критеріями" Comment="Group Pages by different criteria" />
+    <Text Key="tbbSort" Text="Сортувати" Comment="Arrange" />
+    <Text Key="tbbSort.Tooltip" Text="Змінити порядок сортування сторінок" Comment="Change the sort order of the Pages" />
+    <Text Key="tbbView" Text="Вигляд" Comment="Views" />
+    <Text Key="tbbView.Tooltip" Text="Змінити спосіб відображення сторінок" Comment="Change how Pages are displayed" />
+    <Text Key="tbFilter" Text="Фільтр сторінок" Comment="Page Filter" />
+    <Text Key="miExpandAllGroups" Text="Згорнути / розгорнути всі групи" Comment="Collapse/Expand all Groups"/>
+  </Texts>
+</TR>

@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="Script.Autonumber" CultureName="uk">
+  <Texts>
+    <Text Key="Cancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="Caption" Text="Автоматична нумерація" Comment="Autonumber Wizard" />
+    <Text Key="chkTotal" Text="Зберегти загальну кількість:" Comment="Save total Number:" />
+    <Text Key="labelBegin" Text="Почати з номера:" Comment="Begin at Number:" />
+    <Text Key="Name" Text="Автоматична нумерація..." Comment="Autonumber Wizard..." />
+    <Text Key="NumberAltSeries" Text="Нумерувати альтернативну серію" Comment="Number Alternate Series" />
+    <Text Key="NumberSeries" Text="Нумерувати серію" Comment="Number Series" />
+    <Text Key="OK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="Description" Text="Сценарій для повторної нумерації вибраних коміксів" Comment="A script to renumber the selected Books"/>
+  </Texts>
+</TR>

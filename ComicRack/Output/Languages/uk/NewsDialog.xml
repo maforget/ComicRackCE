@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="NewsDialog" CultureName="uk">
+  <Texts>
+    <Text Key="btClose" Text="&amp;Закрити" Comment="&amp;Close" />
+    <Text Key="btMarkRead" Text="Позначити всі як прочитані" Comment="Mark all as Read" />
+    <Text Key="btRefresh" Text="Оновити" Comment="Refresh" />
+    <Text Key="chkNewsStartup" Text="Перевіряти наявність новин під час запуску" Comment="Check for News on Startup" />
+    <Text Key="colTitle" Text="Заголовок" Comment="Title" />
+    <Text Key="NewsDialog" Text="Останні новини ComicRack" Comment="Latest ComicRack News" />
+  </Texts>
+</TR>

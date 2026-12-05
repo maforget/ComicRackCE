@@ -1,0 +1,210 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="Columns" CultureName="uk">
+  <Texts>
+    <Text Key="AddedTime" Text="Додано" Comment="Added" />
+    <Text Key="ReleasedTime" Text="Випущено" Comment="Released" />
+    <Text Key="AddedTime.Description" Text="Дата й час додавання коміксу до бібліотеки" Comment="Time the Book was added to the Database" />
+    <Text Key="AlternateCountAsText" Text="Альтернативна кількість" Comment="Alternate Count" />
+    <Text Key="AlternateCountAsText.Description" Text="Загальна кількість випусків альтернативної серії, кросовера або історії" Comment="Total issues of the crossover/story" />
+    <Text Key="AlternateNumberAsText" Text="Альтернативний номер" Comment="Alternate Number" />
+    <Text Key="AlternateNumberAsText.Description" Text="Номер випуску в альтернативній серії, кросовері або історії" Comment="Issue number in the crossover/story" />
+    <Text Key="AlternateSeries" Text="Альтернативна серія" Comment="Alternate Series" />
+    <Text Key="AlternateSeries.Description" Text="Назва альтернативної серії, кросовера або історії" Comment="Crossover/story name" />
+    <Text Key="Caption" Text="Підпис" Comment="Caption" />
+    <Text Key="Caption.Description" Text="Повний підпис коміксу" Comment="Complete caption of the Book" />
+    <Text Key="Colorist" Text="Колорист" Comment="Colorist" />
+    <Text Key="Colorist.Description" Text="Колорист коміксу" Comment="Colorist of the Book" />
+    <Text Key="CountAsText" Text="Кількість" Comment="Count" />
+    <Text Key="CountAsText.Description" Text="Загальна кількість випусків у серії" Comment="Total number of issues in this series" />
+    <Text Key="Cover" Text="Обкладинка" Comment="Cover" />
+    <Text Key="Cover.Description" Text="Зображення обкладинки коміксу" Comment="Cover image of the Book" />
+    <Text Key="CoverArtist" Text="Художник обкладинки" Comment="Cover Artist" />
+    <Text Key="CoverArtist.Description" Text="Художник, який створив обкладинку коміксу" Comment="The artist responsible for the cover" />
+    <Text Key="Editor" Text="Редактор" Comment="Editor" />
+    <Text Key="Editor.Description" Text="Редактор коміксу" Comment="Editor of the Book" />
+    <Text Key="FileModifiedTime" Text="Файл змінено" Comment="File Modified" />
+    <Text Key="FileModifiedTime.Description" Text="Дата й час останньої зміни файлу коміксу" Comment="Time the Book was modified the last time" />
+    <Text Key="FileName" Text="Назва файлу" Comment="File Name" />
+    <Text Key="FileName.Description" Text="Назва файлу без розширення" Comment="Filename without the extension" />
+    <Text Key="FilePath" Text="Шлях до файлу" Comment="File Path" />
+    <Text Key="FilePath.Description" Text="Шлях до файлу коміксу" Comment="Location where the Book is stored" />
+    <Text Key="FileFormat" Text="Формат файлу" Comment="File Format" />
+    <Text Key="FileFormat.Description" Text="Формат файлу коміксу" Comment="File format of the Book" />
+    <Text Key="FileSizeAsText" Text="Розмір файлу" Comment="File Size" />
+    <Text Key="FileSizeAsText.Description" Text="Розмір файлу коміксу в байтах" Comment="Size of the Book file in bytes" />
+    <Text Key="Genre" Text="Жанр" Comment="Genre" />
+    <Text Key="Genre.Description" Text="Жанр коміксу" Comment="Genre of the Book" />
+    <Text Key="ImageHeightAsText" Text="Висота" Comment="Height" />
+    <Text Key="ImageHeightAsText.Description" Text="Висота сторінки в пікселях" Comment="Height of the page in pixels" />
+    <Text Key="ImageFileSizeAsText" Text="Розмір" Comment="Size" />
+    <Text Key="ImageFileSizeAsText.Description" Text="Розмір зображення сторінки в байтах" Comment="Size of the page in bytes" />
+    <Text Key="ImageWidthAsText" Text="Ширина" Comment="Width" />
+    <Text Key="ImageWidthAsText.Description" Text="Ширина сторінки в пікселях" Comment="Width of the page in pixels" />
+    <Text Key="Imprint" Text="Імпринт" Comment="Imprint" />
+    <Text Key="Imprint.Description" Text="Імпринт, під яким видано комікс" Comment="Imprint of the Book" />
+    <Text Key="Inker" Text="Контурист" Comment="Inker" />
+    <Text Key="Inker.Description" Text="Художник, який обводить малюнки коміксу тушшю" Comment="Inker of the Book" />
+    <Text Key="Key" Text="Назва" Comment="Name" />
+    <Text Key="Key.Description" Text="Унікальна назва сторінки в коміксі" Comment="Unique key for this page in the Book" />
+    <Text Key="LanguageAsText" Text="Мова" Comment="Language" />
+    <Text Key="LanguageAsText.Description" Text="Мова коміксу" Comment="Language of the Book" />
+    <Text Key="Letterer" Text="Літерувальник" Comment="Letterer" />
+    <Text Key="Letterer.Description" Text="Автор написів і текстового оформлення коміксу" Comment="Letterer of the Book" />
+    <Text Key="MonthAsText" Text="Місяць" Comment="Month" />
+    <Text Key="MonthAsText.Description" Text="Місяць видання коміксу" Comment="Month the Book was published" />
+    <Text Key="DayAsText" Text="День" Comment="Day" />
+    <Text Key="DayAsText.Description" Text="День видання коміксу" Comment="Day the Book was published" />
+    <Text Key="WeekAsText" Text="Тиждень" Comment="Week" />
+    <Text Key="WeekAsText.Description" Text="Тиждень видання коміксу" Comment="Week the Book was published" />
+    <Text Key="NumberAsText" Text="Номер" Comment="Number" />
+    <Text Key="NumberAsText.Description" Text="Номер випуску в серії" Comment="Number of the Book in the Series" />
+    <Text Key="OpenedCountAsText" Text="Кількість відкриттів" Comment="Opened Count" />
+    <Text Key="OpenedCountAsText.Description" Text="Скільки разів відкривали комікс" Comment="Times the Book has been opened" />
+    <Text Key="OpenedTime" Text="Відкрито" Comment="Opened" />
+    <Text Key="OpenedTime.Description" Text="Дата й час останнього відкриття коміксу" Comment="Last time the Book was opened" />
+    <Text Key="Page" Text="Сторінка" Comment="Page" />
+    <Text Key="Page.Description" Text="Номер сторінки зображення" Comment="The page number of the image" />
+    <Text Key="PagesAsTextSimple" Text="Сторінки" Comment="Pages" />
+    <Text Key="PagesAsTextSimple.Description" Text="Загальна кількість сторінок" Comment="The total count of pages" />
+    <Text Key="PageTypeAsText" Text="Тип" Comment="Type" />
+    <Text Key="PageTypeAsText.Description" Text="Тип сторінки: історія, обкладинка тощо" Comment="The type of the page (story, cover, etc.)" />
+    <Text Key="Penciller" Text="Художник" Comment="Penciller" />
+    <Text Key="Penciller.Description" Text="Автор олівцевого малюнка коміксу" Comment="Penciller of the Book" />
+    <Text Key="Position" Text="Позиція" Comment="Position" />
+    <Text Key="Position.Description" Text="Позиція коміксу в списку" Comment="Position of the Book in the list" />
+    <Text Key="Checked" Text="Позначено" Comment="Checked" />
+    <Text Key="Checked.Description" Text="Комікс позначено" Comment="Book is checked" />
+    <Text Key="Publisher" Text="Видавництво" Comment="Publisher" />
+    <Text Key="Publisher.Description" Text="Видавництво коміксу" Comment="Publisher of the Book" />
+    <Text Key="Rating" Text="Моя оцінка" Comment="My Rating" />
+    <Text Key="Rating.Description" Text="Моя оцінка коміксу" Comment="Your rating of the Book" />
+    <Text Key="CommunityRating" Text="Оцінка спільноти" Comment="Community Rating" />
+    <Text Key="CommunityRating.Description" Text="Оцінка коміксу спільнотою" Comment="Community Rating of the Book" />
+    <Text Key="ReadPercentageAsText" Text="Відсоток прочитаного" Comment="Read Percentage" />
+    <Text Key="ReadPercentageAsText.Description" Text="Яку частину коміксу вже прочитано" Comment="How much has been read" />
+    <Text Key="Series" Text="Серія" Comment="Series" />
+    <Text Key="Series.Description" Text="Назва серії" Comment="Series name" />
+    <Text Key="State" Text="Статус" Comment="State" />
+    <Text Key="State.Description" Text="Індикатори стану коміксу" Comment="State indicators for the Book" />
+    <Text Key="Tags" Text="Мітки" Comment="Tags" />
+    <Text Key="Tags.Description" Text="Додаткові мітки коміксу" Comment="Tags of the Book" />
+    <Text Key="Thumbnail" Text="Мініатюра" Comment="Thumbnail" />
+    <Text Key="Thumbnail.Description" Text="Мініатюра сторінки" Comment="The thumbnail image of the page" />
+    <Text Key="Title" Text="Назва" Comment="Title" />
+    <Text Key="Title.Description" Text="Назва випуску" Comment="Title of the Book" />
+    <Text Key="VolumeAsText" Text="Том" Comment="Volume" />
+    <Text Key="VolumeAsText.Description" Text="Номер тому серії" Comment="Volume number of the Series" />
+    <Text Key="Writer" Text="Сценарист" Comment="Writer" />
+    <Text Key="Writer.Description" Text="Автор сценарію коміксу" Comment="Writer of the Book" />
+    <Text Key="YearAsText" Text="Рік" Comment="Year" />
+    <Text Key="YearAsText.Description" Text="Рік видання коміксу" Comment="Year the Book was published" />
+    <Text Key="MangaAsText" Text="Манґа" Comment="Manga" />
+    <Text Key="MangaAsText.Description" Text="Так, якщо комікс є манґою" Comment="Yes if the Book is a Manga" />
+    <Text Key="BlackAndWhiteAsText" Text="Чорно-білий" Comment="B&amp;W" />
+    <Text Key="BlackAndWhiteAsText.Description" Text="Так, якщо комікс чорно-білий" Comment="Yes if the Book is black and white" />
+    <Text Key="Format" Text="Формат" Comment="Format" />
+    <Text Key="Format.Description" Text="Формат коміксу" Comment="Format of the Book" />
+    <Text Key="Bookmark" Text="Закладка" Comment="Bookmark" />
+    <Text Key="Bookmark.Description" Text="Текст закладки" Comment="Bookmark text" />
+    <Text Key="AgeRating" Text="Віковий рейтинг" Comment="Age Rating"/>
+    <Text Key="AgeRating.Description" Text="Віковий рейтинг коміксу" Comment="Age rating of the Book"/>
+    <Text Key="PublishedAsText" Text="Опубліковано" Comment="Published"/>
+    <Text Key="PublishedAsText.Description" Text="Дата публікації коміксу" Comment="Publication date of the Book"/>
+    <Text Key="Characters" Text="Персонажі" Comment="Characters"/>
+    <Text Key="Characters.Description" Text="Персонажі коміксу" Comment="Plot characters of the Book"/>
+    <Text Key="Teams" Text="Команди" Comment="Teams"/>
+    <Text Key="Teams.Description" Text="Команди персонажів коміксу" Comment="Plot teams of the Book"/>
+    <Text Key="Locations" Text="Місця подій" Comment="Locations"/>
+    <Text Key="Locations.Description" Text="Місця, де відбуваються події коміксу" Comment="Plot locations of the Book"/>
+    <Text Key="RotationAsText" Text="Поворот" Comment="Rotation" />
+    <Text Key="RotationAsText.Description" Text="Постійний поворот сторінки" Comment="Permanent rotation of the page" />
+    <Text Key="FileDirectory" Text="Тека файлу" Comment="File Directory"/>
+    <Text Key="FileDirectory.Description" Text="Тека, у якій зберігається файл коміксу" Comment="Directory of the Book"/>
+    <Text Key="FileCreationTime" Text="Файл створено" Comment="File Created"/>
+    <Text Key="FileCreationTime.Description" Text="Дата й час створення файлу коміксу" Comment="Creation time of the Book-File"/>
+    <Text Key="BookmarkCountAsText" Text="Кількість закладок" Comment="Bookmark Count"/>
+    <Text Key="BookmarkCountAsText.Description" Text="Кількість закладок у коміксі" Comment="Count of Bookmarks for this Book"/>
+    <Text Key="Web" Text="Вебпосилання" Comment="Web"/>
+    <Text Key="Web.Description" Text="Посилання на вебсторінку" Comment="A Web Link"/>
+    <Text Key="NewPagesAsText" Text="Нові сторінки" Comment="New Pages"/>
+    <Text Key="NewPagesAsText.Description" Text="Кількість нових сторінок" Comment="Count of new Pages"/>
+    <Text Key="Notes" Text="Нотатки" Comment="Notes"/>
+    <Text Key="Summary" Text="Короткий зміст" Comment="Summary"/>
+    <Text Key="Number" Text="Номер" Comment="Number"/>
+    <Text Key="AlternateNumber" Text="Альтернативний номер" Comment="Alternate Number" />
+    <Text Key="IsLinkedAsText" Text="Пов’язано з файлом" Comment="Linked to File"/>
+    <Text Key="IsLinkedAsText.Description" Text="Комікс пов’язано з файлом" Comment="Book is linked to a File"/>
+    <Text Key="BookAge" Text="Вік коміксу" Comment="Book Age"/>
+    <Text Key="BookAge.Description" Text="Вік коміксу" Comment="Age of the Book"/>
+    <Text Key="BookPriceAsText" Text="Ціна" Comment="Book Price"/>
+    <Text Key="BookPriceAsText.Description" Text="Ціна коміксу" Comment="Price of the Book"/>
+    <Text Key="BookCondition" Text="Стан примірника" Comment="Book Condition"/>
+    <Text Key="BookCondition.Description" Text="Стан примірника коміксу" Comment="Condition of the Book"/>
+    <Text Key="BookStore" Text="Магазин" Comment="Book Store"/>
+    <Text Key="BookStore.Description" Text="Магазин, у якому придбано комікс" Comment="Store the Book was bought"/>
+    <Text Key="BookOwner" Text="Власник" Comment="Book Owner"/>
+    <Text Key="BookOwner.Description" Text="Власник коміксу" Comment="Owner of the Book"/>
+    <Text Key="BookCollectionStatus" Text="Статус у колекції" Comment="Book Collection Status"/>
+    <Text Key="BookCollectionStatus.Description" Text="Статус коміксу в колекції" Comment="Status of the Book in the Collection"/>
+    <Text Key="BookLocation" Text="Місце зберігання" Comment="Book Location"/>
+    <Text Key="BookLocationStatus.Description" Text="Місце зберігання коміксу" Comment="Location of the Book"/>
+    <Text Key="PagePositionAsText" Text="Розташування" Comment="Position"/>
+    <Text Key="PagePositionAsText.Description" Text="Розташування сторінки в макеті" Comment="Layout position of the page"/>
+    <Text Key="ISBN" Text="ISBN" Comment="ISBN"/>
+    <Text Key="ISBN.Description" Text="Номер ISBN" Comment="ISBN Number"/>
+    <Text Key="SeriesCompleteAsText" Text="Повна серія" Comment="Series complete" />
+    <Text Key="SeriesCompleteAsText.Description" Text="Серія повна" Comment="Series is complete" />
+    <Text Key="EnableProposedAsText" Text="Запропоновані значення" Comment="Proposed Values" />
+    <Text Key="EnableProposedAsText.Description" Text="Використовує значення, запропоновані на основі назви файлу" Comment="Uses proposed Values from Filename" />
+    <Text Key="GapInformation" Text="Пропуски" Comment="Gap Information"/>
+    <Text Key="GapInformation.Description" Text="Відомості про те, чи цей випуск передує пропуску в серії або йде одразу після нього" Comment="Information if this issue is the end or start of a gap in the series"/>
+    <Text Key="HasBeenReadAsText" Text="Прочитано" Comment="Read"/>
+    <Text Key="HasBeenReadAsText.Description" Text="Комікс уже прочитано" Comment="Book has been read"/>
+    <Text Key="Icons" Text="Піктограми" Comment="Icons"/>
+    <Text Key="Icons.Description" Text="Піктограми коміксу" Comment="Icons for this Book"/>
+    <Text Key="ScanInformation" Text="Відомості про сканування" Comment="Scan Information"/>
+    <Text Key="ScanInformation.Description" Text="Додаткові відомості про сканування" Comment="Additional information about the scan"/>
+    <Text Key="StoryArc" Text="Сюжетна арка" Comment="Story Arc"/>
+    <Text Key="StoryArc.Description" Text="Сюжетна арка, до якої належить комікс" Comment="Story Arc the Book belongs to"/>
+    <Text Key="SeriesGroup" Text="Група серій" Comment="Series Group"/>
+    <Text Key="SeriesGroup.Description" Text="Група серій, до якої належить комікс" Comment="Series Group the Book belongs to"/>
+    <Text Key="MainCharacterOrTeam" Text="Головний персонаж / команда" Comment="Main Character/Team"/>
+    <Text Key="MainCharacterOrTeam.Description" Text="Головний персонаж або команда коміксу" Comment="Main Character or Team of the Book"/>
+    <Text Key="Review" Text="Рецензія" Comment="Review"/>
+    <Text Key="Review.Description" Text="Коротка рецензія на комікс" Comment="A short Review of the Book"/>
+
+    <Text Key="SeriesStatCountAsText" Text="Серія: комікси" Comment="Series: Books"/>
+    <Text Key="SeriesStatCountAsText.Description" Text="Кількість коміксів у серії" Comment="Books in the Series"/>
+    <Text Key="SeriesStatMinNumberAsText" Text="Серія: перший номер" Comment="Series: First Number"/>
+    <Text Key="SeriesStatMinNumberAsText.Description" Text="Номер першого випуску серії" Comment="First Number of the Series"/>
+    <Text Key="SeriesStatMaxNumberAsText" Text="Серія: останній номер" Comment="Series: Last Number"/>
+    <Text Key="SeriesStatMaxNumberAsText.Description" Text="Номер останнього випуску серії" Comment="Last Number of the Series"/>
+    <Text Key="SeriesStatMinYearAsText" Text="Серія: перший рік" Comment="Series: First Year"/>
+    <Text Key="SeriesStatMinYearAsText.Description" Text="Перший рік видання серії" Comment="First Year of the Series"/>
+    <Text Key="SeriesStatMaxYearAsText" Text="Серія: останній рік" Comment="Series: Last Year"/>
+    <Text Key="SeriesStatMaxYearAsText.Description" Text="Останній рік видання серії" Comment="last Year of the Series"/>
+    <Text Key="SeriesStatPageCountAsText" Text="Серія: сторінки" Comment="Series: Pages"/>
+    <Text Key="SeriesStatPageCountAsText.Description" Text="Загальна кількість сторінок у серії" Comment="Pages in the Series"/>
+    <Text Key="SeriesStatPageReadCountAsText" Text="Серія: прочитані сторінки" Comment="Series: Pages Read"/>
+    <Text Key="SeriesStatPageReadCountAsText.Description" Text="Кількість прочитаних сторінок серії" Comment="Pages of the Series read"/>
+    <Text Key="SeriesStatReadPercentageAsText" Text="Серія: відсоток прочитаного" Comment="Series: Percent Read"/>
+    <Text Key="SeriesStatReadPercentageAsText.Description" Text="Яку частину серії вже прочитано" Comment="Percent of the Series read"/>
+    <Text Key="SeriesStatAverageRating" Text="Серія: моя середня оцінка" Comment="Series: My Average Rating"/>
+    <Text Key="SeriesStatAverageRating.Description" Text="Моя середня оцінка коміксів серії" Comment="My average Rating of the Series"/>
+    <Text Key="SeriesStatAverageCommunityRating" Text="Серія: середня оцінка спільноти" Comment="Series: Community Average Rating"/>
+    <Text Key="SeriesStatAverageCommunityRating.Description" Text="Середня оцінка коміксів серії спільнотою" Comment="Community average Rating of the Series"/>
+    <Text Key="SeriesStatRunningTimeAsText" Text="Серія: тривалість видання, років" Comment="Series: Running Time Years"/>
+    <Text Key="SeriesStatRunningTimeAsText.Description" Text="Тривалість видання серії в роках" Comment="Running time of the Series in years"/>
+    <Text Key="SeriesStatGapCountAsText" Text="Серія: пропуски" Comment="Series: Gaps"/>
+    <Text Key="SeriesStatGapCountAsText.Description" Text="Кількість пропусків у серії" Comment="Gaps in the Series"/>
+    <Text Key="SeriesStatLastOpenedTime" Text="Серія: відкрито" Comment="Series: Opened"/>
+    <Text Key="SeriesStatLastOpenedTime.Description" Text="Дата й час останнього відкриття коміксу із серії" Comment="Last time a book from this Series has been opened"/>
+    <Text Key="SeriesStatLastAddedTime" Text="Серія: комікс додано" Comment="Series: Book added"/>
+    <Text Key="SeriesStatLastAddedTime.Description" Text="Дата й час останнього додавання коміксу із серії" Comment="Last time a book was added to the Series"/>
+    <Text Key="SeriesStatLastReleasedTime" Text="Серія: комікс випущено" Comment="Series: Book released"/>
+    <Text Key="SeriesStatLastReleasedTime.Description" Text="Дата останнього випуску коміксу із серії" Comment="Last time a book of this Series was released"/>
+
+    <Text Key="DateFormats" Text="Повний|Короткий|Відносний" Comment="Long|Short|Relative"/>
+    
+  </Texts>
+</TR>

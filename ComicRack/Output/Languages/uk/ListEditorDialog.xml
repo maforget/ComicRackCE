@@ -1,0 +1,18 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="ListEditorDialog" CultureName="uk">
+  <Texts>
+    <Text Key="btNew" Text="С&amp;творити..." Comment="&amp;New..."/>
+    <Text Key="btEdit" Text="&amp;Редагувати..." Comment="&amp;Edit..."/>
+    <Text Key="btActivate" Text="&amp;Активувати" Comment="&amp;Activate" />
+    <Text Key="btSetAll" Text="Застосувати до всіх" Comment="Set to All" />
+    <Text Key="btDelete" Text="Видалити" Comment="Delete"/>
+    <Text Key="btMoveTop" Text="На початок" Comment="Move &amp;Top" />
+    <Text Key="btMoveUp" Text="Угору" Comment="Move &amp;Up" />
+    <Text Key="btMoveDown" Text="Униз" Comment="Move &amp;Down" />
+    <Text Key="btMoveBottom" Text="У кінець" Comment="Move &amp;Bottom" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="colName" Text="Назва" Comment="Name"/>
+    <Text Key="colDescription" Text="Опис" Comment="Description"/>
+  </Texts>
+</TR>

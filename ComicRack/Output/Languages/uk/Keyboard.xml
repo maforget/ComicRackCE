@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="Keyboard" CultureName="uk">
+  <Texts>
+    <Text Key="Browse" Text="Навігація" Comment="Browse" />
+    <Text Key="Display Options" Text="Налаштування відображення" Comment="Display Options" />
+    <Text Key="Exit" Text="Вийти" Comment="Exit" />
+    <Text Key="FitAll" Text="Вписати повністю" Comment="Fit All" />
+    <Text Key="FitBest" Text="Оптимально вписати" Comment="Best Fit" />
+    <Text Key="FitHeight" Text="Вписати за висотою" Comment="Fit Height" />
+    <Text Key="FitWidth" Text="Вписати за шириною" Comment="Fit Width" />
+    <Text Key="FitWidthAdaptive" Text="Вписати за шириною (адаптивно)" Comment="Fit Width (adaptive)" />
+    <Text Key="OnlyFitIfOversized" Text="Вписувати лише завеликі сторінки" Comment="Only Fit if oversized"/>
+    <Text Key="Library" Text="Бібліотека" Comment="Library" />
+    <Text Key="MoveDown" Text="Униз" Comment="Down" />
+    <Text Key="MoveLeft" Text="Ліворуч" Comment="Left" />
+    <Text Key="MoveNextPart" Text="Наступна частина" Comment="Next Part" />
+    <Text Key="MovePrevPart" Text="Попередня частина" Comment="Previous Part" />
+    <Text Key="MoveFirstPart" Text="Початок сторінки" Comment="Page Start" />
+    <Text Key="MoveLastPart" Text="Кінець сторінки" Comment="Page End" />
+    <Text Key="MoveRight" Text="Праворуч" Comment="Right" />
+    <Text Key="MoveToFirstPage" Text="Перша сторінка" Comment="First Page" />
+    <Text Key="MoveToLastPage" Text="Остання сторінка" Comment="Last Page" />
+    <Text Key="MoveToNextPage" Text="Наступна сторінка" Comment="Next Page" />
+    <Text Key="MoveToPreviousPage" Text="Попередня сторінка" Comment="Previous Page" />
+    <Text Key="MoveUp" Text="Угору" Comment="Up" />
+    <Text Key="NextComic" Text="Наступний комікс" Comment="Next Book" />
+    <Text Key="RandomComic" Text="Випадковий комікс" Comment="Random Book" />
+    <Text Key="NextTab" Text="Наступна вкладка" Comment="Next Tab" />
+    <Text Key="Other" Text="Інше" Comment="Other" />
+    <Text Key="Page Display" Text="Відображення сторінок" Comment="Page Display" />
+    <Text Key="Auto Scroll" Text="Автоматичне прокручування" Comment="Auto Scroll" />
+    <Text Key="PrevComic" Text="Попередній комікс" Comment="Previous Book" />
+    <Text Key="PrevTab" Text="Попередня вкладка" Comment="Previous Tab" />
+    <Text Key="RotateC" Text="Повернути праворуч" Comment="Rotate Right" />
+    <Text Key="RotateCC" Text="Повернути ліворуч" Comment="Rotate Left" />
+    <Text Key="ZoomIn" Text="Збільшити" Comment="Zoom In" />
+    <Text Key="ZoomOut" Text="Зменшити" Comment="Zoom Out" />
+    <Text Key="StepZoomIn" Text="Покроково збільшити" Comment="Step Zoom In" />
+    <Text Key="StepZoomOut" Text="Покроково зменшити" Comment="Step Zoom Out" />
+    <Text Key="Scroll" Text="Прокручування" Comment="Scroll" />
+    <Text Key="ShowBrowser" Text="Показати оглядач коміксів" Comment="Show Browser" />
+    <Text Key="ToggleUndockReader" Text="Перемкнути окреме вікно читання" Comment="Toggle Undock Reader" />
+    <Text Key="ToggleFullScreen" Text="Перемкнути повноекранний режим" Comment="Toggle Full Screen" />
+    <Text Key="ToggleMagnify" Text="Перемкнути лупу" Comment="Toggle Magnifier" />
+    <Text Key="ToggleAutoScrolling" Text="Перемкнути автоматичне прокручування" Comment="Toggle Auto Scrolling" />
+    <Text Key="ToggleTwoPages" Text="Перемкнути двосторінковий режим" Comment="Toggle Two Pages" />
+    <Text Key="Original" Text="Вихідний розмір" Comment="Original Size" />
+    <Text Key="MovePartDown10" Text="Зсунути частину на 10% униз" Comment="Move Part 10% down"/>
+    <Text Key="MovePartUp10" Text="Зсунути частину на 10% угору" Comment="Move Part 10% up"/>
+    <Text Key="ToggleManga" Text="Перемкнути режим манґи для коміксу" Comment="Toggle Manga for Book"/>
+    <Text Key="DoublePageAutoScroll" Text="Автоматичне прокручування розворотів" Comment="Double Page Auto Scroll"/>
+    <Text Key="ToggleMenu" Text="Перемкнути спрощений інтерфейс" Comment="Toggle Menu"/>
+    <Text Key="MoveToPrevBookmark" Text="Попередня закладка" Comment="Previous Bookmark"/>
+    <Text Key="MoveToNextBookmark" Text="Наступна закладка" Comment="Next Bookmark"/>
+    <Text Key="MoveToPrevPageSingle" Text="На одну сторінку назад" Comment="Single Page Back"/>
+    <Text Key="MoveToNextPageSingle" Text="На одну сторінку вперед" Comment="Single Page Forward"/>
+    <Text Key="AutoRotate" Text="Автоматично повертати розвороти" Comment="Autorotate Double Pages"/>
+    <Text Key="PageRotateC" Text="Повернути сторінку праворуч" Comment="RotatePageRight"/>
+    <Text Key="PageRotateCC" Text="Повернути сторінку ліворуч" Comment="RotatePageLeft"/>
+    <Text Key="ToggleRealisticPages" Text="Перемкнути реалістичний вигляд сторінок" Comment="Toggle Realistic Display"/>
+    <Text Key="Edit" Text="Редагування" Comment="Edit"/>
+    <Text Key="SinglePage" Text="Одна сторінка" Comment="Single Page"/>
+    <Text Key="TwoPages" Text="Дві сторінки" Comment="Two Pages"/>
+    <Text Key="TwoPagesAdaptive" Text="Дві сторінки (адаптивно)" Comment="Two Pages (adaptive)"/>
+    <Text Key="RightToLeft" Text="Справа наліво" Comment="Right to Left"/>
+    <Text Key="ZoomAndRotate" Text="Масштабування та поворот" Comment="Zoom and Rotate"/>
+    <Text Key="ToggleNavigationOverlay" Text="Перемкнути навігаційну панель поверх зображення" Comment="Toggle Navigation Overlay"/>
+    <Text Key="ToggleZoom" Text="Перемкнути масштабування" Comment="Toggle Zoom"/>
+  </Texts>
+</TR>

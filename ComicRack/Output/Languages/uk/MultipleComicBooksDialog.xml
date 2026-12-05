@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="MultipleComicBooksDialog" CultureName="uk">
+  <Texts>
+    <Text Key="MultipleComicBooksDialog" Text="Відомості про комікси ({0})" Comment="Multiple Book Information ({0})" />
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="labelCount" Text="з:" Comment="of:" />
+    <Text Key="labelAlternateCount" Text="з:" Comment="of:" />
+    <Text Key="labelAlternateNumber" Text="Номер:" Comment="Number:" />
+    <Text Key="labelAlternateSeries" Text="Альтернативна серія:" Comment="Alternate Series or Storyline Title:" />
+    <Text Key="labelColorist" Text="Колорист:" Comment="Colorist:" />
+    <Text Key="labelCoverArtist" Text="Художник обкладинки:" Comment="Cover Artist:" />
+    <Text Key="labelEditor" Text="Редактор:" Comment="Editor:" />
+    <Text Key="labelGenre" Text="Жанр:" Comment="Genre:" />
+    <Text Key="labelImprint" Text="Імпринт:" Comment="Imprint:" />
+    <Text Key="labelInker" Text="Контурист:" Comment="Inker:" />
+    <Text Key="labelLanguage" Text="Мова:" Comment="Language:" />
+    <Text Key="labelLetterer" Text="Літерувальник:" Comment="Letterer:" />
+    <Text Key="labelManga" Text="Манґа:" Comment="Manga:" />
+    <Text Key="labelMonth" Text="Місяць:" Comment="Month:" />
+    <Text Key="labelDay" Text="День:" Comment="Day:" />
+    <Text Key="labelNumber" Text="Номер:" Comment="Number:" />
+    <Text Key="labelPenciller" Text="Художник:" Comment="Penciller:" />
+    <Text Key="labelPublisher" Text="Видавництво:" Comment="Publisher:" />
+    <Text Key="labelRating" Text="Моя оцінка:" Comment="My Rating:" />
+    <Text Key="labelCommunityRating" Text="Оцінка спільноти:" Comment="Community Rating:" />
+    <Text Key="labelSeries" Text="Серія:" Comment="Series:" />
+    <Text Key="labelSummary" Text="Короткий зміст:" Comment="Summary:" />
+    <Text Key="labelNotes" Text="Нотатки:" Comment="Notes:" />
+    <Text Key="labelTags" Text="Мітки:" Comment="Tags:" />
+    <Text Key="labelTitle" Text="Назва:" Comment="Title:" />
+    <Text Key="labelVolume" Text="Том:" Comment="Volume:" />
+    <Text Key="labelWriter" Text="Сценарист:" Comment="Writer:" />
+    <Text Key="labelYear" Text="Рік:" Comment="Year:" />
+    <Text Key="labelBlackAndWhite" Text="Чорно-білий:" Comment="Black and White:" />
+    <Text Key="labelFormat" Text="Формат:" Comment="Format:" />
+    <Text Key="labelAgeRating" Text="Віковий рейтинг:" Comment="Age Rating:" />
+    <Text Key="labelEnableProposed" Text="Запропоновані значення:" Comment="Enable Proposed:"/>
+    <Text Key="labelCharacters" Text="Персонажі:" Comment="Characters:"/>
+    <Text Key="labelTeams" Text="Команди:" Comment="Teams:"/>
+    <Text Key="labelLocations" Text="Місця подій:" Comment="Locations:"/>
+    <Text Key="labelFormat" Text="Формат:" Comment="Format:"/>
+    <Text Key="labelWeb" Text="Вебпосилання:" Comment="Web:"/>
+    <Text Key="labelBookStore" Text="Магазин:" Comment="Store:"/>
+    <Text Key="labelBookOwner" Text="Власник:" Comment="Owner:"/>
+    <Text Key="labelBookLocation" Text="Місце зберігання:" Comment="Location:"/>
+    <Text Key="labelBookAge" Text="Вік:" Comment="Age:"/>
+    <Text Key="labelBookCondition" Text="Стан примірника:" Comment="Condition:"/>
+    <Text Key="labelBookCollectionStatus" Text="Статус у колекції:" Comment="Collection Status:"/>
+    <Text Key="labelBookNotes" Text="Нотатки:" Comment="Notes:"/>
+    <Text Key="labelBookPrice" Text="Ціна:" Comment="Price:"/>
+    <Text Key="grpMain" Text="Основні відомості" Comment="Main" />
+    <Text Key="grpPlotNotes" Text="Сюжет і нотатки" Comment="Plot &amp; Notes" />
+    <Text Key="grpArtists" Text="Автори й учасники" Comment="Artists / People Involved" />
+    <Text Key="grpCatalog" Text="Колекція" Comment="Catalog" />
+    <Text Key="labelISBN" Text="ISBN:" Comment="ISBN:"/>
+    <Text Key="labelPagesAsTextSimple" Text="Сторінки:" Comment="Pages:"/>
+    <Text Key="labelOpenedTime" Text="Відкрито / прочитано:" Comment="Opened/Read:"/>
+    <Text Key="labelReleasedTime" Text="Випущено:" Comment="Veröffentlicht:"/>
+    <Text Key="labelAddedTime" Text="Додано / придбано:" Comment="Added/Purchased:"/>
+    <Text Key="labelSeriesComplete" Text="Повна серія:" Comment="Series complete:"/>
+    <Text Key="labelScanInformation" Text="Відомості про сканування:" Comment="Scan Information:"/>
+    <Text Key="labelStoryArc" Text="Сюжетна арка:" Comment="Story Arc:"/>
+    <Text Key="labelSeriesGroup" Text="Група серій:" Comment="Series Group:"/>
+    <Text Key="labelMainCharacterOrTeam" Text="Головний персонаж / команда:" Comment="Main Character/Team:"/>
+    <Text Key="labelReview" Text="Рецензія:" Comment="Review:"/>
+    <Text Key="grpCustom" Text="Власні поля" Comment="Custom"/>
+  </Texts>
+</TR>

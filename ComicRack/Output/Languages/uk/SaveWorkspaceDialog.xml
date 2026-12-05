@@ -1,0 +1,14 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="SaveWorkspaceDialog" CultureName="uk">
+  <Texts>
+    <Text Key="SaveWorkspaceDialog" Text="Зберегти робочий простір" Comment="Save Workspace"/>
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="txtName" Text="Назва:" Comment="Name:" />
+    <Text Key="labelSettings" Text="Цей робочий простір містить такі налаштування:" Comment="This workspace includes settings for:" />
+    <Text Key="chkWindowLayouts" Text="Макети вікон" Comment="Window Layouts"/>
+    <Text Key="chkListLayouts" Text="Макети списків" Comment="List Layouts"/>
+    <Text Key="chkComicDisplayLayout" Text="Макет відображення коміксу" Comment="Book Display Layout"/>
+    <Text Key="chkComicDisplaySettings" Text="Налаштування відображення коміксу" Comment="Book Display Settings"/>
+  </Texts>
+</TR>

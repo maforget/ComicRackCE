@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="ComicTextElements" CultureName="uk">
+  <Texts>
+    <Text Key="Caption" Text="Підпис" Comment="Caption"/>
+    <Text Key="CaptionWithoutTitle" Text="Підпис без назви" Comment="Caption without Title" />
+    <Text Key="AlternateCaption" Text="Альтернативний підпис" Comment="Alternate Caption"/>
+    <Text Key="Title" Text="Назва" Comment="Title"/>
+    <Text Key="ArtistInfo" Text="Художники" Comment="Artists"/>
+    <Text Key="Summary" Text="Короткий зміст" Comment="Summary"/>
+    <Text Key="FileSize" Text="Розмір файлу" Comment="File Size"/>
+    <Text Key="Opened" Text="Відкрито" Comment="Opened"/>
+    <Text Key="FileName" Text="Назва файлу" Comment="File Name"/>
+    <Text Key="FileFormat" Text="Формат файлу" Comment="File Format"/>
+    <Text Key="Added" Text="Додано" Comment="Added"/>
+    <Text Key="Released" Text="Випущено" Comment="Released"/>
+    <Text Key="PublisherAndImprint" Text="Видавництво та імпринт" Comment="Publischer and Imprint"/>
+    <Text Key="AgeRating" Text="Віковий рейтинг" Comment="Age Rating"/>
+    <Text Key="Genre" Text="Жанр" Comment="Genre"/>
+    <Text Key="CharactersAndTeams" Text="Персонажі та команди" Comment="Characters and Teams"/>
+    <Text Key="Locations" Text="Місця подій" Comment="Locations"/>
+    <Text Key="Notes" Text="Нотатки" Comment="Notes"/>
+    <Text Key="PurchaseInformation" Text="Відомості про придбання" Comment="Purchase Information"/>
+    <Text Key="StorageInfoformation" Text="Відомості про зберігання" Comment="Storage Information"/>
+    <Text Key="CollectionStatus" Text="Статус у колекції" Comment="Collection Status"/>
+  </Texts>
+</TR>

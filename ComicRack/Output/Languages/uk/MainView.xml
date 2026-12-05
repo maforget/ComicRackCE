@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="MainView" CultureName="uk">
+  <Texts>
+    <Text Key="tsbAlignBottom" Text="Закріпити внизу" Comment="Dock Bottom" />
+    <Text Key="tsbAlignFill" Text="Заповнити область" Comment="Fill" />
+    <Text Key="tsbAlignLeft" Text="Закріпити ліворуч" Comment="Dock Left" />
+    <Text Key="tsbAlignRight" Text="Закріпити праворуч" Comment="Dock Right" />
+    <Text Key="tsbClose" Text="Закрити" Comment="Close" />
+    <Text Key="tsbFolders" Text="Теки" Comment="Folders" />
+    <Text Key="tsbFolders.Tooltip" Text="Перегляд тек" Comment="Browse your Folders" />
+    <Text Key="tsbLibrary" Text="Бібліотека" Comment="Library" />
+    <Text Key="tsbLibrary.Tooltip" Text="Бібліотека з усіма коміксами" Comment="Library with all Books" />
+    <Text Key="tsbPages" Text="Сторінки" Comment="Pages" />
+    <Text Key="tsbPages.Tooltip" Text="Сторінки відкритого коміксу" Comment="Pages of the current Book" />
+    <Text Key="tsbShowMenu" Text="Показати меню" Comment="Show Menu" />
+    <Text Key="tsbInfoPanelLeft" Text="Панель відомостей праворуч" Comment="Info Panel Right"/>
+    <Text Key="tsbAlignment" Text="Режим закріплення" Comment="Docking Mode"/>
+  </Texts>
+</TR>

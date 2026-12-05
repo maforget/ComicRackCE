@@ -1,0 +1,71 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="ExportComicsDialog" CultureName="uk">
+  <Texts>
+    <Text Key="ExportComicsDialog" Text="Експорт коміксів" Comment="Export Books"/>
+    <Text Key="grpExportLocation" Text="Місце експорту" Comment="Export Location"/>
+    <Text Key="grpFileFormat" Text="Формат файлу" Comment="File Format"/>
+    <Text Key="grpPageFormat" Text="Формат сторінок" Comment="Page Format"/>
+    <Text Key="grpFileNaming" Text="Назви файлів" Comment="File Naming"/>
+    <Text Key="grpImageProcessing" Text="Обробка зображень" Comment="Image Processing"/>
+    <Text Key="btSavePreset" Text="Зберегти..." Comment="Save Preset..."/>
+    <Text Key="btRemovePreset" Text="Вилучити" Comment="Remove"/>
+    <Text Key="labelExportTo" Text="Експортувати до:" Comment="Export to:"/>
+    <Text Key="cbExport.Item0" Text="Вибрати теку" Comment="Select a Folder"/>
+    <Text Key="cbExport.Item1" Text="Тека вихідного коміксу" Comment="Same Folder as the original Book"/>
+    <Text Key="cbExport.Item2" Text="Тека вихідного коміксу із заміною в бібліотеці" Comment="Same Folder and replace in Library"/>
+    <Text Key="cbExport.Item3" Text="Запитувати перед експортом" Comment="Ask before Export"/>
+    <Text Key="labelDoublePages" Text="Розвороти:" Comment="Double Pages:"/>
+    <Text Key="cbDoublePages.Item0" Text="Залишити" Comment="Keep"/>
+    <Text Key="cbDoublePages.Item1" Text="Розділити" Comment="Split"/>
+    <Text Key="cbDoublePages.Item2" Text="Повернути на 90°" Comment="Roatete 90°"/>
+    <Text Key="cbDoublePages.Item3" Text="Підігнати ширину" Comment="Adapt Width"/>
+    <Text Key="labelFolder" Text="Тека:" Comment="Folder:"/>
+    <Text Key="btChooseFolder" Text="Вибрати..." Comment="Choose..."/>
+    <Text Key="chkDeleteOriginal" Text="Видалити вихідний комікс після успішного експорту" Comment="Delete original Book after successful Export"/>
+    <Text Key="chkAddNewToLibrary" Text="Додати створений комікс до бібліотеки" Comment="Add newly created Book to Library"/>
+    <Text Key="labelComicFormat" Text="Формат:" Comment="Format:"/>
+    <Text Key="cbComicFormat.Item0" Text="Як у вихідному файлі" Comment="Same as Original"/>
+    <Text Key="labelCompression" Text="Стиснення" Comment="Compression"/>
+    <Text Key="cbCompression.Item0" Text="Без стиснення" Comment="None"/>
+    <Text Key="cbCompression.Item1" Text="Середнє" Comment="Medium"/>
+    <Text Key="cbCompression.Item2" Text="Сильне" Comment="Strong"/>
+    <Text Key="chkEmbedComicInfo" Text="Вбудувати відомості про комікс" Comment="Embed Book Info"/>
+    <Text Key="labelRemovePageFilter" Text="Вилучити сторінки:" Comment="Remove Pages:"/>
+    <Text Key="labelIncludePages" Text="Включити сторінки:" Comment="Include Pages:"/>
+    <Text Key="labelPageFormat" Text="Формат" Comment="Format:"/>
+    <Text Key="cbPageFormat.Item0" Text="Без змін" Comment="Preserve Original"/>
+    <Text Key="labelPageQuality" Text="Якість:" Comment="Quality:"/>
+    <Text Key="labelPageResize" Text="Розмір:" Comment="Resize:"/>
+    <Text Key="cbPageResize.Item0" Text="Без змін" Comment="Preserve Original"/>
+    <Text Key="cbPageResize.Item1" Text="Вписати за шириною й висотою" Comment="Best fit Width &amp; Height"/>
+    <Text Key="cbPageResize.Item2" Text="Задати ширину" Comment="Set Width"/>
+    <Text Key="cbPageResize.Item3" Text="Задати висоту" Comment="Set Height"/>
+    <Text Key="labelX" Text="x" Comment="x"/>
+    <Text Key="chkDontEnlarge" Text="Не збільшувати" Comment="Don't enlarge"/>
+    <Text Key="SelectExportFolder" Text="Виберіть теку для експорту" Comment="Please select the Export Folder"/>
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="labelNamingTemplate" Text="Шаблон:" Comment="Template:"/>
+    <Text Key="labelCustomNaming" Text="Власна назва:" Comment="Custom:"/>
+    <Text Key="labelCustomStartIndex" Text="Початок:" Comment="Start:"/>
+    <Text Key="cbNamingTemplate.Item0" Text="Назва файлу" Comment="Filename"/>
+    <Text Key="cbNamingTemplate.Item1" Text="Підпис коміксу" Comment="Book Caption"/>
+    <Text Key="cbNamingTemplate.Item2" Text="Власна назва" Comment="Custom"/>
+    <Text Key="chkOverwrite" Text="Перезаписувати наявні файли" Comment="Overwrite existing Files"/>
+    <Text Key="chkCombine" Text="Об’єднати вибрані файли" Comment="Combine selected Files"/>
+    <Text Key="ComicRackExportPresets" Text="ComicRack" Comment="ComicRack Presets"/>
+    <Text Key="UserExportPresets" Text="Власні" Comment="User Presets"/>
+    <Text Key="labelSharpening" Text="Різкість" Comment="Sharpening"/>
+    <Text Key="chkAutoContrast" Text="Автоматичне підвищення контрастності" Comment="Automatic Contrast Enhancement"/>
+    <Text Key="labelSaturation" Text="Насиченість" Comment="Saturation" />
+    <Text Key="labelBrightness" Text="Яскравість" Comment="Brightness" />
+    <Text Key="labelContrast" Text="Контрастність" Comment="Contrast" />
+    <Text Key="labelGamma" Text="Гамма" Comment="Gamma" />
+    <Text Key="labelImagProcessingSource" Text="Джерело:" Comment="Source:"/>
+    <Text Key="labelImageProcessingCustom" Text="Власні:" Comment="Custom:"/>
+    <Text Key="cbImageProcessingSource.Item0" Text="Власні налаштування" Comment="Custom Settings"/>
+    <Text Key="cbImageProcessingSource.Item1" Text="Налаштування коміксу" Comment="Book settings are applied"/>
+    <Text Key="chkIgnoreErrorPages" Text="Пропускати сторінки з помилками й продовжувати експорт" Comment="Ignore Pages with errors and continue export"/>
+    <Text Key="chkKeepOriginalNames" Text="Зберігати вихідні назви сторінок" Comment="Keep original page names"/>
+  </Texts>
+</TR>

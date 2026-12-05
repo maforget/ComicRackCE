@@ -1,0 +1,9 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="TwitterPinDialog" CultureName="uk">
+  <Texts>
+    <Text Key="TwitterPinDialog" Text="Авторизація у Twitter" Comment="Twitter Authorization" />
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="labelCaption" Text="Введіть PIN-код Twitter:" Comment="Please enter the Twitter PIN:"/>
+  </Texts>
+</TR>

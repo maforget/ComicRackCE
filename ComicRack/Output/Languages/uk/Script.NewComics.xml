@@ -1,0 +1,14 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="Script.NewComics" CultureName="uk">
+  <Texts>
+    <Text Key="Name" Text="Нова серія коміксів без файлів..." Comment="New fileless Book Series..." />
+    <Text Key="Description" Text="Додає нову серію коміксів" Comment="Adds a new Series of Books"/>
+    <Text Key="Caption" Text="Нова серія коміксів без файлів" Comment="New fileless Book Series" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="labelSeries" Text="Серія:" Comment="Series:"/>
+    <Text Key="labelFromNumber" Text="Номер:" Comment="Number:"/>
+    <Text Key="labelToNumber" Text="до" Comment="to"/>
+    <Text Key="labelVolume" Text="Том:" Comment="Volume:"/>
+  </Texts>
+</TR>

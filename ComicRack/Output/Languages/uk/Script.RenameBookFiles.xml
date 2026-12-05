@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="Script.RenameBookFiles" CultureName="uk">
+  <Texts>
+    <Text Key="Name" Text="Перейменувати файли за шаблоном 'Серія Том #Номер (із Кількості) (Рік)'" Comment="Rename Files to 'Series Volume #Number (of Count) (Year)'" />
+    <Text Key="Description" Text="Сценарій для перейменування файлів коміксів на основі метаданих" Comment="Script to rename the selected Books based on the meta data"/>
+  </Texts>
+</TR>

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="DevicesEditDialog" CultureName="uk">
+  <Texts>
+    <Text Key="DevicesEditDialog" Text="Пристрої" Comment="Devices" />
+    <Text Key="btPairDevice" Text="Сполучити пристрій..." Comment="Pair Device..." />
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="btSelectAll" Text="Вибрати всі" Comment="Select All"/>
+    <Text Key="btSelectNone" Text="Скасувати вибір" Comment="Select None"/>
+    <Text Key="btSelectList" Text="Вибрати список" Comment="Select List"/>
+    <Text Key="btDeselectList" Text="Скасувати вибір списку" Comment="Deselect List"/>
+    <Text Key="chkOptimizeSize" Text="Оптимізувати розмір" Comment="Optimize Size"/>
+    <Text Key="chkOnlyUnread" Text="Лише непрочитані" Comment="Only Unread"/>
+    <Text Key="chkOnlyChecked" Text="Лише позначені" Comment="Only Checked"/>
+    <Text Key="labelHint" Text="Під’єднайте пристрій до комп’ютера та натисніть «Сполучити пристрій...»." Comment="Connect your Device with your Computer and press 'Pair Device...'"/>
+    <Text Key="cbLimitType.Item0" Text="Комікси" Comment="Books"/>
+    <Text Key="cbLimitType.Item1" Text="МБ" Comment="MB"/>
+    <Text Key="cbLimitType.Item2" Text="ГБ" Comment="GB"/>
+    <Text Key="chkLimit" Text="Обмежити до" Comment="Limit to"/>
+    <Text Key="chkSortBy" Text="Сортування:" Comment="Sort by"/>
+    <Text Key="labelLimitSort" Text ="сортування:" Comment="sorted by"/>
+    <Text Key="cbLimitSort.Item0" Text="Випадково" Comment="Random"/>
+    <Text Key="cbLimitSort.Item1" Text="Серія" Comment="Series"/>
+    <Text Key="cbLimitSort.Item2" Text="Альтернативна серія" Comment="Alternate Series"/>
+    <Text Key="cbLimitSort.Item3" Text="Опубліковано" Comment="Published"/>
+    <Text Key="cbLimitSort.Item4" Text="Додано" Comment="Added"/>
+    <Text Key="cbLimitSort.Item5" Text="Сюжетна арка" Comment="Story Arc"/>
+    <Text Key="chkKeepLastRead" Text="Залишати останні прочитані" Comment="But keep last read"/>
+    <Text Key="chkOnlyShowSelected" Text="Показувати лише вибрані" Comment="Only show selected"/>
+    <Text Key="btDevice" Text="Пристрій" Comment="Device"/>
+    <Text Key="miDeviceCopy" Text="Копіювати" Comment="Copy"/>
+    <Text Key="miDevicePaste" Text="Вставити" Comment="Paste"/>
+    <Text Key="miDeviceCopyToAll" Text="Копіювати для всіх" Comment="Copy To All"/>
+    <Text Key="miDeviceRename" Text="Перейменувати..." Comment="Rename..."/>
+    <Text Key="miDeviceUnpair" Text="Скасувати сполучення" Comment="Unpair Device"/>
+  </Texts>
+</TR>

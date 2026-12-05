@@ -1,0 +1,156 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="PreferencesDialog" CultureName="uk">
+  <Texts>
+    <Text Key="btAddFolder" Text="&amp;Додати..." Comment="&amp;Add..." />
+    <Text Key="btAddLibraryFolder" Text="Додати теку..." Comment="Add Folder..." />
+    <Text Key="btApply" Text="&amp;Застосувати" Comment="&amp;Apply" />
+    <Text Key="btCancel" Text="&amp;Скасувати" Comment="&amp;Cancel" />
+    <Text Key="btChangeFolder" Text="З&amp;мінити..." Comment="&amp;Change..." />
+    <Text Key="btClearPageCache" Text="Очистити" Comment="Clear" />
+    <Text Key="btClearInternetCache" Text="Очистити" Comment="Clear" />
+    <Text Key="btClearThumbnailCache" Text="Очистити" Comment="Clear" />
+    <Text Key="btOK" Text="&amp;Гаразд" Comment="&amp;OK" />
+    <Text Key="btRemoveFolder" Text="&amp;Вилучити" Comment="&amp;Remove" />
+    <Text Key="btOpenFolder" Text="Відкрити" Comment="Open"/>
+    <Text Key="btResetColor" Text="С&amp;кинути" Comment="&amp;Reset" />
+    <Text Key="btResetMessages" Text="Скинути" Comment="Reset" />
+    <Text Key="btResetTwitter" Text="Скинути" Comment="Reset" />
+    <Text Key="btRestoreDefault" Text="Відновити типові" Comment="Restore &amp;Defaults" />
+    <Text Key="btScan" Text="Сканувати" Comment="Scan" />
+    <Text Key="chkHighQualityDisplay" Text="Висока &amp;якість" Comment="&amp;High Quality" />
+    <Text Key="chkAnamorphicScaling" Text="Анаморфне масштабування" Comment="Anamorphic Scaling" />
+    <Text Key="chkAutoContrast" Text="Автоматичне підвищення контрастності" Comment="Automatic &amp;Contrast Enhancement" />
+    <Text Key="chkAutoRemoveMissing" Text="Вилучати з бібліотеки відсутні файли під час сканування" Comment="Automatically remove missing files from Library during Scan" />
+    <Text Key="chkEnablePageCache" Text="С&amp;торінки [МБ]" Comment="&amp;Pages [MB]" />
+    <Text Key="chkEnableInternetCache" Text="&amp;Інтернет [МБ]" Comment="&amp;Internet [MB]" />
+    <Text Key="chkDisableScripting" Text="Вимкнути всі сценарії" Comment="Disable all Scripts" />
+    <Text Key="chkEnableThumbnailCache" Text="Мініат&amp;юри [МБ]" Comment="&amp;Thumbnails [MB]" />
+    <Text Key="chkLookForShared" Text="Шукати локальні спільні бібліотеки" Comment="Look for local Book Shares" />
+    <Text Key="chkAutoConnectShares" Text="Підключатися автоматично" Comment="Connect automatically"/>
+    <Text Key="chkOverwriteAssociations" Text="Перезаписувати наявні асоціації файлів" Comment="Overwrite existing associations instead of 'Open With ...'" />
+    <Text Key="chkRequirePassword" Text="Вимагати пароль:" Comment="Require Password:" />
+    <Text Key="chkClientsCanEdit" Text="Дозволити клієнтам редагувати комікси" Comment="Clients can edit Books"/>
+    <Text Key="chkClientsCanExport" Text="Дозволити клієнтам експортувати комікси" Comment="Clients can export Books"/>
+    <Text Key="chkUpdateComicFiles" Text="Дозволити запис відомостей про комікси у файли" Comment="Allow writing of Book info into files" />
+    <Text Key="chkAutoUpdateComicFiles" Text="Автоматично оновлювати файли коміксів" Comment="Book files are updated automatically" />
+    <Text Key="colOptions" Text="Параметри" Comment="Options" />
+    <Text Key="groupComicFolders" Text="Теки коміксів" Comment="Book Folders" />
+    <Text Key="groupMemory" Text="Кеші та використання пам’яті" Comment="Caches &amp; Memory Usage" />
+    <Text Key="groupMessagesAndSocial" Text="Повідомлення та соціальні функції" Comment="Messages and Social" />
+    <Text Key="groupOtherComics" Text="Комікси" Comment="Books" />
+    <Text Key="groupOverlays" Text="Накладки" Comment="Overlays" />
+    <Text Key="grpIntegration" Text="Інтеграція з Провідником" Comment="Explorer Integration" />
+    <Text Key="labelCheckedFormats" Text="Позначені формати буде пов’язано з ComicRack." Comment="Checked formats will be associated with ComicRack" />
+    <Text Key="labelExcludeCover" Text="Назви зображень, які ніколи не слід використовувати як мініатюри обкладинки (через крапку з комою):" Comment="Semicolon separated list of image names never to be used as cover thumbnails:" />
+    <Text Key="labelLanguage" Text="Виберіть мову інтерфейсу ComicRack (для застосування змін потрібно перезапустити програму):" Comment="Select the User Interface language for ComicRack (ComicRack must be restarted for any change to take effect):" />
+    <Text Key="labelOverlaySize" Text="Розмір:" Comment="Size:" />
+    <Text Key="labelReshowHidden" Text="Щоб знову показувати приховані повідомлення, натисніть" Comment="To reshow hidden messages press" />
+    <Text Key="labelResetTwitter" Text="Щоб скинути авторизацію Twitter, натисніть" Comment="To reset the Twitter authorization, press" />
+    <Text Key="labelScriptPaths" Text="Шляхи до бібліотек сценаріїв (наприклад, Python), розділені крапкою з комою:" Comment="Semicolon separated list of library paths for scripts (e.g. python libraries):" />
+    <Text Key="labelSharedName" Text="Назва спільної бібліотеки:" Comment="Shared Name:" />
+    <Text Key="labelWatchedFolders" Text="Під час роботи програми відстежуються зміни в позначених теках (нові комікси тощо)." Comment="Checked folders will be watched for changes (rename, move) while the program is running." />
+    <Text Key="PreferencesDialog" Text="Налаштування" Comment="Preferences" />
+    <Text Key="Scan" Text="Сканувати" Comment="Scan" />
+    <Text Key="Scanning" Text="Сканування «{0}» ..." Comment="Scanning '{0}' ..." />
+    <Text Key="SelectComicFolder" Text="Виберіть теку з коміксами" Comment="Please select a folder containing Books" />
+    <Text Key="SelectScriptFolder" Text="Виберіть теку бібліотеки сценаріїв" Comment="Please select a script library folder" />
+    <Text Key="Stop" Text="Зупинити" Comment="Stop" />
+    <Text Key="labelMemPageCount" Text="Сторінки [кількість]" Comment="Pages [count]"/>
+    <Text Key="labelMemThumbSize" Text="Мініатюри [МБ]" Comment="Thumbnails [MB]"/>
+    <Text Key="chkMemPageOptimized" Text="Оптимізувати" Comment="optimized"/>
+    <Text Key="chkMemThumbOptimized" Text="Оптимізувати" Comment="optimized"/>
+    <Text Key="grpDatabaseBackup" Text="Резервне копіювання бази даних" Comment="Database Backup"/>
+    <Text Key="btBackupDatabase" Text="Створити резервну копію..." Comment="Backup Database..."/>
+    <Text Key="btRestoreDatabase" Text="Відновити..." Comment="Restore Database..."/>
+    <Text Key="btTranslate" Text="Допомогти з локалізацією ComicRack..." Comment="Help localizing ComicRack..."/>
+    <Text Key="labelSaturation" Text="Корекція насиченості:" Comment="Saturation Adjustment:" />
+    <Text Key="labelBrightness" Text="Корекція яскравості:" Comment="Brightness Adjustment:" />
+    <Text Key="labelContrast" Text="Корекція контрастності:" Comment="Contrast Adjustment:" />
+    <Text Key="labelGamma" Text="Гамма-корекція:" Comment="Gamma Adjustment:" />
+    <Text Key="labelSharpening" Text="Різкість:" Comment="Sharpening:" />
+    <Text Key="grpDisplay" Text="Відображення" Comment="Display"/>
+    <Text Key="chkEnableHardware" Text="Увімкнути апаратне прискорення" Comment="Enable Hardware Acceleration"/>
+    <Text Key="chkEnablePageTransition" Text="Увімкнути переходи між сторінками" Comment="Enable Page Transitions"/>
+    <Text Key="chkEnableDisplayChangeAnimation" Text="Анімувати зміни відображення сторінок" Comment="Enable Animation of Page Display changes"/>
+    <Text Key="chkEnableHardwareFiltering" Text="Увімкнути апаратні фільтри" Comment="Enable Hardware Filters"/>
+    <Text Key="chkEnableSoftwareFiltering" Text="Увімкнути програмні фільтри" Comment="Enable Software Filters"/>
+    <Text Key="chkEnableInertialMouseScrolling" Text="Увімкнути інерційне прокручування мишею" Comment="Enable Inertial Mouse scrolling"/>
+    <Text Key="groupHardwareAcceleration" Text="Апаратне прискорення" Comment="Hardware Acceleration"/>
+    <Text Key="chkSmoothAutoScrolling" Text="Плавне автоматичне прокручування" Comment="Smooth Auto Scrolling"/>
+    <Text Key="lblFast" Text="швидко" Comment="fast"/>
+    <Text Key="lblSlow" Text="повільно" Comment="slow"/>
+    <Text Key="grpKeyboard" Text="Клавіатура" Comment="Keyboard"/>
+    <Text Key="grpMouse" Text="Миша та прокручування" Comment="Mouse &amp; Scrolling"/>
+    <Text Key="lblMouseWheel" Text="Прокручування коліщатком миші:" Comment="Mouse Wheel scrolling:"/>
+    <Text Key="grpSharing" Text="Спільний доступ" Comment="Sharing"/>
+    <Text Key="grpScanning" Text="Сканування" Comment="Scanning"/>
+    <Text Key="grpLanguages" Text="Мови" Comment="Languages"/>
+    <Text Key="grpScripts" Text="Доступні сценарії" Comment="Available Scripts"/>
+    <Text Key="grpPackages" Text="Пакети сценаріїв" Comment="Script Packages"/>
+    <Text Key="grpScriptSettings" Text="Налаштування сценаріїв" Comment="Script Settings"/>
+    <Text Key="tabOverlaysAndEffects" Text="Накладки та ефекти" Comment="Overlays &amp;&amp; Effects"/>
+    <Text Key="tabReader" Text="Читання" Comment="Reader"/>
+    <Text Key="tabLibraries" Text="Бібліотеки" Comment="Libraries"/>
+    <Text Key="tabBehavior" Text="Поведінка" Comment="Behavior"/>
+    <Text Key="tabAdvanced" Text="Додатково" Comment="Advanced"/>
+    <Text Key="tabScripts" Text="Сценарії" Comment="Scripts"/>
+    <Text Key="colName" Text="Назва" Comment="Name"/>
+    <Text Key="colPackage" Text="Пакет" Comment="Package"/>
+    <Text Key="btInstallPackage" Text="Встановити..." Comment="Install..."/>
+    <Text Key="btRemovePackage" Text="Вилучити" Comment="Remove"/>
+    <Text Key="colPackage" Text="Пакет" Comment="Package"/>
+    <Text Key="colAuthor" Text="Автор" Comment="Author"/>
+    <Text Key="colDescription" Text="Опис" Comment="Description"/>
+    <Text Key="packageGroupInstalled" Text="Встановлено" Comment="Installed"/>
+    <Text Key="packageGroupInstall" Text="Буде встановлено (потрібен перезапуск)" Comment="To be installed (needs restart)"/>
+    <Text Key="packageGroupRemove" Text="Буде вилучено (потрібен перезапуск)" Comment="To be removed (needs restart)"/>
+    <Text Key="btAssociateExtensions" Text="Змінити..." Comment="Change..."/>
+    <Text Key="grpServerSettings" Text="Налаштування сервера" Comment="Server Settings"/>
+    <Text Key="labelShareDescription" Text="Опис:" Comment="Description:"/>
+    <Text Key="chkPrivate" Text="Приватна" Comment="Private"/>
+    <Text Key="chkShareInternet" Text="Надавати доступ через інтернет" Comment="Share on the Internet"/>
+    <Text Key="btAddShare" Text="Додати спільну бібліотеку" Comment="Add Share"/>
+    <Text Key="btRemoveShare" Text="Вилучити" Comment="Remove"/>
+    <Text Key="labelPublicServerAddress" Text="Зовнішня адреса сервера, якщо ComicRack не зміг визначити її правильно:" Comment="External address of your server if ComicRack should not guess it correctly:"/>
+    <Text Key="labelPrivateListPassword" Text="Пароль для захисту записів ваших приватних спільних бібліотек у списку в інтернеті:" Comment="Password used to protect your private Internet Share list entries:"/>
+    <Text Key="chkDontAddRemovedFiles" Text="Не додавати повторно файли, вручну вилучені з бібліотеки" Comment="Files manually removed from the Library will not be added again"/>
+    <Text Key="btConfigScript" Text="Налаштувати..." Comment="Config..."/>
+    <Text Key="labelPageQuality" Text="Якість сторінок:" Comment="Page Quality:"/>
+    <Text Key="labelThumbQuality" Text="Якість мініатюр:" Comment="Thumb Quality:"/>
+    <Text Key="btExportKeyboard" Text="Експортувати..." Comment="Export..."/>
+    <Text Key="btImportKeyboard" Text="Імпортувати..." Comment="Import..."/>
+    <Text Key="miDefaultKeyboardLayout" Text="За замовчуванням" Comment="Default"/>
+    <Text Key="cbShare.Item0" Text="Не надавати доступ" Comment="Share None"/>
+    <Text Key="cbShare.Item1" Text="Надавати доступ до всього" Comment="Share All"/>
+    <Text Key="cbShare.Item2" Text="Надавати доступ до вибраного" Comment="Share Selected"/>
+    <Text Key="grpShareSettings" Text="Налаштування" Comment="Settings"/>
+    <Text Key="chkShowNavigationOverlay" Text="Автоматично показувати навігаційну панель" Comment="Show Navigation automatically"/>
+    <Text Key="chkShowCurrentPageOverlay" Text="Показувати поточну сторінку" Comment="Show current Page"/>
+    <Text Key="chkShowVisiblePartOverlay" Text="Показувати видиму частину сторінки" Comment="Show visible Page Part"/>
+    <Text Key="chkShowPageNames" Text="Також показувати назву поточної сторінки" Comment="Current Page also displays Page Name"/>
+    <Text Key="chkShowStatusOverlay" Text="Показувати повідомлення та стан" Comment="Show Messages and Status"/>
+    <Text Key="labelPageOverlay" Text="Сторінка" Comment="Page"/>
+    <Text Key="labelVisiblePartOverlay" Text="Видима частина" Comment="Visible Part"/>
+    <Text Key="labelStatusOverlay" Text="Повідомлення та стан" Comment="Messages and Status"/>
+    <Text Key="labelNavigationOverlay" Text="Навігація" Comment="Navigation"/>
+    <Text Key="labelNavigationOverlayPosition" Text="Навігація:" Comment="Navigation:"/>
+    <Text Key="cbNavigationOverlayPosition.Item0" Text="Унизу" Comment="at Bottom"/>
+    <Text Key="cbNavigationOverlayPosition.Item1" Text ="Угорі" Comment="on Top"/>
+    <Text Key="PageNumberOnly" Text="Сторінка" Comment="Page"/>
+    <Text Key="PageNumberAndName" Text="Сторінка\nНазва" Comment="Page\nName"/>
+    <Text Key="chkHideSampleScripts" Text="Приховувати приклади сценаріїв" Comment="Hide sample Scripts"/>
+    <Text Key="grpMaximumMemoryUsage" Text="Максимальний обсяг пам’яті" Comment="Maximum Memory Usage"/>
+    <Text Key="lblMaximumMemoryUsage" Text="Обмеження обсягу пам’яті може погіршити продуктивність." Comment="Limiting the memory can adversely affect the performance."/>
+    <Text Key="groupLibraryDisplay" Text="Відображення" Comment="Display"/>
+    <Text Key="chkLibraryGauges" Text="Увімкнути динамічні лічильники" Comment="Enable Live Counters"/>
+    <Text Key="chkLibraryGaugesNew" Text="для нових коміксів" Comment="For New Books"/>
+    <Text Key="chkLibraryGaugesUnread" Text="для непрочитаних коміксів" Comment="For Unread Books"/>
+    <Text Key="chkLibraryGaugesTotal" Text="для всіх коміксів" Comment="For Total of Books"/>
+    <Text Key="chkLibraryGaugesNumeric" Text="Також показувати числові значення" Comment="Also show numbers and not only bars"/>
+    <Text Key="msgNoDevicesFound" Text ="Пристроїв не знайдено!" Comment="No devices found!"/>
+    <Text Key="msgDevicesFound" Text ="Знайдено: {0}!" Comment="{0} found!"/>
+    <Text Key="lblWifiAddresses" Text="Список IP-адрес пристроїв Wi-Fi, які не вдалося виявити автоматично (через крапку з комою):" Comment="Semicolon separated list of IP addresses for Wireless Devices which where not detected automatically:"/>
+    <Text Key="btTestWifi" Text="Перевірити" Comment="Test"/>
+    <Text Key="grpWirelessSetup" Text="Налаштування бездротового з’єднання" Comment="Wireless Setup"/>
+  </Texts>
+</TR>

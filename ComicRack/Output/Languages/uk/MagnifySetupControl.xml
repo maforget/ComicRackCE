@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<TR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="MagnifySetupControl" CultureName="uk">
+  <Texts>
+    <Text Key="labelHeight" Text="Висота" Comment="Height" />
+    <Text Key="labelOpacity" Text="Непрозорість" Comment="Opacity" />
+    <Text Key="labelWidth" Text="Ширина" Comment="Width" />
+    <Text Key="labelZoom" Text="Масштаб" Comment="Zoom" />
+    <Text Key="chkSimpleStyle" Text="Простий стиль" Comment="Simple Style"/>
+    <Text Key="chkAutoMagnifier" Text="Вмикати тривалим натисканням" Comment="Activate with 'long' Click"/>
+    <Text Key="chkAutoHideMagnifier" Text="Приховувати на краю сторінки" Comment="Hide at Page Border"/>
+  </Texts>
+</TR>
