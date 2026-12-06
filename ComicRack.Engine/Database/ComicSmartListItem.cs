@@ -57,7 +57,7 @@ namespace cYo.Projects.ComicRack.Engine.Database
 			set;
 		}
 
-		[DefaultValue(ComicSmartListLimitSelectionType.Random)]
+		[DefaultValue(ComicSmartListLimitSelectionType.Position)]
 		public ComicSmartListLimitSelectionType LimitSelectionType
 		{
 			get;
@@ -98,7 +98,7 @@ namespace cYo.Projects.ComicRack.Engine.Database
 		public ComicSmartListItem()
 		{
 			BaseListId = Guid.Empty;
-			LimitSelectionType = ComicSmartListLimitSelectionType.Random;
+			LimitSelectionType = ComicSmartListLimitSelectionType.Position;
 			LimitValue = 25;
 			MatcherMode = MatcherMode.And;
 			LimitType = ComicSmartListLimitType.Count;
