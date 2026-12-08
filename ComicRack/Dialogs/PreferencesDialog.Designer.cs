@@ -2494,6 +2494,7 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
 			this.lvScripts.TabIndex = 6;
 			this.lvScripts.UseCompatibleStateImageBehavior = false;
 			this.lvScripts.View = System.Windows.Forms.View.Details;
+			this.lvScripts.ItemCheck += new System.Windows.Forms.ItemCheckEventHandler(this.lvScripts_ItemCheck);
 			this.lvScripts.ItemChecked += new System.Windows.Forms.ItemCheckedEventHandler(this.lvScripts_ItemChecked);
 			this.lvScripts.SelectedIndexChanged += new System.EventHandler(this.lvScripts_SelectedIndexChanged);
 			// 

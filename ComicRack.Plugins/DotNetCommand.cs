@@ -17,6 +17,7 @@ namespace cYo.Projects.ComicRack.Plugins
 		public DotNetPlugin Plugin { get; }
 		public override PluginKind Kind => DotNetPluginLoader.KindOf(pluginFile);
 		private string ConfigFileName => pluginFile + "-" + Key + ".config";
+		public string PluginFile => Path.GetFileName(pluginFile);
 
 		private DotNetCommand(DotNetPlugin plugin, IDotNetHook hook, string pluginFile)
 		{

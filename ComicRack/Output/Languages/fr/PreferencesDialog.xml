@@ -184,10 +184,12 @@
     <Text Key="chkBackupOnExit" Text="Fermeture" Comment="Shut Down" />
     <Text Key="VirtualTag" Text="Étiquette Virtuelle" Comment="Virtual Tag" />
     <Text Key="chkUpdateComicBookFiles" Text="Insérer les informations de la Bibliothèque dans le fichier." Comment="Allow writing of Library info into files" />
-	<Text Key="lblThemeOverride" Text="Le theme est remplacer \r\nvia la ligne de commande" Comment="Theme is being overwritten \r\nvia the command line" />
-	<Text Key="labelTheme" Text="Thème" Comment="Theme" />
-	<Text Key="ScriptTypeCSharpSource" Text="Source C#" Comment="C# source" />
-	<Text Key="ScriptTypeCompiledDotNet" Text=".NET compilé" Comment="Compiled .NET" />
-	<Text Key="ScriptTypePython" Text="Python" Comment="Python" />
-  </Texts>
+	  <Text Key="lblThemeOverride" Text="Le theme est remplacer \r\nvia la ligne de commande" Comment="Theme is being overwritten \r\nvia the command line" />
+	  <Text Key="labelTheme" Text="Thème" Comment="Theme" />
+	  <Text Key="ScriptTypeCSharpSource" Text="Source C#" Comment="C# source" />
+	  <Text Key="ScriptTypeCompiledDotNet" Text=".NET compilé" Comment="Compiled .NET" />
+	  <Text Key="ScriptTypePython" Text="Python" Comment="Python" />
+		<Text Key="ScriptsFailedGroup" Text="Échec de chargement" Comment="Failed to load" />
+		<Text Key="ScriptFailed" Text="Échec ({0})" Comment="Failed ({0})" />
+	</Texts>
 </TR>
