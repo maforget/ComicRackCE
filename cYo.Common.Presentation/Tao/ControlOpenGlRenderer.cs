@@ -38,84 +38,24 @@ namespace cYo.Common.Presentation.Tao
 
 		private StencilMode stencilMode;
 
-		public int ColorBits
-		{
-			get;
-			set;
-		}
-
-		public int AccumBits
-		{
-			get;
-			set;
-		}
-
-		public int DepthBits
-		{
-			get;
-			set;
-		}
-
-		public int StencilBits
-		{
-			get;
-			set;
-		}
-
-		public bool AutoMakeCurrent
-		{
-			get;
-			set;
-		}
-
-		public bool AutoSwapBuffers
-		{
-			get;
-			set;
-		}
-
-		public bool AutoFinish
-		{
-			get;
-			set;
-		}
-
-		public bool AutoReshape
-		{
-			get;
-			set;
-		}
-
+		public int ColorBits { get; set; }
+		public int AccumBits { get; set; }
+		public int DepthBits { get; set; }
+		public int StencilBits { get; set; }
+		public bool AutoMakeCurrent { get; set; }
+		public bool AutoSwapBuffers { get; set; }
+		public bool AutoFinish { get; set; }
+		public bool AutoReshape { get; set; }
 		public int ErrorCode => errorCode;
-
 		public Size Size => Control.ClientRectangle.Size;
-
-		public Control Control
-		{
-			get;
-			private set;
-		}
-
-		public TextureManagerSettings Settings
-		{
-			get;
-			private set;
-		}
-
+		public Control Control { get; private set; }
+		public TextureManagerSettings Settings { get; private set; }
 		public bool IsLocked => sceneCounter > 0;
-
-		public bool HighQuality
-		{
-			get;
-			set;
-		}
+		public bool HighQuality { get; set; }
 
 		public Matrix Transform
 		{
-			get
-			{
-				return GetMatrix(modelView: true);
-			}
+			get { return GetMatrix(modelView: true); }
 			set
 			{
 				float[] array = new float[16];
@@ -144,44 +84,29 @@ namespace cYo.Common.Presentation.Tao
 
 		public float Opacity
 		{
-			get
-			{
-				return opacity;
-			}
-			set
-			{
-				opacity = value;
-			}
+			get { return opacity; }
+			set { opacity = value; }
 		}
 
 		public CompositingMode CompositingMode
 		{
-			get
-			{
-				return compositingMode;
-			}
-			set
-			{
-				compositingMode = value;
-			}
+			get { return compositingMode; }
+			set { compositingMode = value; }
 		}
 
 		public RectangleF Clip
 		{
-			get
-			{
-				return clip;
-			}
+			get { return clip; }
 			set
 			{
 				clip = value;
 				if (clip.IsEmpty)
 				{
-					Gl.glDisable(3089);
+					Gl.glDisable(Gl.GL_SCISSOR_TEST);
 					return;
 				}
 				int[] array = new int[4];
-				Gl.glEnable(3089);
+				Gl.glEnable(Gl.GL_SCISSOR_TEST);
 				using (Matrix matrix = GetMatrix(modelView: true))
 				{
 					using (Matrix matrix2 = GetMatrix(modelView: false))
@@ -195,7 +120,7 @@ namespace cYo.Common.Presentation.Tao
 						};
 						matrix.TransformPoints(array2);
 						matrix2.TransformPoints(array2);
-						Gl.glGetIntegerv(2978, array);
+						Gl.glGetIntegerv(Gl.GL_VIEWPORT, array);
 						Point point = new Point((int)((float)array[0] + (1f + array2[3].X) * (float)array[2] / 2f), (int)((float)array[1] + (1f + array2[3].Y) * (float)array[3] / 2f));
 						Point point2 = new Point((int)((float)array[0] + (1f + array2[1].X) * (float)array[2] / 2f), (int)((float)array[1] + (1f + array2[1].Y) * (float)array[3] / 2f));
 						Gl.glScissor(point.X, point.Y, point2.X - point.X, point2.Y - point.Y);
@@ -217,27 +142,27 @@ namespace cYo.Common.Presentation.Tao
 				switch (value)
 				{
 				case StencilMode.WriteOne:
-					Gl.glEnable(2960);
-					Gl.glStencilFunc(519, 1, 1);
-					Gl.glStencilOp(7681, 7681, 7681);
+					Gl.glEnable(Gl.GL_STENCIL_TEST);
+					Gl.glStencilFunc(Gl.GL_ALWAYS, 1, 1);
+					Gl.glStencilOp(Gl.GL_REPLACE, Gl.GL_REPLACE, Gl.GL_REPLACE);
 					break;
 				case StencilMode.WriteNull:
-					Gl.glEnable(2960);
-					Gl.glStencilFunc(519, 0, 0);
-					Gl.glStencilOp(7681, 7681, 7681);
+					Gl.glEnable(Gl.GL_STENCIL_TEST);
+					Gl.glStencilFunc(Gl.GL_ALWAYS, 0, 0);
+					Gl.glStencilOp(Gl.GL_REPLACE, Gl.GL_REPLACE, Gl.GL_REPLACE);
 					break;
 				case StencilMode.TestNull:
-					Gl.glEnable(2960);
-					Gl.glStencilFunc(514, 0, 1);
-					Gl.glStencilOp(7680, 7680, 7680);
+					Gl.glEnable(Gl.GL_STENCIL_TEST);
+					Gl.glStencilFunc(Gl.GL_EQUAL, 0, 1);
+					Gl.glStencilOp(Gl.GL_KEEP, Gl.GL_KEEP, Gl.GL_KEEP);
 					break;
 				case StencilMode.TestOne:
-					Gl.glEnable(2960);
-					Gl.glStencilFunc(514, 1, 1);
-					Gl.glStencilOp(7680, 7680, 7680);
+					Gl.glEnable(Gl.GL_STENCIL_TEST);
+					Gl.glStencilFunc(Gl.GL_EQUAL, 1, 1);
+					Gl.glStencilOp(Gl.GL_KEEP, Gl.GL_KEEP, Gl.GL_KEEP);
 					break;
 				default:
-					Gl.glDisable(2960);
+					Gl.glDisable(Gl.GL_STENCIL_TEST);
 					break;
 				}
 				stencilMode = value;
@@ -246,34 +171,17 @@ namespace cYo.Common.Presentation.Tao
 
 		public bool OptimizedTextures
 		{
-			get
-			{
-				return tm.IsOptimizedTexture;
-			}
-			set
-			{
-				tm.IsOptimizedTexture = value;
-			}
+			get { return tm.IsOptimizedTexture; }
+			set { tm.IsOptimizedTexture = value; }
 		}
 
 		public bool EnableFilter
 		{
-			get
-			{
-				return tm.EnableFilter;
-			}
-			set
-			{
-				tm.EnableFilter = value;
-			}
+			get { return tm.EnableFilter; }
+			set { tm.EnableFilter = value; }
 		}
 
-		public BlendingOperation BlendingOperation
-		{
-			get;
-			set;
-		}
-
+		public BlendingOperation BlendingOperation { get; set; }
 		public event EventHandler Paint;
 
 		public ControlOpenGlRenderer(Control window, bool registerPaint, TextureManagerSettings settings)
@@ -336,29 +244,27 @@ namespace cYo.Common.Presentation.Tao
 		public void ReshapeFunc()
 		{
 			Gl.glViewport(0, 0, Size.Width, Size.Height);
-			Gl.glMatrixMode(5889);
+			Gl.glMatrixMode(Gl.GL_PROJECTION);
 			Gl.glLoadIdentity();
 			Gl.glOrtho(0.0, Size.Width, Size.Height, 0.0, 0.0, 1.0);
-			Gl.glMatrixMode(5888);
+			Gl.glMatrixMode(Gl.GL_MODELVIEW0_EXT);
 			Gl.glLoadIdentity();
 		}
 
 		private void InitializeContexts(Control window)
 		{
 			if (window == null)
-			{
 				throw new ArgumentNullException("window", "No valid window handle");
-			}
+
 			Control = window;
 			if (Control.Handle == IntPtr.Zero)
-			{
 				throw new InvalidOperationException("Window not created");
-			}
+
 			windowHandle = window.Handle;
 			Gdi.PIXELFORMATDESCRIPTOR pixelFormatDescriptor = default(Gdi.PIXELFORMATDESCRIPTOR);
 			pixelFormatDescriptor.nSize = (short)Marshal.SizeOf((object)pixelFormatDescriptor);
 			pixelFormatDescriptor.nVersion = 1;
-			pixelFormatDescriptor.dwFlags = 37;
+			pixelFormatDescriptor.dwFlags = Gdi.PFD_DOUBLEBUFFER | Gdi.PFD_DRAW_TO_WINDOW | Gdi.PFD_SUPPORT_OPENGL;
 			pixelFormatDescriptor.iPixelType = 0;
 			pixelFormatDescriptor.cColorBits = (byte)ColorBits;
 			pixelFormatDescriptor.cRedBits = 0;
@@ -384,30 +290,25 @@ namespace cYo.Common.Presentation.Tao
 			pixelFormatDescriptor.dwDamageMask = 0;
 			deviceContext = User.GetDC(windowHandle);
 			if (deviceContext == IntPtr.Zero)
-			{
 				throw new InvalidOperationException("Can not create a GL device context.");
-			}
+
 			int num = Gdi.ChoosePixelFormat(deviceContext, ref pixelFormatDescriptor);
 			if (num == 0)
-			{
 				throw new InvalidOperationException("Can not find a suitable PixelFormat.");
-			}
+
 			if (!Gdi.SetPixelFormat(deviceContext, num, ref pixelFormatDescriptor))
-			{
 				throw new InvalidOperationException("Can not set the chosen PixelFormat.  Chosen PixelFormat was " + num + ".");
-			}
+
 			renderingContext = Wgl.wglCreateContext(deviceContext);
 			if (renderingContext == IntPtr.Zero)
-			{
 				throw new InvalidOperationException("Can not create a GL rendering context.");
-			}
+
 			MakeCurrent();
 			Wgl.wglDescribePixelFormat(deviceContext, num, Marshal.SizeOf(typeof(Gdi.PIXELFORMATDESCRIPTOR)), ref pixelFormatDescriptor);
-			isSoftwareRenderer = (pixelFormatDescriptor.dwFlags & 0x1000) == 0 && (pixelFormatDescriptor.dwFlags & 0x40) != 0;
+			isSoftwareRenderer = (pixelFormatDescriptor.dwFlags & Gdi.PFD_GENERIC_ACCELERATED) == 0 && (pixelFormatDescriptor.dwFlags & Gdi.PFD_GENERIC_FORMAT) != 0;
 			if (OpenGlInfo.Version < 1.2f)
-			{
 				isSoftwareRenderer = true;
-			}
+
 			Settings.Validate();
 			tm = new TextureManager
 			{
@@ -455,15 +356,15 @@ namespace cYo.Common.Presentation.Tao
 		{
 			if (CompositingMode == CompositingMode.SourceOver)
 			{
-				Gl.glEnable(3042);
+				Gl.glEnable(Gl.GL_BLEND);
 				BlendingOperation blendingOperation = BlendingOperation;
 				if (blendingOperation == BlendingOperation.Blend || blendingOperation != BlendingOperation.Multiply)
 				{
-					Gl.glBlendFunc(770, 771);
+					Gl.glBlendFunc(Gl.GL_SRC_ALPHA, Gl.GL_ONE_MINUS_SRC_ALPHA);
 				}
 				else
 				{
-					Gl.glBlendFuncSeparate(774, 0, 770, 771);
+					Gl.glBlendFuncSeparate(Gl.GL_DST_COLOR, Gl.GL_ZERO, Gl.GL_SRC_ALPHA, Gl.GL_ONE_MINUS_SRC_ALPHA);
 				}
 			}
 		}
@@ -471,7 +372,7 @@ namespace cYo.Common.Presentation.Tao
 		private static Matrix GetMatrix(bool modelView)
 		{
 			float[] array = new float[16];
-			Gl.glGetFloatv(modelView ? 2982 : 2983, array);
+			Gl.glGetFloatv(modelView ? Gl.GL_MODELVIEW_MATRIX : Gl.GL_PROJECTION_MATRIX, array);
 			return new Matrix(array[0], array[1], array[4], array[5], array[12], array[13]);
 		}
 
@@ -495,8 +396,8 @@ namespace cYo.Common.Presentation.Tao
 
 		protected virtual void OnInitOpenGl()
 		{
-			Gl.glDisable(2929);
-			Gl.glShadeModel(7424);
+			Gl.glDisable(Gl.GL_DEPTH_TEST);
+			Gl.glShadeModel(Gl.GL_FLAT);
 		}
 
 		public bool BeginScene(Graphics gr)
@@ -545,13 +446,13 @@ namespace cYo.Common.Presentation.Tao
 		public void Clear(Color color)
 		{
 			Gl.glClearColor((float)(int)color.R / 255f, (float)(int)color.G / 255f, (float)(int)color.B / 255f, (float)(int)color.A / 255f);
-			Gl.glClear(16384);
+			Gl.glClear(Gl.GL_COLOR_BUFFER_BIT);
 		}
 
 		public void DrawImage(RendererImage image, RectangleF dest, RectangleF src, BitmapAdjustment ajustment, float opacity)
 		{
 			opacity *= Opacity;
-			Gl.glPushAttrib(24576);
+			Gl.glPushAttrib(Gl.GL_ENABLE_BIT | Gl.GL_COLOR_BUFFER_BIT);
 			SetDefaultBlending();
 			if (ajustment.IsEmpty)
 			{
@@ -572,7 +473,7 @@ namespace cYo.Common.Presentation.Tao
 			color = Color.FromArgb((int)(255f * opacity), color);
 			if (color.A >= 5)
 			{
-				Gl.glPushAttrib(24577);
+				Gl.glPushAttrib(Gl.GL_CURRENT_BIT | Gl.GL_ENABLE_BIT | Gl.GL_COLOR_BUFFER_BIT);
 				SetDefaultBlending();
 				Gl.glColor4ub(color.R, color.G, color.B, color.A);
 				Gl.glRectf(bounds.X, bounds.Y, bounds.Right, bounds.Bottom);
@@ -587,11 +488,11 @@ namespace cYo.Common.Presentation.Tao
 			{
 				return;
 			}
-			Gl.glPushAttrib(27425);
+			Gl.glPushAttrib(Gl.GL_CURRENT_BIT | Gl.GL_PIXEL_MODE_BIT | Gl.GL_DEPTH_BUFFER_BIT | Gl.GL_ACCUM_BUFFER_BIT | Gl.GL_VIEWPORT_BIT | Gl.GL_ENABLE_BIT | Gl.GL_COLOR_BUFFER_BIT);
 			SetDefaultBlending();
 			Gl.glLineWidth(width);
 			Gl.glColor4ub(color.R, color.G, color.B, color.A);
-			Gl.glBegin(3);
+			Gl.glBegin(Gl.GL_LINE_STRIP);
 			foreach (PointF point in points)
 			{
 				Gl.glVertex2f(point.X, point.Y);
@@ -667,8 +568,8 @@ namespace cYo.Common.Presentation.Tao
 
 		public void ClearStencil()
 		{
-			Gl.glClearStencil(0);
-			Gl.glClear(1024);
+			Gl.glClearStencil(Gl.GL_ZERO);
+			Gl.glClear(Gl.GL_STENCIL_BUFFER_BIT);
 		}
 
 		public static void SetProcessMemorySize(int size)

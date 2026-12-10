@@ -20,7 +20,7 @@ namespace cYo.Common.Presentation.Tao
 			{
 				if (maxTextureSize == 0)
 				{
-					Gl.glGetIntegerv(3379, out maxTextureSize);
+					Gl.glGetIntegerv(Gl.GL_MAX_TEXTURE_SIZE, out maxTextureSize);
 				}
 				return maxTextureSize;
 			}
@@ -34,7 +34,7 @@ namespace cYo.Common.Presentation.Tao
 				{
 					try
 					{
-						string text = Gl.glGetString(7938).Trim();
+						string text = Gl.glGetString(Gl.GL_VERSION).Trim();
 						version = float.Parse(text.Substring(0, 1)) + float.Parse(text.Substring(2, 1)) / 10f;
 					}
 					catch

@@ -69,7 +69,7 @@ namespace cYo.Common.Presentation.Tao
 					}
 					if (Name != 0)
 					{
-						Gl.glBindTexture(3553, Name);
+						Gl.glBindTexture(Gl.GL_TEXTURE_2D, Name);
 					}
 					else
 					{
@@ -79,63 +79,63 @@ namespace cYo.Common.Presentation.Tao
 							try
 							{
 								Gl.glGenTextures(1, name);
-								Gl.glBindTexture(3553, Name);
-								Gl.glTexParameteri(3553, 10242, 33071);
-								Gl.glTexParameteri(3553, 10243, 33071);
+								Gl.glBindTexture(Gl.GL_TEXTURE_2D, Name);
+								Gl.glTexParameteri(Gl.GL_TEXTURE_2D, Gl.GL_TEXTURE_WRAP_S, Gl.GL_CLAMP_TO_EDGE);
+								Gl.glTexParameteri(Gl.GL_TEXTURE_2D, Gl.GL_TEXTURE_WRAP_T, Gl.GL_CLAMP_TO_EDGE);
 								Rectangle texturePartBounds = GetTexturePartBounds(bitmap, part, !manager.Settings.IsSquareTextures);
 								textureTileGlSize = texturePartBounds.Size;
 								using (FastBitmapLock fastBitmapLock = new FastBitmapLock(bitmap, texturePartBounds))
 								{
 									int num = bitmap.Width * bitmap.Height;
 									int num2 = texturePartBounds.Width * texturePartBounds.Height;
-									int internalformat = 6408;
+									int internalformat = Gl.GL_RGBA;
 									memory = num2 * 4;
 									if (manager.Settings.IsTextureCompression)
 									{
-										internalformat = 34030;
+										internalformat = Gl.GL_COMPRESSED_RGBA;
 										memory = num2 * 2;
 									}
 									if (manager.Settings.IsBigTexturesAs16Bit && num > 800000)
 									{
-										internalformat = 32848;
+										internalformat = Gl.GL_RGB5;
 										memory = num2 * 2;
 									}
 									if (manager.Settings.IsBigTexturesAs24Bit && num > 800000)
 									{
-										internalformat = 32849;
+										internalformat = Gl.GL_RGB8;
 										memory = num2 * 3;
 									}
 									if (manager.IsOptimizedTexture)
 									{
-										Gl.glTexParameteri(3553, 10241, 9728);
-										Gl.glTexParameteri(3553, 10240, 9728);
+										Gl.glTexParameteri(Gl.GL_TEXTURE_2D, Gl.GL_TEXTURE_MIN_FILTER, Gl.GL_NEAREST);
+										Gl.glTexParameteri(Gl.GL_TEXTURE_2D, Gl.GL_TEXTURE_MAG_FILTER, Gl.GL_NEAREST);
 										if (Gl.glGetError() != 0)
 										{
-											Gl.glTexParameteri(3553, 10240, 9729);
+											Gl.glTexParameteri(Gl.GL_TEXTURE_2D, Gl.GL_TEXTURE_MAG_FILTER, Gl.GL_LINEAR);
 										}
 									}
 									else
 									{
-										Gl.glGetTexParameteriv(3553, 33169, out var _);
+										Gl.glGetTexParameteriv(Gl.GL_TEXTURE_2D, Gl.GL_GENERATE_MIPMAP, out var _);
 										if (Gl.glGetError() != 0 || !manager.Settings.IsMipMapFilter || !manager.EnableFilter)
 										{
-											Gl.glTexParameteri(3553, 10241, 9729);
+											Gl.glTexParameteri(Gl.GL_TEXTURE_2D, Gl.GL_TEXTURE_MIN_FILTER, Gl.GL_LINEAR);
 										}
 										else
 										{
-											Gl.glTexParameteri(3553, 33169, 1);
-											Gl.glTexParameteri(3553, 10241, 9987);
+											Gl.glTexParameteri(Gl.GL_TEXTURE_2D, Gl.GL_GENERATE_MIPMAP, 1);
+											Gl.glTexParameteri(Gl.GL_TEXTURE_2D, Gl.GL_TEXTURE_MIN_FILTER, Gl.GL_LINEAR_MIPMAP_LINEAR);
 											if (manager.Settings.IsAnisotropicFilter)
 											{
 												float[] array = new float[1];
-												Gl.glGetFloatv(34047, array);
-												Gl.glTexParameterf(3553, 34046, array[0]);
+												Gl.glGetFloatv(Gl.GL_MAX_TEXTURE_MAX_ANISOTROPY_EXT, array);
+												Gl.glTexParameterf(Gl.GL_TEXTURE_2D, Gl.GL_TEXTURE_MAX_ANISOTROPY_EXT, array[0]);
 											}
 										}
-										Gl.glTexParameteri(3553, 10240, 9729);
+										Gl.glTexParameteri(Gl.GL_TEXTURE_2D, Gl.GL_TEXTURE_MAG_FILTER, Gl.GL_LINEAR);
 									}
-									Gl.glTexImage2D(3553, 0, internalformat, fastBitmapLock.Width, fastBitmapLock.Height, 0, 32993, 5121, fastBitmapLock.Data);
-									if (Gl.glGetError() == 1285)
+									Gl.glTexImage2D(Gl.GL_TEXTURE_2D, 0, internalformat, fastBitmapLock.Width, fastBitmapLock.Height, 0, Gl.GL_BGRA, Gl.GL_UNSIGNED_BYTE, fastBitmapLock.Data);
+									if (Gl.glGetError() == Gl.GL_OUT_OF_MEMORY)
 									{
 										throw new InvalidOperationException();
 									}
@@ -286,21 +286,21 @@ namespace cYo.Common.Presentation.Tao
 		private void CleanUp()
 		{
 			LinkedListNode<TextureElement> linkedListNode = textures.Last;
-			int num = GetTotalMemory();
-			int num2 = Settings.MaxTextureMemoryMB * 1024 * 1024;
-			int num3 = textures.Count;
+			int totalMemory = GetTotalMemory();
+			int maxTextureMemoryMB = Settings.MaxTextureMemoryMB * 1024 * 1024;
+			int texturesCount = textures.Count;
 			while (linkedListNode != null)
 			{
 				LinkedListNode<TextureElement> linkedListNode2 = linkedListNode;
 				TextureElement value = linkedListNode2.Value;
 				linkedListNode = linkedListNode.Previous;
-				if (value.Bitmap == null || !value.Bitmap.IsValid || num > num2 || num3 > Settings.MaxTextureCount)
+				if (value.Bitmap == null || !value.Bitmap.IsValid || totalMemory > maxTextureMemoryMB || texturesCount > Settings.MaxTextureCount)
 				{
 					int memory = value.Memory;
 					value.Dispose();
 					textures.Remove(linkedListNode2);
-					num -= memory;
-					num3--;
+					totalMemory -= memory;
+					texturesCount--;
 				}
 			}
 		}
@@ -350,11 +350,11 @@ namespace cYo.Common.Presentation.Tao
 				return;
 			}
 			Gl.glPushMatrix();
-			Gl.glPushAttrib(286721);
+			Gl.glPushAttrib(Gl.GL_CURRENT_BIT | Gl.GL_ENABLE_BIT | Gl.GL_COLOR_BUFFER_BIT | Gl.GL_TEXTURE_BIT);
 			try
 			{
-				Gl.glEnable(3553);
-				Gl.glTexEnvf(8960, 8704, 8448f);
+				Gl.glEnable(Gl.GL_TEXTURE_2D);
+				Gl.glTexEnvf(Gl.GL_TEXTURE_ENV, Gl.GL_TEXTURE_ENV_MODE, Gl.GL_MODULATE);
 				Gl.glColor4f(1f, 1f, 1f, opacity);
 				Gl.glTranslatef(dest.X, dest.Y, 0f);
 				Gl.glScalef(dest.Width / src.Width, dest.Height / src.Height, 0f);

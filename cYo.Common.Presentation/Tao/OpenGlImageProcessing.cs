@@ -26,7 +26,7 @@ namespace cYo.Common.Presentation.Tao
 				{
 					using (FastBitmapLock fastBitmapLock2 = new FastBitmapLock(bitmap2, bitmap2.Size.ToRectangle(), allowWrite: true))
 					{
-						Glu.gluScaleImage(32993, fastBitmapLock.Width, fastBitmapLock.Height, 5121, fastBitmapLock.Data, fastBitmapLock2.Width, fastBitmapLock2.Height, 5121, fastBitmapLock2.Data);
+						Glu.gluScaleImage(Gl.GL_BGRA, fastBitmapLock.Width, fastBitmapLock.Height, Gl.GL_UNSIGNED_BYTE, fastBitmapLock.Data, fastBitmapLock2.Width, fastBitmapLock2.Height, Gl.GL_UNSIGNED_BYTE, fastBitmapLock2.Data);
 						flag = Gl.glGetError() != 0;
 					}
 				}
@@ -62,7 +62,7 @@ namespace cYo.Common.Presentation.Tao
 					Gdi.PIXELFORMATDESCRIPTOR pixelFormatDescriptor = default(Gdi.PIXELFORMATDESCRIPTOR);
 					pixelFormatDescriptor.nSize = (short)Marshal.SizeOf((object)pixelFormatDescriptor);
 					pixelFormatDescriptor.nVersion = 1;
-					pixelFormatDescriptor.dwFlags = 33;
+					pixelFormatDescriptor.dwFlags = Gdi.PFD_DOUBLEBUFFER | Gdi.PFD_SUPPORT_OPENGL;
 					pixelFormatDescriptor.cColorBits = 8;
 					intPtr = User.GetDC(IntPtr.Zero);
 					int pixelFormat = Gdi.ChoosePixelFormat(intPtr, ref pixelFormatDescriptor);
