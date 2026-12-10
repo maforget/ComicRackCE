@@ -16,7 +16,7 @@ using OpenTK.Platform;
 using OpenTK.Platform.Windows;
 using PixelFormat = System.Drawing.Imaging.PixelFormat;
 
-namespace cYo.Common.Presentation.Tao
+namespace cYo.Common.Presentation.OpenGL
 {
     public class ControlOpenGlRenderer : DisposableObject, IControlRenderer, IBitmapRenderer, IDisposable, IHardwareRenderer
     {

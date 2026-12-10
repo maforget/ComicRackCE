@@ -1,7 +1,7 @@
 using OpenTK.Graphics.OpenGL;
 using System;
 
-namespace cYo.Common.Presentation.Tao
+namespace cYo.Common.Presentation.OpenGL
 {
 	public static class OpenGlInfo
 	{

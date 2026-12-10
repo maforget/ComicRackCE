@@ -6,7 +6,7 @@ using cYo.Common.Drawing;
 using Tao.OpenGl;
 using Tao.Platform.Windows;
 
-namespace cYo.Common.Presentation.Tao
+namespace cYo.Common.Presentation.OpenGL
 {
 	public static class OpenGlImageProcessing
 	{

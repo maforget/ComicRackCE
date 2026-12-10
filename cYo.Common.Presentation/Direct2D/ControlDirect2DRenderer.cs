@@ -6,7 +6,7 @@ using System.Reflection;
 using System.Windows.Forms;
 using cYo.Common.ComponentModel;
 using cYo.Common.Drawing;
-using cYo.Common.Presentation.Tao;
+using cYo.Common.Presentation.OpenGL;
 using SharpDX.Mathematics.Interop;
 using D2D = SharpDX.Direct2D1;
 using DXGI = SharpDX.DXGI;

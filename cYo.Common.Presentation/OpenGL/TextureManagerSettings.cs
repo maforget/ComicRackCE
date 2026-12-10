@@ -3,7 +3,7 @@ using System.ComponentModel;
 using cYo.Common.Mathematics;
 using cYo.Common.Runtime;
 
-namespace cYo.Common.Presentation.Tao
+namespace cYo.Common.Presentation.OpenGL
 {
 	[Serializable]
 	public class TextureManagerSettings : ICloneable
