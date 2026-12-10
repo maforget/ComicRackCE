@@ -1,4 +1,5 @@
 using OpenTK.Graphics.OpenGL;
+using System;
 
 namespace cYo.Common.Presentation.Tao
 {
@@ -13,6 +14,8 @@ namespace cYo.Common.Presentation.Tao
 		private static bool? supportsNonPower2Textures;
 
 		private static bool? supportsTextureCompression;
+
+		private static bool? supportsGenerateMipmap;
 
 		public static int MaxTextureSize
 		{
@@ -52,7 +55,7 @@ namespace cYo.Common.Presentation.Tao
 			{
 				if (!supportsAnisotropicFilter.HasValue)
 				{
-                    supportsAnisotropicFilter = GL.GetString(StringName.Extensions).Contains("GL_EXT_texture_filter_anisotropic");
+                    supportsAnisotropicFilter = IsSupported("texture_filter_anisotropic");
 				}
 				return supportsAnisotropicFilter.Value;
 			}
@@ -64,7 +67,7 @@ namespace cYo.Common.Presentation.Tao
 			{
 				if (!supportsNonPower2Textures.HasValue)
 				{
-                    supportsNonPower2Textures = GL.GetString(StringName.Extensions).Contains("ARB_texture_non_power_of_two");
+                    supportsNonPower2Textures = Version >= 2f || IsSupported("texture_non_power_of_two");
 				}
 				return supportsNonPower2Textures.Value;
 			}
@@ -76,9 +79,66 @@ namespace cYo.Common.Presentation.Tao
 			{
 				if (!supportsTextureCompression.HasValue)
 				{
-                    supportsTextureCompression = GL.GetString(StringName.Extensions).Contains("GL_ARB_texture_compression");
+                    supportsTextureCompression = IsSupported("texture_compression");
 				}
 				return supportsTextureCompression.Value;
+			}
+		}
+
+		/// <summary>
+		/// True when glGenerateMipmap(EXT) can be used. This replaces the deprecated
+		/// GL_GENERATE_MIPMAP (SGIS) texture parameter, which modern drivers only emulate.
+		/// </summary>
+		public static bool SupportsGenerateMipmap
+		{
+			get
+			{
+				if (!supportsGenerateMipmap.HasValue)
+				{
+					supportsGenerateMipmap = Version >= 3f || IsSupported("framebuffer_object");
+				}
+				return supportsGenerateMipmap.Value;
+			}
+		}
+
+		/// <summary>
+		/// Clears all cached capabilities. Must be called whenever a new rendering context
+		/// becomes current, since the values belong to the context (and possibly to a
+		/// different GPU on hybrid graphics machines).
+		/// </summary>
+		public static void Reset()
+		{
+			maxTextureSize = 0;
+			version = 0f;
+			supportsAnisotropicFilter = null;
+			supportsNonPower2Textures = null;
+			supportsTextureCompression = null;
+			supportsGenerateMipmap = null;
+		}
+
+		/// <summary>
+		/// Checks an extension by its suffix, so the ARB/EXT/vendor prefix does not matter.
+		/// The old code asked for names like "ARB_texture_non_power_of_two", which never
+		/// matched, because drivers report "GL_ARB_texture_non_power_of_two".
+		/// </summary>
+		private static bool IsSupported(string suffix)
+		{
+			try
+			{
+				string extensions = GL.GetString(StringName.Extensions);
+				if (string.IsNullOrEmpty(extensions))
+					return false;
+
+				foreach (string name in extensions.Split(' '))
+				{
+					if (name.EndsWith(suffix, StringComparison.OrdinalIgnoreCase))
+						return true;
+				}
+				return false;
+			}
+			catch
+			{
+				return false;
 			}
 		}
 	}

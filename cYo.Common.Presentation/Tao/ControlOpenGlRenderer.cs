@@ -537,9 +537,11 @@ namespace cYo.Common.Presentation.Tao
             GL.Clear(ClearBufferMask.StencilBufferBit);
         }
 
-        //public static void SetProcessMemorySize(int size)
-        //{
-        //    Kernel.SetProcessWorkingSetSize(Process.GetCurrentProcess().Handle, 0, size);
-        //}
-    }
+		public static void SetProcessMemorySize(int size)
+		{
+			using Process currentProcess = Process.GetCurrentProcess();
+			currentProcess.MinWorkingSet = IntPtr.Zero;
+			currentProcess.MaxWorkingSet = (IntPtr)size;
+		}
+	}
 }

@@ -1,12 +1,12 @@
-using System;
-using System.Collections.Generic;
-using System.Drawing;
-using System.Linq;
 using cYo.Common.Collections;
 using cYo.Common.ComponentModel;
 using cYo.Common.Drawing;
 using cYo.Common.Threading;
 using OpenTK.Graphics.OpenGL;
+using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Linq;
 
 namespace cYo.Common.Presentation.Tao
 {
@@ -105,45 +105,71 @@ namespace cYo.Common.Presentation.Tao
                                         internalformat = PixelInternalFormat.Rgb8;
                                         memory = num2 * 3;
                                     }
-                                    if (manager.IsOptimizedTexture)
+
+									//Mip mapping is only safe on plain, uncompressed 32bit textures and only
+									//when the driver offers glGenerateMipmap. The old code used the deprecated
+									//GL_GENERATE_MIPMAP (SGIS) parameter, which several drivers only emulate and
+									//which crashes outright when combined with compressed or packed formats.
+									bool useMipMaps = !manager.IsOptimizedTexture
+										&& manager.EnableFilter
+										&& manager.Settings.IsMipMapFilter
+										&& internalformat == PixelInternalFormat.Rgba
+										&& OpenGlInfo.SupportsGenerateMipmap;
+
+									if (manager.IsOptimizedTexture)
                                     {
                                         GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMinFilter, (int)TextureMagFilter.Nearest);
                                         GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMagFilter, (int)TextureMagFilter.Nearest);
 
                                         if (GL.GetError() != ErrorCode.NoError)
-                                        {
                                             GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMagFilter, (int)TextureMagFilter.Linear);
-                                        }
                                     }
                                     else
                                     {
-                                        GL.GetTexParameter(TextureTarget.Texture2D, GetTextureParameter.GenerateMipmap, out int _);
+										//Start out linear. The min filter is only switched to a mip mapped
+										//one after the mip chain was built without an error.
+										GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMinFilter, (int)TextureMagFilter.Linear);
+										GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMagFilter, (int)TextureMagFilter.Linear);
+									}
+									//Drain errors left behind by earlier calls, so the checks below report
+									//what this upload did and nothing else. Bounded, because a broken driver
+									//can keep returning errors forever.
+									for (int drain = 0; drain < 16 && GL.GetError() != ErrorCode.NoError; drain++)
+									{
+									}
+									GL.TexImage2D(TextureTarget.Texture2D, 0, internalformat, fastBitmapLock.Width, fastBitmapLock.Height, 0, PixelFormat.Bgra, PixelType.UnsignedByte, fastBitmapLock.Data);
 
-                                        if (GL.GetError() != ErrorCode.NoError || !manager.Settings.IsMipMapFilter || !manager.EnableFilter)
-                                        {
-                                            GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMinFilter, (int)TextureMagFilter.Linear);
-                                        }
-                                        else
-                                        {
-                                            GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.GenerateMipmap, 1);
-                                            GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMinFilter, (int)TextureMinFilter.LinearMipmapLinear);
+									ErrorCode uploadError = GL.GetError();
+									if (uploadError != ErrorCode.NoError)
+									{
+										//Out of video memory, or a format the driver rejected. Either way
+										//this texture is unusable, so give up on it and let the caller
+										//fall back instead of drawing from a half written texture.
+										throw new InvalidOperationException("TexImage2D failed with error " + uploadError);
+									}
+									if (useMipMaps)
+									{
+										GL.GenerateMipmap(GenerateMipmapTarget.Texture2D);
+										if (GL.GetError() == ErrorCode.NoError)
+										{
+											GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMinFilter, (int)TextureMinFilter.LinearMipmapLinear);
 
-                                            if (manager.Settings.IsAnisotropicFilter)
-                                            {
-                                                float[] array = new float[1];
-                                                GL.GetFloat(GetPName.MaxTextureMaxAnisotropy, array);
-                                                GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMaxAnisotropy, array[0]);
-                                            }
-                                        }
-                                        GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMagFilter, (int)TextureMagFilter.Linear);
-                                    }
-
-                                    GL.TexImage2D(TextureTarget.Texture2D, 0, internalformat, fastBitmapLock.Width, fastBitmapLock.Height, 0, PixelFormat.Bgra, PixelType.UnsignedByte, fastBitmapLock.Data);
-
-                                    if (GL.GetError() == ErrorCode.OutOfMemory)
-                                    {
-                                        throw new InvalidOperationException();
-                                    }
+											if (manager.Settings.IsAnisotropicFilter && OpenGlInfo.SupportsAnisotopricFilter)
+											{
+												float[] maxAnisotropy = new float[1];
+												GL.GetFloat(GetPName.MaxTextureMaxAnisotropy, maxAnisotropy);
+												if (GL.GetError() == 0 && maxAnisotropy[0] >= 1f)
+													GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMaxAnisotropy, Math.Min(maxAnisotropy[0], 16f));
+											}
+										}
+										else
+										{
+											//Mip generation failed. The base level is still valid, so keep
+											//the texture and stay on plain linear filtering.
+											GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMinFilter, (int)TextureMagFilter.Linear);
+											manager.DisableMipMapping();
+										}
+									}
                                 }
                             }
 
@@ -283,7 +309,18 @@ namespace cYo.Common.Presentation.Tao
             set;
         }
 
-        protected override void Dispose(bool disposing)
+		/// <summary>
+		/// Turns mip mapping off for the rest of this session. Called when the driver
+		/// reports an error building a mip chain, so the failure is not retried for
+		/// every remaining texture of the book.
+		/// </summary>
+		public void DisableMipMapping()
+		{
+			if (Settings != null)
+				Settings.MipMapping = false;
+		}
+
+		protected override void Dispose(bool disposing)
         {
             textures.Dispose();
             base.Dispose(disposing);
