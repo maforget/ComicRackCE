@@ -402,7 +402,7 @@ namespace cYo.Common.Presentation.Direct2D
 			}
 			try
 			{
-				D2D.InterpolationMode mode = ChooseInterpolation();
+				D2D.InterpolationMode mode = ChooseInterpolation(dest, src);
 				foreach (TilePart part in GetTileParts(entry, dest, src))
 				{
 					if (context != null)
@@ -693,9 +693,23 @@ namespace cYo.Common.Presentation.Direct2D
 			multiplySize = Size.Empty;
 		}
 
-		private D2D.InterpolationMode ChooseInterpolation()
+		private D2D.InterpolationMode ChooseInterpolation(RectangleF dest, RectangleF src)
 		{
-			if (EnableFilter && !OptimizedTextures && !highQualityCubicFailed)
+			if (OptimizedTextures || highQualityCubicFailed)
+			{
+				//Something is moving, or the driver rejected cubic sampling.
+				return D2D.InterpolationMode.Linear;
+			}
+
+			// Usually src & dst are identical unless using the software filter, in that case src is the resized image & dest the original size (at least for DrawPage).
+			// When using software filter then OptimizedTextures is true, so shrinking will never be true and thus never enable bicubic when shrinking but when the hardware filter is disabled (at least for DrawPage).
+			float scale = !dest.Size.IsEmpty && !src.Size.IsEmpty ? dest.Size.GetScale(src.Size, scaleMode: ScaleMode.Center) : 1.0f;
+			bool shrinking = scale < 0.95f;
+
+			//Shrinking a page is where sampling quality shows, so use the good filter there even
+			//when hardware filters are switched off. Direct2D does this on the GPU, unlike the old
+			//OpenGL renderer where the option paid for hand built mip maps.
+			if (EnableFilter || shrinking)
 			{
 				usedHighQualityCubic = true;
 				return HighQualityCubic;
