@@ -58,6 +58,14 @@ namespace cYo.Common.Presentation.OpenGL
 			set;
 		}
 
+		[CommandLineSwitch(ShortName = "hwgldbf")]
+		[DefaultValue(false)]
+		public bool OpenGlDisableBicubicFilter
+		{
+			get;
+			set;
+		}
+
 		public bool IsTextureManagerOptionsDefault => TextureManagerOptions == TextureManagerOptions.MipMapFilter;
 
 		public bool MipMapping

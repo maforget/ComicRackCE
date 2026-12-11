@@ -237,6 +237,7 @@ namespace cYo.Common.Presentation.OpenGL
 			}
 			window.Disposed += window_Disposed;
 			BlendingOperation = BlendingOperation.Blend;
+			BicubicFilter = (bool)!settings?.OpenGlDisableBicubicFilter;
             //TraceUploads = true;
             OnInitOpenGl();
 		}
