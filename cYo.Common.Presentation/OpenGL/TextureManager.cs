@@ -161,8 +161,14 @@ namespace cYo.Common.Presentation.OpenGL
 
 				Rectangle texturePartBounds = GetTexturePartBounds(bitmap, part, !manager.Settings.IsSquareTextures);
 				textureTileGlSize = texturePartBounds.Size;
-				using (FastBitmapLock fastBitmapLock = new FastBitmapLock(source, texturePartBounds))
+				// Direct mode: GL reads the tile straight out of the bitmap (row stride), no 64 MB copy per tile.
+				using (FastBitmapLock fastBitmapLock = new FastBitmapLock(source, texturePartBounds, false, true))
 				{
+					if (!fastBitmapLock.IsValid)
+					{
+						// Without this, TexImage2D(null) would "succeed" and leave an uninitialized texture.
+						throw new InvalidOperationException("The bitmap could not be locked.");
+					}
 					long imagePixels = (long)bitmap.Width * bitmap.Height;
 					long tilePixels = (long)texturePartBounds.Width * texturePartBounds.Height;
 
@@ -192,7 +198,23 @@ namespace cYo.Common.Presentation.OpenGL
 					// Drain errors left behind by earlier calls, so the check below reports
 					// what this upload did and nothing else.
 					OpenGlInfo.ClearErrors();
-					GL.TexImage2D(TextureTarget.Texture2D, 0, internalformat, fastBitmapLock.Width, fastBitmapLock.Height, 0, PixelFormat.Bgra, PixelType.UnsignedByte, fastBitmapLock.Data);
+					PixelFormat sourceFormat = fastBitmapLock.BytesPerPixel == 3 ? PixelFormat.Bgr : PixelFormat.Bgra;
+					if (fastBitmapLock.IsDirect)
+					{
+						GL.PixelStore(PixelStoreParameter.UnpackAlignment, 4);
+						GL.PixelStore(PixelStoreParameter.UnpackRowLength, fastBitmapLock.RowLengthPixels);
+					}
+					try
+					{
+						GL.TexImage2D(TextureTarget.Texture2D, 0, internalformat, fastBitmapLock.Width, fastBitmapLock.Height, 0, sourceFormat, PixelType.UnsignedByte, fastBitmapLock.Data);
+					}
+					finally
+					{
+						if (fastBitmapLock.IsDirect)
+						{
+							GL.PixelStore(PixelStoreParameter.UnpackRowLength, 0);
+						}
+					}
 
 					ErrorCode uploadError = GL.GetError();
 					if (uploadError != ErrorCode.NoError)
