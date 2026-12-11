@@ -27,7 +27,7 @@ namespace cYo.Common.Presentation.OpenGL
 		}
 
 		[CommandLineSwitch(ShortName = "hwmttsa")]
-		[DefaultValue(16192)]
+		[DefaultValue(4096)]
 		public int MaxTextureTileSizeArbitrary
 		{
 			get;
@@ -35,7 +35,7 @@ namespace cYo.Common.Presentation.OpenGL
 		}
 
 		[CommandLineSwitch(ShortName = "hwmttss")]
-		[DefaultValue(512)]
+		[DefaultValue(1024)]
 		public int MaxTextureTileSizeSquare
 		{
 			get;
@@ -100,8 +100,8 @@ namespace cYo.Common.Presentation.OpenGL
 		{
 			MaxTextureMemoryMB = 1024;
 			MaxTextureCount = 1024;
-			MaxTextureTileSizeSquare = 512;
-			MaxTextureTileSizeArbitrary = 16192;
+			MaxTextureTileSizeSquare = 1024;
+			MaxTextureTileSizeArbitrary = 4096;
 			MinTextureTileSize = 16;
 			TextureManagerOptions = TextureManagerOptions.MipMapFilter;
 		}
