@@ -66,6 +66,15 @@ namespace cYo.Common.Presentation.OpenGL
 			set;
 		}
 
+		// 0 = neutral, negative = sharper (try -0.5 / -1).
+		[CommandLineSwitch(ShortName = "hwglmlb")]
+		[DefaultValue(-1.0f)]
+		public float OpenGlMipLodBias
+		{
+			get;
+			set;
+		}
+
 		public bool IsTextureManagerOptionsDefault => TextureManagerOptions == TextureManagerOptions.MipMapFilter;
 
 		public bool MipMapping

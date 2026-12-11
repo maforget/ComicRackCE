@@ -53,6 +53,8 @@ namespace cYo.Common.Presentation.OpenGL
 
 			private AppliedFilter appliedFilter;
 
+			private float appliedLodBias;
+
 			public int Name => name[0];
 
 			public RendererImage Bitmap => bitmap;
@@ -154,6 +156,7 @@ namespace cYo.Common.Presentation.OpenGL
 				GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMinFilter, (int)TextureMinFilter.Linear);
 				GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureMagFilter, (int)TextureMagFilter.Linear);
 				appliedFilter = AppliedFilter.Linear;
+				appliedLodBias = 0f;
 				hasMipmaps = false;
 
 				Rectangle texturePartBounds = GetTexturePartBounds(bitmap, part, !manager.Settings.IsSquareTextures);
@@ -247,6 +250,13 @@ namespace cYo.Common.Presentation.OpenGL
 				else
 					wanted = AppliedFilter.Linear;
 
+				// Negative bias = sharper mip level, positive = softer. The default texture bias is 0.
+				if (hasMipmaps && appliedLodBias != manager.activeLodBias)
+				{
+					GL.TexParameter(TextureTarget.Texture2D, TextureParameterName.TextureLodBias, manager.activeLodBias);
+					appliedLodBias = manager.activeLodBias;
+				}
+
 				if (wanted == appliedFilter)
 					return;
 
@@ -288,6 +298,7 @@ namespace cYo.Common.Presentation.OpenGL
 					memory = 0;
 					hasMipmaps = false;
 					appliedFilter = AppliedFilter.Unset;
+					appliedLodBias = 0f;
 				}
 			}
 
@@ -428,6 +439,15 @@ void main()
 		private readonly float[] modelview = new float[16];
 
 		private bool mipMappingDisabled;
+
+		private float activeLodBias;
+
+		/// <summary>
+		/// Shifts which mip level is chosen when an image is drawn smaller than 100%. 0 is neutral;
+		/// try -0.5 or -1 if filtered images look too soft (more detail, some aliasing). Not used while
+		/// the bicubic shader is active, which picks a whole mip level itself.
+		/// </summary>
+		public float MipLodBias { get; set; }
 
 		/// <summary>Number of tile uploads since this manager was created.</summary>
 		public long UploadCount { get; private set; }
@@ -774,6 +794,10 @@ void main()
 				float lod = (scale > 0f && scale < 1f) ? (float)Math.Log(1.0 / scale, 2.0) : 0f;
 
 				bool useBicubic = filtering && UseBicubicFilter && Math.Abs(scale - 1f) > 0.002f && EnsureBicubicProgram();
+				activeLodBias = useBicubic ? 0f : MipLodBias;
+				// The shader needs a whole mip level: its tap grid must match that level's size exactly.
+				// The level at or above the target size is used and the rest (< 2x) is done bicubically.
+				float shaderLod = (float)Math.Floor(lod);
 				if (useBicubic)
 				{
 					GL.UseProgram(bicubicProgram);
@@ -821,7 +845,7 @@ void main()
 						{
 							Size glSize = textureElement.TextureTileGlSize;
 							GL.Uniform2(bicubicSizeLocation, (float)glSize.Width, (float)glSize.Height);
-							GL.Uniform1(bicubicLodLocation, textureElement.HasMipmaps ? lod : 0f);
+							GL.Uniform1(bicubicLodLocation, textureElement.HasMipmaps ? shaderLod : 0f);
 						}
 
 						RectangleF textureTileCoord = textureElement.TextureTileCoord;

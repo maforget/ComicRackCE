@@ -204,6 +204,15 @@ namespace cYo.Common.Presentation.OpenGL
 		}
 
 		/// <summary>
+		/// Sharpness of filtered (mip mapped) images: 0 = neutral, negative = sharper (try -0.5 / -1).
+		/// </summary>
+		public float MipLodBias
+		{
+			get { return tm.MipLodBias; }
+			set { tm.MipLodBias = value; }
+		}
+
+		/// <summary>
 		/// Resamples with a Catmull-Rom bicubic shader (like the DirectX renderer's bicubic mode).
 		/// Only has an effect together with EnableFilter. Falls back to the normal filter if the shader fails.
 		/// </summary>
@@ -238,6 +247,7 @@ namespace cYo.Common.Presentation.OpenGL
 			window.Disposed += window_Disposed;
 			BlendingOperation = BlendingOperation.Blend;
 			BicubicFilter = (bool)!settings?.OpenGlDisableBicubicFilter;
+            MipLodBias = settings?.OpenGlMipLodBias ?? -1.0f;
             //TraceUploads = true;
             OnInitOpenGl();
 		}
