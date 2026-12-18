@@ -2695,13 +2695,12 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
 			// labelHardwareRenderer
 			// 
 			this.labelHardwareRenderer.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-			this.labelHardwareRenderer.AutoSize = true;
-			this.labelHardwareRenderer.Location = new System.Drawing.Point(310, 38);
+			this.labelHardwareRenderer.Location = new System.Drawing.Point(207, 33);
 			this.labelHardwareRenderer.Name = "labelHardwareRenderer";
-			this.labelHardwareRenderer.Size = new System.Drawing.Size(54, 13);
+			this.labelHardwareRenderer.Size = new System.Drawing.Size(157, 20);
 			this.labelHardwareRenderer.TabIndex = 16;
-			this.labelHardwareRenderer.Text = "Renderer:";
-			this.labelHardwareRenderer.TextAlign = System.Drawing.ContentAlignment.TopRight;
+			this.labelHardwareRenderer.Text = "Rendering Engine:";
+			this.labelHardwareRenderer.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
 			// 
 			// chkUpdateComicBookFiles
 			// 
