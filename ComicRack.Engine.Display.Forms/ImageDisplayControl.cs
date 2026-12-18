@@ -2008,9 +2008,10 @@ namespace cYo.Projects.ComicRack.Engine.Display.Forms
 			};
 		}
 
+		//HandleRendererError should try the different Renderer instead of simply falling back to GDI directly.
 		protected bool HandleRendererError(Exception e)
 		{
-			if (e != null && (e is Direct2DRendererException || e.ToString().Contains("Tao.") || e.ToString().Contains("SharpDX.")))
+			if (e != null && (e is Direct2DRendererException || e.ToString().Contains("OpenTK.") || e.ToString().Contains("SharpDX.")))
 			{
 				SetRenderer(hardware: false);
 				return true;
