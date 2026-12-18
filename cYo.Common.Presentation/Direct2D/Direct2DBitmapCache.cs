@@ -323,14 +323,17 @@ namespace cYo.Common.Presentation.Direct2D
 				{
 					Reduction = reduction
 				};
+				bool success = false;
 				try
 				{
 					if (reduction > 1)
 					{
 						//Shrinking here rather than sending the whole scan to the graphics card
 						//is the difference between a few megabytes and a few hundred for one page.
-						width = Math.Max(1, fullWidth / reduction);
-						height = Math.Max(1, fullHeight / reduction);
+						//Rounded up: Shrink already averages the partial block at the right and bottom
+						//edge, and rounding down would crop up to (reduction - 1) source pixels there.
+						width = Math.Max(1, (fullWidth + reduction - 1) / reduction);
+						height = Math.Max(1, (fullHeight + reduction - 1) / reduction);
 						int reducedStride = width * 4;
 						reduced = Marshal.AllocHGlobal(reducedStride * height);
 						Shrink(pixels, stride, fullWidth, fullHeight, reduced, reducedStride, width, height, reduction);
@@ -356,20 +359,27 @@ namespace cYo.Common.Presentation.Direct2D
 							entry.Bytes += (long)w * h * 4;
 						}
 					}
+					success = true;
 				}
 				catch (SharpDX.SharpDXException)
 				{
-					foreach (Tile tile in entry.Tiles)
-					{
-						SafeDispose(tile.Bitmap);
-					}
-					return null;
+					//Out of video memory or a lost device: reported as "no entry" so the caller can retry.
 				}
 				finally
 				{
+					if (!success)
+					{
+						//Also covers OutOfMemory from AllocHGlobal and anything else thrown half way,
+						//which used to leave the tiles already created undisposed.
+						foreach (Tile tile in entry.Tiles)
+						{
+							SafeDispose(tile.Bitmap);
+						}
+						entry.Tiles.Clear();
+					}
 					source.UnlockBits(data);
 				}
-				return entry;
+				return success ? entry : null;
 			}
 			finally
 			{

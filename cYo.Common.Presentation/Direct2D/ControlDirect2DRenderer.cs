@@ -251,6 +251,10 @@ namespace cYo.Common.Presentation.Direct2D
 				throw new ArgumentNullException(nameof(window));
 			}
 			Settings = settings ?? new TextureManagerSettings();
+			if (window.Handle == IntPtr.Zero)
+			{
+				throw new InvalidOperationException("Window not created");
+			}
 			cache = new Direct2DBitmapCache((long)Settings.MaxTextureMemoryMB * 1024 * 1024, Settings.MaxTextureCount);
 			try
 			{
@@ -263,10 +267,6 @@ namespace cYo.Common.Presentation.Direct2D
 				factory = new D2D.Factory(D2D.FactoryType.SingleThreaded);
 			}
 			Control = window;
-			if (Control.Handle == IntPtr.Zero)
-			{
-				throw new InvalidOperationException("Window not created");
-			}
 			SetStyle(window, ControlStyles.ResizeRedraw, enable: true);
 			//Direct2D presents straight to the window. A WinForms back buffer would be blitted on
 			//top of it afterwards and wipe the frame out.
@@ -283,6 +283,8 @@ namespace cYo.Common.Presentation.Direct2D
 			{
 				SafeDispose(factory);
 				factory = null;
+				cache.Dispose();
+				Control = null;
 				throw;
 			}
 			if (registerPaint)
@@ -307,6 +309,7 @@ namespace cYo.Common.Presentation.Direct2D
 					Control = null;
 				}
 				ReleaseDeviceResources();
+				cache.Dispose();
 				SafeDispose(factory);
 				factory = null;
 				transform.Dispose();
@@ -390,7 +393,8 @@ namespace cYo.Common.Presentation.Direct2D
 				return;
 			}
 			FlushMultiply();
-			Direct2DBitmapCache.Entry entry = cache.Get(target, image, ajustment, maxTileSize, ChooseReduction(dest, src));
+			float[] elements = transform.Elements;
+			Direct2DBitmapCache.Entry entry = cache.Get(target, image, ajustment, maxTileSize, ChooseReduction(dest, src, elements));
 			if (entry == null)
 			{
 				return;
@@ -402,7 +406,7 @@ namespace cYo.Common.Presentation.Direct2D
 			}
 			try
 			{
-				D2D.InterpolationMode mode = ChooseInterpolation(dest, src);
+				D2D.InterpolationMode mode = ChooseInterpolation(dest, src, elements);
 				foreach (TilePart part in GetTileParts(entry, dest, src))
 				{
 					if (context != null)
@@ -553,7 +557,10 @@ namespace cYo.Common.Presentation.Direct2D
 					if (ex.ResultCode.Code == D2DERR_RECREATE_TARGET)
 					{
 						//The GPU was reset or the driver changed. Everything we uploaded is gone;
-						//rebuild on the next frame and repaint.
+						//rebuild on the next frame and repaint. Counted as a failure (reset by the
+						//next good frame) so a driver that loses the device every frame ends in the
+						//GDI+ fallback instead of an endless repaint loop.
+						consecutiveFailures++;
 						releaseRequested = true;
 						Control?.Invalidate();
 					}
@@ -619,6 +626,8 @@ namespace cYo.Common.Presentation.Direct2D
 			{
 				consecutiveFailures++;
 				ReleaseDeviceResources();
+				//Nothing else will ask for another frame; BeginScene gives up after a few tries.
+				control.Invalidate();
 				return false;
 			}
 			return target != null;
@@ -628,6 +637,11 @@ namespace cYo.Common.Presentation.Direct2D
 		{
 			D2D.RenderTargetProperties renderTargetProperties = new D2D.RenderTargetProperties
 			{
+				//Hardware only. With the default type Direct2D quietly falls back to its software
+				//rasterizer when there is no usable GPU (remote desktop, broken driver), which is
+				//slower than GDI+ and would make IsHardware a lie. Failing here lets the caller
+				//fall back to GDI+ instead.
+				Type = D2D.RenderTargetType.Hardware,
 				PixelFormat = new D2D.PixelFormat(DXGI.Format.B8G8R8A8_UNorm, D2D.AlphaMode.Premultiplied),
 				//96 DPI keeps one Direct2D unit equal to one pixel, which is what all the layout
 				//code in ComicRack works in.
@@ -644,6 +658,8 @@ namespace cYo.Common.Presentation.Direct2D
 			try
 			{
 				target.AntialiasMode = D2D.AntialiasMode.PerPrimitive;
+				//A target created by a Factory1 exposes the Direct2D 1.1 device context on current
+				//Windows. When it does not, drawing falls back to plain Direct2D 1.0 calls.
 				context = target.QueryInterfaceOrNull<D2D.DeviceContext>();
 				brush = new D2D.SolidColorBrush(target, new RawColor4(0f, 0f, 0f, 1f));
 				maxTileSize = Math.Max(512, Math.Min(target.MaximumBitmapSize, 16384));
@@ -693,7 +709,27 @@ namespace cYo.Common.Presentation.Direct2D
 			multiplySize = Size.Empty;
 		}
 
-		private D2D.InterpolationMode ChooseInterpolation(RectangleF dest, RectangleF src)
+		/// <summary>
+		/// How much the current transform stretches a rectangle drawn under it. DrawImage's dest is
+		/// in local units, so a zoom applied through ScaleTransform would otherwise be invisible
+		/// here and a zoomed in page could be uploaded at a reduced size and look blurry.
+		/// </summary>
+		private static SizeF GetTransformScale(float[] m)
+		{
+			float sx = (float)Math.Sqrt(m[0] * m[0] + m[1] * m[1]);
+			float sy = (float)Math.Sqrt(m[2] * m[2] + m[3] * m[3]);
+			if (float.IsNaN(sx) || float.IsInfinity(sx) || sx <= 0f)
+			{
+				sx = 1f;
+			}
+			if (float.IsNaN(sy) || float.IsInfinity(sy) || sy <= 0f)
+			{
+				sy = 1f;
+			}
+			return new SizeF(sx, sy);
+		}
+
+		private D2D.InterpolationMode ChooseInterpolation(RectangleF dest, RectangleF src, float[] elements)
 		{
 			if (OptimizedTextures || highQualityCubicFailed)
 			{
@@ -703,7 +739,9 @@ namespace cYo.Common.Presentation.Direct2D
 
 			// Usually src & dst are identical unless using the software filter, in that case src is the resized image & dest the original size (at least for DrawPage).
 			// When using software filter then OptimizedTextures is true, so shrinking will never be true and thus never enable bicubic when shrinking but when the hardware filter is disabled (at least for DrawPage).
-			float scale = !dest.Size.IsEmpty && !src.Size.IsEmpty ? dest.Size.GetScale(src.Size, scaleMode: ScaleMode.Center) : 1.0f;
+			SizeF zoom = GetTransformScale(elements);
+			SizeF deviceSize = new SizeF(dest.Width * zoom.Width, dest.Height * zoom.Height);
+			float scale = !deviceSize.IsEmpty && !src.Size.IsEmpty ? deviceSize.GetScale(src.Size, scaleMode: ScaleMode.Center) : 1.0f;
 			bool shrinking = scale < 0.95f;
 
 			//Shrinking a page is where sampling quality shows, so use the good filter there even
@@ -804,10 +842,17 @@ namespace cYo.Common.Presentation.Direct2D
 				EnsureMultiplyResources(region.Size);
 				bool hadClip = clipPushed;
 				PopClip();
-				multiplyScratch.CopyFromRenderTarget(target, new RawPoint(0, 0), new RawRectangle(region.Left, region.Top, region.Right, region.Bottom));
-				if (hadClip)
+				try
 				{
-					PushClip();
+					multiplyScratch.CopyFromRenderTarget(target, new RawPoint(0, 0), new RawRectangle(region.Left, region.Top, region.Right, region.Bottom));
+				}
+				finally
+				{
+					//Without this a failed copy left the rest of the frame without its clip.
+					if (hadClip)
+					{
+						PushClip();
+					}
 				}
 				multiplyLayer.BeginDraw();
 				try
@@ -815,7 +860,7 @@ namespace cYo.Common.Presentation.Direct2D
 					multiplyLayer.Clear(new RawColor4(0f, 0f, 0f, 0f));
 					foreach (PendingMultiply item in pendingMultiply)
 					{
-						Direct2DBitmapCache.Entry entry = cache.Get(target, item.Image, item.Adjustment, maxTileSize, ChooseReduction(item.Dest, item.Src));
+						Direct2DBitmapCache.Entry entry = cache.Get(target, item.Image, item.Adjustment, maxTileSize, ChooseReduction(item.Dest, item.Src, item.Transform));
 						if (entry == null)
 						{
 							continue;
@@ -844,6 +889,17 @@ namespace cYo.Common.Presentation.Direct2D
 				target.Transform = Identity;
 				context.DrawImage(multiplyEffect, new RawVector2(region.X, region.Y), D2D.InterpolationMode.NearestNeighbor, D2D.CompositeMode.SourceOver);
 				target.Transform = ToRaw(transform.Elements, 0f, 0f);
+			}
+			catch (SharpDX.SharpDXException ex) when (ex.ResultCode.Code == D2DERR_RECREATE_TARGET)
+			{
+				//Device loss, not a missing feature: keep paper textures enabled. EndDraw reports
+				//the same error and rebuilds everything next frame.
+				releaseRequested = true;
+				ReleaseMultiplyResources();
+				if (drawing && target != null)
+				{
+					target.Transform = ToRaw(transform.Elements, 0f, 0f);
+				}
 			}
 			catch (Exception)
 			{
@@ -894,13 +950,14 @@ namespace cYo.Common.Presentation.Direct2D
 		/// seeing it: whole number factors only, with a little detail in hand for small zooms.
 		/// A page displayed at a quarter of its size costs a sixteenth of the video memory.
 		/// </summary>
-		private static int ChooseReduction(RectangleF dest, RectangleF src)
+		private static int ChooseReduction(RectangleF dest, RectangleF src, float[] elements)
 		{
 			if (dest.Width <= 0f || dest.Height <= 0f || src.Width <= 0f || src.Height <= 0f)
 			{
 				return 1;
 			}
-			float shrink = Math.Min(src.Width / dest.Width, src.Height / dest.Height);
+			SizeF zoom = GetTransformScale(elements);
+			float shrink = Math.Min(src.Width / (dest.Width * zoom.Width), src.Height / (dest.Height * zoom.Height));
 			//Keep 1.5x more detail than is shown, so a small zoom does not force a reload.
 			int factor = (int)(shrink / 1.5f);
 			if (factor >= 8)
