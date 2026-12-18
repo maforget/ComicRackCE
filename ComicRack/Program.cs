@@ -872,7 +872,7 @@ namespace cYo.Projects.ComicRack.Viewer
 				else
 				{
 					ImageDisplayControl.HardwareAcceleration = ((!ExtendedSettings.ForceHardware) ? ImageDisplayControl.HardwareAccelerationType.Enabled : ImageDisplayControl.HardwareAccelerationType.Forced);
-                    ImageDisplayControl.HardwareBackend = ExtendedSettings.UseOpenGL ? ImageDisplayControl.HardwareBackendType.OpenGL : ImageDisplayControl.HardwareBackendType.Direct2D;
+					ImageDisplayControl.HardwareBackend = ExtendedSettings.UseOpenGL ? ImageDisplayControl.HardwareBackendType.OpenGL : Program.Settings.HardwareRenderer;
 				}
 				if (ExtendedSettings.DisableMipMapping)
 				{
