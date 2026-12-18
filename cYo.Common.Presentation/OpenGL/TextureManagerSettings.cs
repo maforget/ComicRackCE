@@ -58,9 +58,9 @@ namespace cYo.Common.Presentation.OpenGL
 			set;
 		}
 
-		[CommandLineSwitch(ShortName = "hwgldbf")]
+		[CommandLineSwitch(ShortName = "hwglfbf")]
 		[DefaultValue(false)]
-		public bool OpenGlDisableBicubicFilter
+		public bool OpenGlForceBicubicFilter
 		{
 			get;
 			set;
