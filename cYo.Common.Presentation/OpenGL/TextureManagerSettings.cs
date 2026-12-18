@@ -121,6 +121,7 @@ namespace cYo.Common.Presentation.OpenGL
 			MaxTextureTileSizeArbitrary = 4096;
 			MinTextureTileSize = 16;
 			TextureManagerOptions = TextureManagerOptions.MipMapFilter;
+			OpenGlMipLodBias = -1.0f;
 		}
 
 		public void Validate()
