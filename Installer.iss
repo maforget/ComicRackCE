@@ -161,6 +161,9 @@ Type: files; Name: "{app}\Resources\brotlidec.dll"
 Type: files; Name: "{app}\Resources\brotlicommon.dll"
 Type: files; Name: "{app}\Resources\pdfium_x86.dll"
 Type: files; Name: "{app}\Resources\pdfium_x64.dll"
+// Remove obsolete dll's
+Type: files; Name: "{app}\Tao.OpenGl.dll"
+Type: files; Name: "{app}\Tao.Platform.Windows.dll"
 
 [Run]
 Filename: "{tmp}\VC_redist.x64.exe"; Parameters: "/install /passive /norestart"; \

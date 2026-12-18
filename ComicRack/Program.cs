@@ -24,7 +24,7 @@ using cYo.Common.IO;
 using cYo.Common.Localize;
 using cYo.Common.Mathematics;
 using cYo.Common.Net;
-using cYo.Common.Presentation.Tao;
+using cYo.Common.Presentation.OpenGL;
 using cYo.Common.Runtime;
 using cYo.Common.Text;
 using cYo.Common.Threading;
@@ -872,6 +872,7 @@ namespace cYo.Projects.ComicRack.Viewer
 				else
 				{
 					ImageDisplayControl.HardwareAcceleration = ((!ExtendedSettings.ForceHardware) ? ImageDisplayControl.HardwareAccelerationType.Enabled : ImageDisplayControl.HardwareAccelerationType.Forced);
+					ImageDisplayControl.HardwareBackend = ExtendedSettings.UseOpenGL ? ImageDisplayControl.HardwareBackendType.OpenGL : Program.Settings.HardwareRenderer;
 				}
 				if (ExtendedSettings.DisableMipMapping)
 				{
