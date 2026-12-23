@@ -191,5 +191,6 @@
 	  <Text Key="ScriptTypePython" Text="Python" Comment="Python" />
 		<Text Key="ScriptsFailedGroup" Text="Échec de chargement" Comment="Failed to load" />
 		<Text Key="ScriptFailed" Text="Échec ({0})" Comment="Failed ({0})" />
+		<Text Key="labelHardwareRenderer" Text="Moteur de rendu:" Comment="Rendering Engine:" />
 	</Texts>
 </TR>

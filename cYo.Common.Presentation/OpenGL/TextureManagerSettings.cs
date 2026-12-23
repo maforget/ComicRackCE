@@ -3,7 +3,7 @@ using System.ComponentModel;
 using cYo.Common.Mathematics;
 using cYo.Common.Runtime;
 
-namespace cYo.Common.Presentation.Tao
+namespace cYo.Common.Presentation.OpenGL
 {
 	[Serializable]
 	public class TextureManagerSettings : ICloneable
@@ -27,7 +27,7 @@ namespace cYo.Common.Presentation.Tao
 		}
 
 		[CommandLineSwitch(ShortName = "hwmttsa")]
-		[DefaultValue(16192)]
+		[DefaultValue(4096)]
 		public int MaxTextureTileSizeArbitrary
 		{
 			get;
@@ -35,7 +35,7 @@ namespace cYo.Common.Presentation.Tao
 		}
 
 		[CommandLineSwitch(ShortName = "hwmttss")]
-		[DefaultValue(512)]
+		[DefaultValue(1024)]
 		public int MaxTextureTileSizeSquare
 		{
 			get;
@@ -53,6 +53,23 @@ namespace cYo.Common.Presentation.Tao
 		[CommandLineSwitch(ShortName = "hwo")]
 		[DefaultValue(TextureManagerOptions.MipMapFilter)]
 		public TextureManagerOptions TextureManagerOptions
+		{
+			get;
+			set;
+		}
+
+		[CommandLineSwitch(ShortName = "hwglfbf")]
+		[DefaultValue(false)]
+		public bool OpenGlForceBicubicFilter
+		{
+			get;
+			set;
+		}
+
+		// 0 = neutral, negative = sharper (try -0.5 / -1).
+		[CommandLineSwitch(ShortName = "hwglmlb")]
+		[DefaultValue(-1.0f)]
+		public float OpenGlMipLodBias
 		{
 			get;
 			set;
@@ -100,10 +117,11 @@ namespace cYo.Common.Presentation.Tao
 		{
 			MaxTextureMemoryMB = 1024;
 			MaxTextureCount = 1024;
-			MaxTextureTileSizeSquare = 512;
-			MaxTextureTileSizeArbitrary = 16192;
+			MaxTextureTileSizeSquare = 1024;
+			MaxTextureTileSizeArbitrary = 4096;
 			MinTextureTileSize = 16;
 			TextureManagerOptions = TextureManagerOptions.MipMapFilter;
+			OpenGlMipLodBias = -1.0f;
 		}
 
 		public void Validate()

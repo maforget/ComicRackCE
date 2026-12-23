@@ -1,6 +1,6 @@
 using System;
 
-namespace cYo.Common.Presentation.Tao
+namespace cYo.Common.Presentation.OpenGL
 {
 	[Flags]
 	public enum TextureManagerOptions

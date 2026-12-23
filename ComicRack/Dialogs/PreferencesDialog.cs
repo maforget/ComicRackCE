@@ -25,6 +25,7 @@ using cYo.Projects.ComicRack.Engine;
 using cYo.Projects.ComicRack.Engine.Backup;
 using cYo.Projects.ComicRack.Engine.Database;
 using cYo.Projects.ComicRack.Engine.Display;
+using cYo.Projects.ComicRack.Engine.Display.Forms;
 using cYo.Projects.ComicRack.Engine.IO.Network;
 using cYo.Projects.ComicRack.Engine.IO.Provider;
 using cYo.Projects.ComicRack.Engine.Sync;
@@ -132,6 +133,7 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
 			FillExtensionsList();
 			FillBackupOptions();
 			InitializeThemeOptions();
+			InitializeHardwareRendererOptions();
 			chkOverwriteAssociations.Checked = Program.Settings.OverwriteAssociations;
 			if (!FileFormat.CanRegisterShell)
 			{
@@ -180,6 +182,23 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
 				labelTheme.Enabled = true;
 				lblThemeOverride.Visible = false;
 			}
+		}
+
+		private record HardwareRendererOption(string Name, ImageDisplayControl.HardwareBackendType Renderer);
+
+		private void InitializeHardwareRendererOptions()
+		{
+			List<HardwareRendererOption> backendTypes = new List<HardwareRendererOption>();
+			foreach (ImageDisplayControl.HardwareBackendType backend in Enum.GetValues(typeof(ImageDisplayControl.HardwareBackendType)))
+			{
+				HardwareRendererOption rendererOption = new HardwareRendererOption(backend.ToString(), backend);
+				backendTypes.Add(rendererOption);
+				cbHardwareRenderer.Items.Add(rendererOption);
+			}
+			cbHardwareRenderer.DataSource = backendTypes;
+			cbHardwareRenderer.DisplayMember = nameof(HardwareRendererOption.Name);
+			cbHardwareRenderer.ValueMember = nameof(HardwareRendererOption.Renderer);
+			cbHardwareRenderer.SelectedValue = Program.Settings.HardwareRenderer;
 		}
 
 		public static Size SafeSize { get; set; }
@@ -562,13 +581,7 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
 
 		private void ApplicationIdle(object sender, EventArgs e)
 		{
-			CheckBox checkBox = chkEnableDisplayChangeAnimation;
-			CheckBox checkBox2 = chkEnableHardwareFiltering;
-			CheckBox checkBox3 = chkEnableSoftwareFiltering;
-			bool flag = (chkEnableInertialMouseScrolling.Enabled = chkEnableHardware.Checked);
-			bool flag3 = (checkBox3.Enabled = flag);
-			bool enabled = (checkBox2.Enabled = flag3);
-			checkBox.Enabled = enabled;
+			cbHardwareRenderer.Enabled = chkEnableDisplayChangeAnimation.Enabled = chkEnableHardwareFiltering.Enabled = chkEnableSoftwareFiltering.Enabled = chkEnableInertialMouseScrolling.Enabled = chkEnableHardware.Checked;
 			chkAutoConnectShares.Enabled = chkLookForShared.Checked;
 			btRemovePackage.Enabled = lvPackages.SelectedItems.Count > 0;
 			labelPageOverlay.Enabled = chkShowCurrentPageOverlay.Checked;
@@ -1144,6 +1157,12 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
 			{
 				NeedsRestart |= themeOption.Theme != Program.Settings.Theme;
 				Program.Settings.Theme = themeOption.Theme;
+			}
+
+			if (cbHardwareRenderer.SelectedItem != null && cbHardwareRenderer.SelectedItem is HardwareRendererOption rendererOption)
+			{
+				NeedsRestart |= rendererOption.Renderer != Program.Settings.HardwareRenderer;
+				Program.Settings.HardwareRenderer = rendererOption.Renderer;
 			}
 
 			SaveBackupManagerOptions();

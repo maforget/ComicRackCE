@@ -24,6 +24,7 @@ using cYo.Projects.ComicRack.Engine.IO;
 using cYo.Projects.ComicRack.Engine.IO.Network;
 using cYo.Projects.ComicRack.Engine.Sync;
 using cYo.Projects.ComicRack.Viewer.Views;
+using static cYo.Projects.ComicRack.Engine.Display.Forms.ImageDisplayControl;
 
 namespace cYo.Projects.ComicRack.Viewer.Config
 {
@@ -191,6 +192,8 @@ namespace cYo.Projects.ComicRack.Viewer.Config
 		private bool softwareFiltering = true;
 
 		private bool hardwareFiltering;
+
+		private HardwareBackendType hardwareRenderer = HardwareBackendType.Direct2D;
 
 		private float mouseWheelSpeed = 2f;
 
@@ -914,6 +917,24 @@ namespace cYo.Projects.ComicRack.Viewer.Config
 				{
 					hardwareFiltering = value;
 					FireEvent(this.HardwareFilteringChanged);
+				}
+			}
+		}
+
+		[Browsable(false)]
+		[DefaultValue(HardwareBackendType.Direct2D)]
+		public HardwareBackendType HardwareRenderer
+		{
+			get
+			{
+				return hardwareRenderer;
+			}
+			set
+			{
+				if (hardwareRenderer != value)
+				{
+					hardwareRenderer = value;
+					FireEvent(this.HardwareRendererChanged);
 				}
 			}
 		}
@@ -2653,6 +2674,9 @@ namespace cYo.Projects.ComicRack.Viewer.Config
 
 		[field: NonSerialized]
 		public event EventHandler HardwareFilteringChanged;
+
+		[field: NonSerialized]
+		public event EventHandler HardwareRendererChanged;
 
 		[field: NonSerialized]
 		public event EventHandler MouseWheelSpeedChanged;
