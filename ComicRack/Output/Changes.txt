@@ -4,22 +4,40 @@ Community Edition Build 0.9.186:
 * NEW: Migrate Dark theme setting to a drop-down inside the Preferences dialog (Edit → Preferences → Reader → Display).
     - For those that are currently using dark mode via `UseDarkMode`/`Theme` ini/command line settings, they will be migrated on first launch.
     - If you still want to force the theme via the ini/command line you will need to also set `OverrideTheme` (`-ot`) to true.
+* NEW: Hardware Acceleration - New Direct2D/Updated OpenGL Renderer
+    - New Direct2D hardware renderer is now the default renderer (by orbitdesign).
+    - Migrated OpenGL renderer from Tao to OpenTK and improved filtering and texture handling.
+    - Added a dropdown in Preferences to choose the hardware renderer.
+    - Added a label in Preferences exposing which is the rendering engine currently in use (regardless of setting, it can use other renderers if not supported).
+    - Added a ComicRack.ini / command line switch to force OpenGL (`-UseOpenGL:true` or `-hwgl`). Others are also available, check the ComicRack.ini or Wiki.
+    - Changed default hardware texture value to more sane values.
 * NEW: Added Go To page feature in the Reader. Accessible from the Main Menu -> Reader & when clicking the drop down arrow for the next page button.
 * NEW: Added a search box to the popup for fields that have the orange list selection button, like Writer, Tags, etc.
 * NEW: Add a Re-pair option to the device settings (by Fableton)
 * NEW: Added a dropdown to choose the interface that will be used by the wireless sync (by Fableton). 
 * NEW: Added a commit proposed button to the Info dialog.
-* NEW: Added description of states icons in detail view. (by jafin)
+* NEW: Added description of states icons in detail view (by jafin).
+* NEW: Added Ukrainian localization (by BogDIC).
 
 
 * CHANGE: Update Russian localization (by nedoskazannost).
 * CHANGE: Backup Manager items are now in a single column. (by jafin)
 
 
+* UPDATE: Updated PDFium to 161
+* UPDATE: Updated SharpCompress to 0.50.12
+* UPDATE: Updated MySqlConnector to 2.6.2
+* UPDATE: Updated System.Text.Json to 11.0.1
+* UPDATE: Updated various transient Microsoft packages to 11.0.1
+
+
 * BUGFIX: Fixed search box clear icon not showing when pasting text into the search box.
 * BUGFIX: Keep the wireless sync discovery listener alive (by Fableton).
 * BUGFIX: Wireless syncing will now automatically attach to all physical interfaces available (filtering out known virtual/VPN adapters). Previously it would only use the default interface which could be a virtual adapter (for example from virtualbox), which would prevent syncing from your Android device (by Fableton).
 * BUGFIX: Fix Wikipedia search outputting incorrect/empty entries.
+* BUGFIX: Fix pending plugin installed did not correctly remove old files.
+* BUGFIX: Fix hidden scroll bars crashing on scroll-down (by jafin).
+* BUGFIX: Fix a bug in the OpenGL Renderer where if you had more than 16GB of RAM, the renderer thought you were out of memory.
 
 
 Community Edition Build 0.9.184:
