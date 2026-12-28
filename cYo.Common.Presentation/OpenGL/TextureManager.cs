@@ -715,7 +715,7 @@ void main()
 				return true;
 			if (bicubicUnavailable)
 				return false;
-			if (OpenGlInfo.Version < 3f)
+			if (!OpenGlInfo.SupportsBicubicShader)
 			{
 				bicubicUnavailable = true;
 				return false;

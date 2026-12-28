@@ -137,6 +137,10 @@ namespace cYo.Common.Presentation.OpenGL
 			{
 				TextureManagerOptions &= ~TextureManagerOptions.TextureCompression;
 			}
+			if (!OpenGlInfo.SupportsBicubicShader)
+			{
+				TextureManagerOptions &= ~TextureManagerOptions.BicubicFilter;
+			}
 		}
 
 		public object Clone()
