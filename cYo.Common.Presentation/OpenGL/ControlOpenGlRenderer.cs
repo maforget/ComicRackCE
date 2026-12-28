@@ -212,16 +212,6 @@ namespace cYo.Common.Presentation.OpenGL
 			set { tm.MipLodBias = value; }
 		}
 
-		/// <summary>
-		/// Resamples with a Catmull-Rom bicubic shader (like the DirectX renderer's bicubic mode).
-		/// Only has an effect together with EnableFilter. Falls back to the normal filter if the shader fails.
-		/// </summary>
-		public bool BicubicFilter
-		{
-			get { return tm.UseBicubicFilter; }
-			set { tm.UseBicubicFilter = value; }
-		}
-
 		public BlendingOperation BlendingOperation { get; set; }
 		public event EventHandler Paint;
 
@@ -246,7 +236,6 @@ namespace cYo.Common.Presentation.OpenGL
 			}
 			window.Disposed += window_Disposed;
 			BlendingOperation = BlendingOperation.Blend;
-			BicubicFilter = (bool)settings?.OpenGlForceBicubicFilter;
             MipLodBias = settings?.OpenGlMipLodBias ?? -1.0f;
             //TraceUploads = true;
             OnInitOpenGl();

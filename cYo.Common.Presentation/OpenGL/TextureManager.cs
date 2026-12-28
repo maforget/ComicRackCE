@@ -815,7 +815,7 @@ void main()
 				bool wantMipmaps = filtering && Settings.IsMipMapFilter && !mipMappingDisabled && scale > 0f && scale < 1f;
 				float lod = (scale > 0f && scale < 1f) ? (float)Math.Log(1.0 / scale, 2.0) : 0f;
 
-				bool useBicubic = filtering && UseBicubicFilter && Math.Abs(scale - 1f) > 0.002f && EnsureBicubicProgram();
+				bool useBicubic = filtering && Settings.IsBicubicFilter && Math.Abs(scale - 1f) > 0.002f && EnsureBicubicProgram();
 				activeLodBias = useBicubic ? 0f : MipLodBias;
 				// The shader needs a whole mip level: its tap grid must match that level's size exactly.
 				// The level at or above the target size is used and the rest (< 2x) is done bicubically.

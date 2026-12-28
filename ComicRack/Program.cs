@@ -1143,7 +1143,7 @@ namespace cYo.Projects.ComicRack.Viewer
 				if (ImageDisplayControl.HardwareSettings.MaxTextureMemoryMB <= 64)
 				{
 					ImageDisplayControl.HardwareSettings.TextureManagerOptions |= TextureManagerOptions.BigTexturesAs16Bit;
-					ImageDisplayControl.HardwareSettings.TextureManagerOptions &= ~TextureManagerOptions.MipMapFilter;
+					ImageDisplayControl.HardwareSettings.TextureManagerOptions &= ~TextureManagerOptions.Default;
 				}
 			}
 		}

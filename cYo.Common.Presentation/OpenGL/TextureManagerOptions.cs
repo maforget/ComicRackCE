@@ -12,6 +12,7 @@ namespace cYo.Common.Presentation.OpenGL
 		SquareTextures = 0x8,
 		BigTexturesAs16Bit = 0x10,
 		BigTexturesAs24Bit = 0x20,
-		Default = 0x1
+		BicubicFilter = 0x40,
+		Default = 0x41 // MipMapFilter & BicubicFilter
 	}
 }
