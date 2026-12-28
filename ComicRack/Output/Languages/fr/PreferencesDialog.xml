@@ -192,5 +192,6 @@
 		<Text Key="ScriptsFailedGroup" Text="Échec de chargement" Comment="Failed to load" />
 		<Text Key="ScriptFailed" Text="Échec ({0})" Comment="Failed ({0})" />
 		<Text Key="labelHardwareRenderer" Text="Moteur de rendu:" Comment="Rendering Engine:" />
+		<Text Key="labelCurrentRenderer" Text="Actuellement en cours: {0}" Comment="Currently in use: {0}" />
 	</Texts>
 </TR>

@@ -199,6 +199,7 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
 			cbHardwareRenderer.DisplayMember = nameof(HardwareRendererOption.Name);
 			cbHardwareRenderer.ValueMember = nameof(HardwareRendererOption.Renderer);
 			cbHardwareRenderer.SelectedValue = Program.Settings.HardwareRenderer;
+			labelCurrentRenderer.Text = labelCurrentRenderer.Text.SafeFormat(Program.MainForm.ComicDisplay.GetRendererType());
 		}
 
 		public static Size SafeSize { get; set; }

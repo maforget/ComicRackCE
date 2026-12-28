@@ -12,7 +12,7 @@ using cYo.Projects.ComicRack.Engine.IO.Cache;
 
 namespace cYo.Projects.ComicRack.Engine.Display
 {
-	public class ComicDisplay : DisposableObject, IComicDisplay, IComicDisplayConfig, IEditBookmark, IGetBookList, IRefreshDisplay, IEditPage
+	public partial class ComicDisplay : DisposableObject, IComicDisplay, IComicDisplayConfig, IEditBookmark, IGetBookList, IRefreshDisplay, IEditPage
 	{
 		[Flags]
 		public enum PagingMode
@@ -1942,6 +1942,11 @@ namespace cYo.Projects.ComicRack.Engine.Display
 		public bool SetRenderer(bool hardware)
 		{
 			return display.SetRenderer(hardware);
+		}
+
+		public RendererType GetRendererType()
+		{
+			return display.GetRendererType();
 		}
 
 		public object GetState()
