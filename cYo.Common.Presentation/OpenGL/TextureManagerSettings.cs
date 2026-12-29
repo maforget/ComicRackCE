@@ -51,16 +51,8 @@ namespace cYo.Common.Presentation.OpenGL
 		}
 
 		[CommandLineSwitch(ShortName = "hwo")]
-		[DefaultValue(TextureManagerOptions.MipMapFilter)]
+		[DefaultValue(TextureManagerOptions.Default)]
 		public TextureManagerOptions TextureManagerOptions
-		{
-			get;
-			set;
-		}
-
-		[CommandLineSwitch(ShortName = "hwglfbf")]
-		[DefaultValue(false)]
-		public bool OpenGlForceBicubicFilter
 		{
 			get;
 			set;
@@ -75,7 +67,7 @@ namespace cYo.Common.Presentation.OpenGL
 			set;
 		}
 
-		public bool IsTextureManagerOptionsDefault => TextureManagerOptions == TextureManagerOptions.MipMapFilter;
+		public bool IsTextureManagerOptionsDefault => TextureManagerOptions == TextureManagerOptions.Default;
 
 		public bool MipMapping
 		{
@@ -113,6 +105,9 @@ namespace cYo.Common.Presentation.OpenGL
 
 		public bool IsBigTexturesAs24Bit => (TextureManagerOptions & TextureManagerOptions.BigTexturesAs24Bit) != 0;
 
+		public bool IsBicubicFilter => (TextureManagerOptions & TextureManagerOptions.BicubicFilter) != 0;
+
+
 		public TextureManagerSettings()
 		{
 			MaxTextureMemoryMB = 1024;
@@ -120,7 +115,7 @@ namespace cYo.Common.Presentation.OpenGL
 			MaxTextureTileSizeSquare = 1024;
 			MaxTextureTileSizeArbitrary = 4096;
 			MinTextureTileSize = 16;
-			TextureManagerOptions = TextureManagerOptions.MipMapFilter;
+			TextureManagerOptions = TextureManagerOptions.Default;
 			OpenGlMipLodBias = -1.0f;
 		}
 
@@ -141,6 +136,10 @@ namespace cYo.Common.Presentation.OpenGL
 			if (!OpenGlInfo.SupportsTextureCompression)
 			{
 				TextureManagerOptions &= ~TextureManagerOptions.TextureCompression;
+			}
+			if (!OpenGlInfo.SupportsBicubicShader)
+			{
+				TextureManagerOptions &= ~TextureManagerOptions.BicubicFilter;
 			}
 		}
 

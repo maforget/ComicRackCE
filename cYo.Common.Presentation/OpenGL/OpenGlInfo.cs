@@ -22,6 +22,9 @@ namespace cYo.Common.Presentation.OpenGL
 
 		private static bool? supportsGenerateMipmap;
 
+		private static bool? supportsBicubicShaders;
+
+
 		private static HashSet<string> extensions;
 
 		public static int MaxTextureSize
@@ -63,6 +66,33 @@ namespace cYo.Common.Presentation.OpenGL
 					}
 				}
 				return version;
+			}
+		}
+
+		/// <summary>GLSL version as an integer: 130 = 1.30, 460 = 4.60. 0 when unknown.</summary>
+		private static int GlslVersion
+		{
+			get
+			{
+				try
+				{
+					// "1.30 - Intel Build 10.18", "4.60 NVIDIA", "3.30"
+					string text = GL.GetString(StringName.ShadingLanguageVersion);
+					int i = 0;
+					while (i < text.Length && !char.IsDigit(text[i]))
+						i++;
+					int dot = text.IndexOf('.', i);
+					int major = int.Parse(text.Substring(i, dot - i));
+					int k = dot + 1;
+					while (k < text.Length && char.IsDigit(text[k]))
+						k++;
+					string minorText = text.Substring(dot + 1, k - dot - 1).PadRight(2, '0');
+					return major * 100 + int.Parse(minorText.Substring(0, 2));
+				}
+				catch
+				{
+					return 0;
+				}
 			}
 		}
 
@@ -187,6 +217,21 @@ namespace cYo.Common.Presentation.OpenGL
 		}
 
 		/// <summary>
+		/// True when the bicubic fragment shader can be used: it needs GLSL 1.30 (OpenGL 3.0+) for textureLod.
+		/// </summary>
+		public static bool SupportsBicubicShader
+		{
+			get
+			{
+				if (!supportsBicubicShaders.HasValue)
+				{
+					supportsBicubicShaders = Version >= 3f && GlslVersion >= 130;
+				}
+				return supportsBicubicShaders.Value;
+			}
+		}
+
+		/// <summary>
 		/// Clears all cached capabilities. Must be called whenever a new rendering context
 		/// becomes current, since the values belong to the context (and possibly to a
 		/// different GPU on hybrid graphics machines).
@@ -202,6 +247,7 @@ namespace cYo.Common.Presentation.OpenGL
 			supportsNonPower2Textures = null;
 			supportsTextureCompression = null;
 			supportsGenerateMipmap = null;
+			supportsBicubicShaders = null;
 		}
 
 		/// <summary>

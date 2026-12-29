@@ -105,6 +105,8 @@ namespace cYo.Projects.ComicRack.Engine.Display
 
 		bool SetRenderer(bool hardware);
 
+		RendererType GetRendererType();
+
 		object GetState();
 
 		void Animate(object a, object b, int time);

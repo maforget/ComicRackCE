@@ -18,9 +18,9 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
 		{
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(PreferencesDialog));
-			System.Windows.Forms.ListViewGroup listViewGroup4 = new System.Windows.Forms.ListViewGroup("Installed", System.Windows.Forms.HorizontalAlignment.Left);
-			System.Windows.Forms.ListViewGroup listViewGroup5 = new System.Windows.Forms.ListViewGroup("To be removed (requires restart)", System.Windows.Forms.HorizontalAlignment.Left);
-			System.Windows.Forms.ListViewGroup listViewGroup6 = new System.Windows.Forms.ListViewGroup("To be installed (requires restart)", System.Windows.Forms.HorizontalAlignment.Left);
+            System.Windows.Forms.ListViewGroup listViewGroup4 = new System.Windows.Forms.ListViewGroup("Installed", System.Windows.Forms.HorizontalAlignment.Left);
+            System.Windows.Forms.ListViewGroup listViewGroup5 = new System.Windows.Forms.ListViewGroup("To be removed (requires restart)", System.Windows.Forms.HorizontalAlignment.Left);
+            System.Windows.Forms.ListViewGroup listViewGroup6 = new System.Windows.Forms.ListViewGroup("To be installed (requires restart)", System.Windows.Forms.HorizontalAlignment.Left);
             this.btOK = new System.Windows.Forms.Button();
             this.btCancel = new System.Windows.Forms.Button();
             this.imageList = new System.Windows.Forms.ImageList(this.components);
@@ -229,6 +229,7 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
 			this.labelTheme = new System.Windows.Forms.Label();
 			this.cbHardwareRenderer = new System.Windows.Forms.ComboBox();
 			this.labelHardwareRenderer = new System.Windows.Forms.Label();
+			this.labelCurrentRenderer = new System.Windows.Forms.Label();
 			((System.ComponentModel.ISupportInitialize)(this.numBackupsToKeep)).BeginInit();
             this.pageReader.SuspendLayout();
             this.groupHardwareAcceleration.SuspendLayout();
@@ -361,6 +362,7 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
             // 
             // groupHardwareAcceleration
             // 
+            this.groupHardwareAcceleration.Controls.Add(this.labelCurrentRenderer);
             this.groupHardwareAcceleration.Controls.Add(this.cbHardwareRenderer);
             this.groupHardwareAcceleration.Controls.Add(this.labelHardwareRenderer);
             this.groupHardwareAcceleration.Controls.Add(this.chkEnableHardwareFiltering);
@@ -2560,16 +2562,16 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
             this.chPackageName,
             this.chPackageAuthor,
             this.chPackageDescription});
-			listViewGroup4.Header = "Installed";
-			listViewGroup4.Name = "packageGroupInstalled";
-			listViewGroup5.Header = "To be removed (requires restart)";
-			listViewGroup5.Name = "packageGroupRemove";
-			listViewGroup6.Header = "To be installed (requires restart)";
-			listViewGroup6.Name = "packageGroupInstall";
+            listViewGroup4.Header = "Installed";
+            listViewGroup4.Name = "packageGroupInstalled";
+            listViewGroup5.Header = "To be removed (requires restart)";
+            listViewGroup5.Name = "packageGroupRemove";
+            listViewGroup6.Header = "To be installed (requires restart)";
+            listViewGroup6.Name = "packageGroupInstall";
             this.lvPackages.Groups.AddRange(new System.Windows.Forms.ListViewGroup[] {
-			listViewGroup4,
-			listViewGroup5,
-			listViewGroup6});
+            listViewGroup4,
+            listViewGroup5,
+            listViewGroup6});
             this.lvPackages.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.Nonclickable;
             this.lvPackages.HideSelection = false;
             this.lvPackages.LargeImageList = this.packageImageList;
@@ -2701,6 +2703,16 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
 			this.labelHardwareRenderer.TabIndex = 16;
 			this.labelHardwareRenderer.Text = "Rendering Engine:";
 			this.labelHardwareRenderer.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+			//
+            // labelCurrentRenderer
+            // 
+            this.labelCurrentRenderer.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.labelCurrentRenderer.Location = new System.Drawing.Point(274, 60);
+            this.labelCurrentRenderer.Name = "labelCurrentRenderer";
+            this.labelCurrentRenderer.Size = new System.Drawing.Size(217, 20);
+            this.labelCurrentRenderer.TabIndex = 18;
+            this.labelCurrentRenderer.Text = "Currently in use: {0}";
+            this.labelCurrentRenderer.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
 			// 
 			// chkUpdateComicBookFiles
 			// 
@@ -3063,5 +3075,6 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
 		private Label lblThemeOverride;
 		private ComboBox cbHardwareRenderer;
 		private Label labelHardwareRenderer;
+		private Label labelCurrentRenderer;
 	}
 }

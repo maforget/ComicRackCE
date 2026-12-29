@@ -896,6 +896,8 @@ namespace cYo.Projects.ComicRack.Engine.Display.Forms
 
 		private Timer mouseClickTimer;
 
+		private static bool hardwareBackendChanged;
+
 		public bool IsHardwareRenderer
 		{
 			get
@@ -1485,7 +1487,7 @@ namespace cYo.Projects.ComicRack.Engine.Display.Forms
 		/// Which hardware renderer to try first. Direct2D is the default; OpenGL is kept as a
 		/// fallback and can be forced with the -hwgl command line switch.
 		/// </summary>
-		public static HardwareBackendType HardwareBackend { get; set; } = HardwareBackendType.Direct2D;
+		public static HardwareBackendType HardwareBackend { get; private set; } = HardwareBackendType.Direct2D;
 
 		public Point PanLocation => panLocation;
 
@@ -1847,7 +1849,7 @@ namespace cYo.Projects.ComicRack.Engine.Display.Forms
 			{
 				if (hardware && HardwareAcceleration != 0 && !DisableHardwareAcceleration)
 				{
-					if (renderer != null && renderer.IsHardware)
+					if (renderer != null && renderer.IsHardware && !hardwareBackendChanged)
 					{
 						return true;
 					}
@@ -1857,6 +1859,7 @@ namespace cYo.Projects.ComicRack.Engine.Display.Forms
 						renderer = null;
 						disposable.Dispose();
 					}
+					hardwareBackendChanged = false;
 					if (HardwareBackend == HardwareBackendType.Direct2D)
 					{
 						IControlRenderer direct2DRenderer = TryCreateDirect2DRenderer();
@@ -1903,6 +1906,20 @@ namespace cYo.Projects.ComicRack.Engine.Display.Forms
 			{
 				Invalidate();
 			}
+		}
+
+		public RendererType GetRendererType()
+		{
+			if (renderer is null)
+				return RendererType.None;
+
+			return renderer?.GetType() switch
+			{
+				Type direct2DRenderer when direct2DRenderer == typeof(ControlDirect2DRenderer) => RendererType.Direct2D,
+				Type openGlRenderer when openGlRenderer == typeof(ControlOpenGlRenderer) => RendererType.OpenGL,
+				Type bitmapGDIRenderer when bitmapGDIRenderer == typeof(BitmapGdiRenderer) => RendererType.GDI,
+				_ => RendererType.None
+			};
 		}
 
 		public void ZoomTo(Point location, float zoom)
@@ -2676,6 +2693,13 @@ namespace cYo.Projects.ComicRack.Engine.Display.Forms
 			BackColor = System.Drawing.Color.Black;
 			base.Name = "BookView";
 			ResumeLayout(false);
+		}
+
+
+		public static void SetHardwareBackend(HardwareBackendType hardwareBackendType)
+		{
+			hardwareBackendChanged = !HardwareBackend.Equals(hardwareBackendType) ? true : false;
+			HardwareBackend = hardwareBackendType;
 		}
 	}
 }
