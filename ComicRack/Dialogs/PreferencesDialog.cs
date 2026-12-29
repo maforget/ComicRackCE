@@ -1162,7 +1162,7 @@ namespace cYo.Projects.ComicRack.Viewer.Dialogs
 
 			if (cbHardwareRenderer.SelectedItem != null && cbHardwareRenderer.SelectedItem is HardwareRendererOption rendererOption)
 			{
-				NeedsRestart |= rendererOption.Renderer != Program.Settings.HardwareRenderer;
+				//NeedsRestart |= rendererOption.Renderer != Program.Settings.HardwareRenderer;
 				Program.Settings.HardwareRenderer = rendererOption.Renderer;
 			}
 

@@ -872,7 +872,8 @@ namespace cYo.Projects.ComicRack.Viewer
 				else
 				{
 					ImageDisplayControl.HardwareAcceleration = ((!ExtendedSettings.ForceHardware) ? ImageDisplayControl.HardwareAccelerationType.Enabled : ImageDisplayControl.HardwareAccelerationType.Forced);
-					ImageDisplayControl.HardwareBackend = ExtendedSettings.UseOpenGL ? ImageDisplayControl.HardwareBackendType.OpenGL : Program.Settings.HardwareRenderer;
+					SetHardwareBackend();
+					Program.Settings.HardwareRendererChanged += Settings_HardwareRendererChanged;
 				}
 				if (ExtendedSettings.DisableMipMapping)
 				{
@@ -971,6 +972,16 @@ namespace cYo.Projects.ComicRack.Viewer
 				MainForm.ShowNews(always: false);
 			}
 			Application.Run(MainForm);
+		}
+
+		private static void Settings_HardwareRendererChanged(object sender, EventArgs e)
+		{
+			SetHardwareBackend();
+		}
+
+		public static void SetHardwareBackend()
+		{
+			ImageDisplayControl.SetHardwareBackend(ExtendedSettings.UseOpenGL ? ImageDisplayControl.HardwareBackendType.OpenGL : Program.Settings.HardwareRenderer);
 		}
 
 		private static Themes InitializeTheme()
